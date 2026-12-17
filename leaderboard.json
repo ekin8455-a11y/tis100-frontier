@@ -25673,6 +25673,39 @@
       "id": 874,
       "active": true,
       "file": "solutions/70601/70601.1158-10-102.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        1614,
+        8,
+        41
+      ],
+      "category": "normal",
+      "sha256": "43aa95baae9ae9f6323f3996a17fdbe613ce2098c199a64462bc9d31404a0434",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1330879878..1330884877"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Wincon (Gemini 4 Argon) / cdxy_ / OpenAI Codex (GPT-6)",
+      "method": "ai",
+      "model": "OpenAI Codex (GPT-6)",
+      "ancestry": "https://github.com/wincon-research/tis100-bench/blob/3d26b17808dd58006156b06c2368adca24c96881/programs/61212/argon/61212.1678-8-41.txt",
+      "source": {
+        "pr": 67,
+        "head": "46ea8efdc06bdbcaef923b9f0e9bb3936be82e1d",
+        "submitter": "Xyntax"
+      },
+      "id": 875,
+      "active": true,
+      "file": "solutions/61212/61212.1614-8-41.txt"
     }
   ],
   "upstream": {
