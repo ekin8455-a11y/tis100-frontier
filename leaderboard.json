@@ -23741,8 +23741,8 @@
         "submitter": "gregbartell"
       },
       "id": 820,
-      "active": true,
-      "file": "solutions/70601/70601.1158-10-103.txt",
+      "active": false,
+      "file": "archive/820.txt",
       "based_on": [
         "https://github.com/zachtronics-leaderboards/tis100-leaderboard/blob/2a1342ddfe5b00a1d5fd666ca5940f88f7468586/TIS_100_SEGMENT_MAP/70601/70601.1165-9-87.txt"
       ]
@@ -25638,6 +25638,41 @@
       "id": 873,
       "active": true,
       "file": "solutions/53897/53897.1125-11-147.txt"
+    },
+    {
+      "puzzle": "70601",
+      "score": [
+        1158,
+        10,
+        102
+      ],
+      "category": "normal",
+      "sha256": "4658293a5da25507a23a6e97f7331e03d7969df12ad359484f1df5f319f1d9ec",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "262397241..262402240"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "LongingForRest / easone / Astra-6.2 / cdxy_ / OpenAI Codex (GPT-6)",
+      "method": "ai",
+      "model": "OpenAI Codex (GPT-6)",
+      "based_on": [
+        820
+      ],
+      "source": {
+        "pr": 66,
+        "head": "aac40bc9b7203c1e5f367522bf3b696b648322af",
+        "submitter": "Xyntax"
+      },
+      "id": 874,
+      "active": true,
+      "file": "solutions/70601/70601.1158-10-102.txt"
     }
   ],
   "upstream": {
