@@ -25706,6 +25706,39 @@
       "id": 875,
       "active": true,
       "file": "solutions/61212/61212.1614-8-41.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        1354,
+        7,
+        57
+      ],
+      "category": "normal",
+      "sha256": "f917a65333a3a4400c800ed51fa8082678c4bfc0dbde5d66d913657c43b49270",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "996810114..996815113"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Wincon (GPT-6 Astra) / cdxy_ / OpenAI Codex (GPT-6)",
+      "method": "ai",
+      "model": "OpenAI Codex (GPT-6)",
+      "ancestry": "https://github.com/wincon-research/tis100-bench/blob/3d26b17808dd58006156b06c2368adca24c96881/programs/61212/astra/61212.1376-7-57.txt",
+      "source": {
+        "pr": 68,
+        "head": "1fdc5f30f7b81ba9f262b7fa7562d5285b04fbe6",
+        "submitter": "Xyntax"
+      },
+      "id": 876,
+      "active": true,
+      "file": "solutions/61212/61212.1354-7-57.txt"
     }
   ],
   "upstream": {
