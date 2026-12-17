@@ -24608,8 +24608,8 @@
         "submitter": "gregbartell"
       },
       "id": 844,
-      "active": true,
-      "file": "solutions/41427/41427.156-11-150.txt"
+      "active": false,
+      "file": "archive/844.txt"
     },
     {
       "puzzle": "41427",
@@ -24644,8 +24644,8 @@
         "submitter": "gregbartell"
       },
       "id": 845,
-      "active": true,
-      "file": "solutions/41427/41427.155-11-151.txt"
+      "active": false,
+      "file": "archive/845.txt"
     },
     {
       "puzzle": "62711",
@@ -25428,6 +25428,41 @@
       "id": 867,
       "active": true,
       "file": "solutions/42656/42656.171-9-100.txt"
+    },
+    {
+      "puzzle": "41427",
+      "score": [
+        155,
+        11,
+        146
+      ],
+      "category": "normal",
+      "sha256": "0fd9b5c700540fbc87b4a77f6c98f878702777afa7dd5a795aba98b9f2aa7086",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1852597433..1852602432"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "method": "ai",
+      "model": "OpenAI Codex (GPT-6)",
+      "based_on": [
+        845
+      ],
+      "source": {
+        "pr": 60,
+        "head": "b796edd7e8f5a39bc938df1ca301abc713029cf6",
+        "submitter": "Xyntax"
+      },
+      "id": 868,
+      "active": true,
+      "file": "solutions/41427/41427.155-11-146.txt"
     }
   ],
   "upstream": {
