@@ -24389,8 +24389,8 @@
         "submitter": "gregbartell"
       },
       "id": 838,
-      "active": true,
-      "file": "solutions/21340/21340.180-7-98.txt",
+      "active": false,
+      "file": "archive/838.txt",
       "based_on": [
         22
       ]
@@ -25498,6 +25498,41 @@
       "id": 869,
       "active": true,
       "file": "solutions/62711/62711.254-9-118.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        180,
+        7,
+        96
+      ],
+      "category": "normal",
+      "sha256": "93cdd110c4b331b08bd3246c81e8fd1d77b408fb4fdd0040f96c4cc32071994a",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "546493509..546498508"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "easone / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "method": "ai",
+      "model": "OpenAI Codex (GPT-6)",
+      "based_on": [
+        838
+      ],
+      "source": {
+        "pr": 62,
+        "head": "1a8aa852e6f4add55cf66badb5e0045ccc7780e6",
+        "submitter": "Xyntax"
+      },
+      "id": 870,
+      "active": true,
+      "file": "solutions/21340/21340.180-7-96.txt"
     }
   ],
   "upstream": {
