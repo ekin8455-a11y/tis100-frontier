@@ -4029,8 +4029,8 @@
         "upstream_score": "101/11/102/c"
       },
       "id": 139,
-      "active": true,
-      "file": "solutions/32050/32050.101-11-102-c.txt"
+      "active": false,
+      "file": "archive/139.txt"
     },
     {
       "puzzle": "32050",
@@ -4116,8 +4116,8 @@
         "upstream_score": "102/11/101/c"
       },
       "id": 142,
-      "active": true,
-      "file": "solutions/32050/32050.102-11-101-c.txt"
+      "active": false,
+      "file": "archive/142.txt"
     },
     {
       "puzzle": "32050",
@@ -82465,6 +82465,43 @@
       "id": 2639,
       "active": true,
       "file": "solutions/53897/53897.1115-11-148.txt"
+    },
+    {
+      "puzzle": "32050",
+      "score": [
+        97,
+        11,
+        95
+      ],
+      "category": "c",
+      "sha256": "6198acc5e194028c8f6f0a70a3025956e9788edfbfc1388af311814398cedce5",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1577318040..1577323039"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 351,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I dropped the extra copy from node 1. Node 10 recognizes published boundaries from the first sample in each group.",
+      "credits": "Hersmunch / LongingForRest / Astra-6 / Astra 6.3",
+      "based_on": [
+        139,
+        140
+      ],
+      "source": {
+        "pr": 140,
+        "head": "664613d0a462fd0001df9dc703afea0b1c5a4cca",
+        "submitter": "gregbartell"
+      },
+      "id": 2640,
+      "active": true,
+      "file": "solutions/32050/32050.97-11-95-c.txt"
     }
   ],
   "upstream": {
