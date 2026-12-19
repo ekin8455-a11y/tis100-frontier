@@ -80311,6 +80311,42 @@
       "id": 2580,
       "active": true,
       "file": "solutions/63534/63534.426-9-118.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        429,
+        9,
+        117
+      ],
+      "category": "normal",
+      "sha256": "2eed32e765d1a0dfcc3e7fa57f6aaaa9e03ff20c8063a790bfcd08da1158b676",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1347601097..1347606096"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 0 marks every delimiter from word 7 and shares the recovery write. Node 3 shares a return jump. Node 2 repeats a single padding instruction.",
+      "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        863
+      ],
+      "source": {
+        "pr": 81,
+        "head": "33ad8d368592627c7c1f394b11596560bf1f5289",
+        "submitter": "gregbartell"
+      },
+      "id": 2581,
+      "active": true,
+      "file": "solutions/63534/63534.429-9-117.txt"
     }
   ],
   "upstream": {
