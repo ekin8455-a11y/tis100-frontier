@@ -17,9 +17,9 @@
 | [📄 466/7/74 easone](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.466-7-74.txt) |  |  |  |  |  | 1415 |
 | [📄 486/7/72 easone](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.486-7-72.txt) |  |  |  |  |  | 1417 |
 | [📄 521/7/71 easone](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.521-7-71.txt) |  |  |  |  |  | 1418 |
-| [📄 675/6/81 wincon (gemini-4-argon)](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.675-6-81.txt) | ai |  |  |  |  | 1419 |
-| [📄 1040/6/61 wincon (gpt-6-astra)](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.1040-6-61.txt) | ai |  |  |  |  | 1420 |
-| [📄 1058/6/60 wincon (gpt-6-astra)](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.1058-6-60.txt) | ai |  |  |  |  | 1421 |
+| [📄 675/6/81 wincon (gemini-4-argon)](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.675-6-81.txt) |  |  |  |  |  | 1419 |
+| [📄 1040/6/61 wincon (gpt-6-astra)](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.1040-6-61.txt) |  |  |  |  |  | 1420 |
+| [📄 1058/6/60 wincon (gpt-6-astra)](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.1058-6-60.txt) |  |  |  |  |  | 1421 |
 | [📄 1206/5/50 easone](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.1206-5-50.txt) |  |  |  |  |  | 1422 |
 | [📄 1210/5/49 easone](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.1210-5-49.txt) |  |  |  |  |  | 1423 |
 | [📄 1212/4/47 easone/LongingForRest](../solutions/NEXUS.09.904.9/NEXUS.09.904.9.1212-4-47.txt) |  |  |  |  |  | 1424 |

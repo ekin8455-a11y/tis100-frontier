@@ -12,9 +12,9 @@
 | [📄 183/9/49 easone](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.183-9-49.txt) |  |  |  |  |  | 1700 |
 | [📄 186/9/48 easone](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.186-9-48.txt) |  |  |  |  |  | 1701 |
 | [📄 187/9/46 easone](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.187-9-46.txt) |  |  |  |  |  | 1702 |
-| [📄 211/8/38 easone/gemini-4-argon](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.211-8-38.txt) | ai |  |  |  |  | 1710 |
-| [📄 213/8/37 easone/gemini-4-argon](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.213-8-37.txt) | ai |  |  |  |  | 1711 |
-| [📄 217/7/39 wincon (gemini-4-argon)](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.217-7-39.txt) | ai |  |  |  |  | 1712 |
+| [📄 211/8/38 easone/gemini-4-argon](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.211-8-38.txt) |  |  |  |  |  | 1710 |
+| [📄 213/8/37 easone/gemini-4-argon](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.213-8-37.txt) |  |  |  |  |  | 1711 |
+| [📄 217/7/39 wincon (gemini-4-argon)](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.217-7-39.txt) |  |  |  |  |  | 1712 |
 | [📄 247/**5**/57 easone](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.247-5-57.txt) |  |  |  |  |  | 1713 |
 | [📄 248/**5**/56 easone](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.248-5-56.txt) |  |  |  |  |  | 1714 |
 | [📄 250/**5**/55 easone](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.250-5-55.txt) |  |  |  |  |  | 1715 |
@@ -27,10 +27,10 @@
 | [📄 284/**5**/42 easone](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.284-5-42.txt) |  |  |  |  |  | 1722 |
 | [📄 285/**5**/41 easone](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.285-5-41.txt) |  |  |  |  |  | 1723 |
 | [📄 287/**5**/40 easone](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.287-5-40.txt) |  |  |  |  |  | 1724 |
-| [📄 292/**5**/37 easone/LongingForRest/gemini-4-argon](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.292-5-37.txt) | ai |  |  |  |  | 1725 |
-| [📄 327/**5**/36 wincon (gemini-4-argon)](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.327-5-36.txt) | ai |  |  |  |  | 1728 |
-| [📄 334/**5**/34 wincon (gemini-4-argon)](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.334-5-34.txt) | ai |  |  |  |  | 1729 |
-| [📄 365/**5**/33 wincon (gemini-4-argon)](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.365-5-33.txt) | ai |  |  |  |  | 1731 |
+| [📄 292/**5**/37 easone/LongingForRest/gemini-4-argon](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.292-5-37.txt) |  |  |  |  |  | 1725 |
+| [📄 327/**5**/36 wincon (gemini-4-argon)](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.327-5-36.txt) |  |  |  |  |  | 1728 |
+| [📄 334/**5**/34 wincon (gemini-4-argon)](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.334-5-34.txt) |  |  |  |  |  | 1729 |
+| [📄 365/**5**/33 wincon (gemini-4-argon)](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.365-5-33.txt) |  |  |  |  |  | 1731 |
 | [📄 585/7/29 Hersmunch/LongingForRest](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.585-7-29.txt) |  |  |  |  |  | 1732 |
 | [📄 585/8/28 Hersmunch](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.585-8-28.txt) |  |  |  |  |  | 1733 |
 | [📄 590/7/25 Brian142857/12345ieee](../solutions/NEXUS.16.212.8/NEXUS.16.212.8.590-7-25.txt) |  |  |  |  |  | 1734 |

@@ -47,8 +47,8 @@
 | [📄 546/**4**/21 easone](../solutions/NEXUS.18.427.7/NEXUS.18.427.7.546-4-21.txt) |  |  |  |  |  | 1832 |
 | [📄 560/**4**/20 easone](../solutions/NEXUS.18.427.7/NEXUS.18.427.7.560-4-20.txt) |  |  |  |  |  | 1833 |
 | [📄 578/5/13 Grimmy/LongingForRest](../solutions/NEXUS.18.427.7/NEXUS.18.427.7.578-5-13.txt) |  |  |  |  |  | 1834 |
-| [📄 618/**4**/19 wincon (gpt-6-astra)](../solutions/NEXUS.18.427.7/NEXUS.18.427.7.618-4-19.txt) | ai |  |  |  |  | 1835 |
-| [📄 629/**4**/18 wincon (gpt-6-astra)](../solutions/NEXUS.18.427.7/NEXUS.18.427.7.629-4-18.txt) | ai |  |  |  |  | 1836 |
+| [📄 618/**4**/19 wincon (gpt-6-astra)](../solutions/NEXUS.18.427.7/NEXUS.18.427.7.618-4-19.txt) |  |  |  |  |  | 1835 |
+| [📄 629/**4**/18 wincon (gpt-6-astra)](../solutions/NEXUS.18.427.7/NEXUS.18.427.7.629-4-18.txt) |  |  |  |  |  | 1836 |
 | [📄 660/**4**/16 wincon](../solutions/NEXUS.18.427.7/NEXUS.18.427.7.660-4-16.txt) |  |  |  |  |  | 1837 |
 | [📄 769/**4**/14 easone](../solutions/NEXUS.18.427.7/NEXUS.18.427.7.769-4-14.txt) |  |  |  |  |  | 1839 |
 | [📄 845/5/**12** easone/LongingForRest](../solutions/NEXUS.18.427.7/NEXUS.18.427.7.845-5-12.txt) |  |  |  |  |  | 1840 |

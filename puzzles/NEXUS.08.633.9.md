@@ -41,16 +41,16 @@
 | [📄 584/7/59 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.584-7-59.txt) |  |  |  |  |  | 1311 |
 | [📄 585/9/44 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.585-9-44.txt) |  |  |  |  |  | 1312 |
 | [📄 592/9/43 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.592-9-43.txt) |  |  |  |  |  | 1314 |
-| [📄 594/8/55 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.594-8-55.txt) | ai |  |  |  |  | 1316 |
-| [📄 598/8/54 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.598-8-54.txt) | ai |  |  |  |  | 1317 |
+| [📄 594/8/55 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.594-8-55.txt) |  |  |  |  |  | 1316 |
+| [📄 598/8/54 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.598-8-54.txt) |  |  |  |  |  | 1317 |
 | [📄 600/9/42 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.600-9-42.txt) |  |  |  |  |  | 1319 |
-| [📄 604/8/53 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.604-8-53.txt) | ai |  |  |  |  | 1320 |
-| [📄 611/8/52 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.611-8-52.txt) | ai |  |  |  |  | 1322 |
+| [📄 604/8/53 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.604-8-53.txt) |  |  |  |  |  | 1320 |
+| [📄 611/8/52 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.611-8-52.txt) |  |  |  |  |  | 1322 |
 | [📄 614/9/41 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.614-9-41.txt) |  |  |  |  |  | 1324 |
-| [📄 618/8/51 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.618-8-51.txt) | ai |  |  |  |  | 1325 |
+| [📄 618/8/51 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.618-8-51.txt) |  |  |  |  |  | 1325 |
 | [📄 629/9/40 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.629-9-40.txt) |  |  |  |  |  | 1326 |
 | [📄 631/7/56 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.631-7-56.txt) |  |  |  |  |  | 1327 |
-| [📄 634/8/50 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.634-8-50.txt) | ai |  |  |  |  | 1330 |
+| [📄 634/8/50 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.634-8-50.txt) |  |  |  |  |  | 1330 |
 | [📄 647/8/42 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.647-8-42.txt) |  |  |  |  |  | 1334 |
 | [📄 649/9/39 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.649-9-39.txt) |  |  |  |  |  | 1335 |
 | [📄 653/8/40 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.653-8-40.txt) |  |  |  |  |  | 1336 |
@@ -80,7 +80,7 @@
 | [📄 1065/7/27 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.1065-7-27.txt) |  |  |  |  |  | 1374 |
 | [📄 1071/**5**/29 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.1071-5-29.txt) |  |  |  |  |  | 1376 |
 | [📄 1110/**5**/28 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.1110-5-28.txt) |  |  |  |  |  | 1378 |
-| [📄 1157/6/27 wincon (gemini-4-argon)](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.1157-6-27.txt) | ai |  |  |  |  | 1379 |
+| [📄 1157/6/27 wincon (gemini-4-argon)](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.1157-6-27.txt) |  |  |  |  |  | 1379 |
 | [📄 1198/**5**/27 Brian142857](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.1198-5-27.txt) |  |  |  |  |  | 1381 |
 | [📄 1487/**5**/23 LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.1487-5-23.txt) |  |  |  |  |  | 1382 |
 | [📄 1565/**5**/22 LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.1565-5-22.txt) |  |  |  |  |  | 1383 |
@@ -116,9 +116,9 @@
 | [📄 582/9/41 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.582-9-41-c.txt) |  |  |  |  |  | 1310 |
 | [📄 592/9/40 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.592-9-40-c.txt) |  |  |  |  |  | 1313 |
 | [📄 593/9/39 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.593-9-39-c.txt) |  |  |  |  |  | 1315 |
-| [📄 599/8/53 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.599-8-53-c.txt) | ai |  |  |  |  | 1318 |
-| [📄 608/8/51 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.608-8-51-c.txt) | ai |  |  |  |  | 1321 |
-| [📄 613/8/50 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.613-8-50-c.txt) | ai |  |  |  |  | 1323 |
+| [📄 599/8/53 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.599-8-53-c.txt) |  |  |  |  |  | 1318 |
+| [📄 608/8/51 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.608-8-51-c.txt) |  |  |  |  |  | 1321 |
+| [📄 613/8/50 12345ieee/gpt-6-astra](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.613-8-50-c.txt) |  |  |  |  |  | 1323 |
 | [📄 631/8/42 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.631-8-42-c.txt) |  |  |  |  |  | 1328 |
 | [📄 634/8/41 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.634-8-41-c.txt) |  |  |  |  |  | 1329 |
 | [📄 637/8/39 Brian142857/LongingForRest](../solutions/NEXUS.08.633.9/NEXUS.08.633.9.637-8-39-c.txt) |  |  |  |  |  | 1331 |

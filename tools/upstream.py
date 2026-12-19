@@ -8,13 +8,6 @@ from .sim import MAX_SIZE, digest, measure, parse_score
 URL = "https://github.com/zachtronics-leaderboards/tis100-leaderboard"
 
 
-def attribution(credits):
-    result = dict(credits=credits)
-    if re.search(r"\b(astra|gemini|sol|neon)\b", credits, re.I):
-        result["method"] = "ai"
-    return result
-
-
 def sync(board, saves, repo, work, verify=measure):
     def git(*args):
         return subprocess.check_output(["git", "-C", repo, *args])
@@ -46,7 +39,7 @@ def sync(board, saves, repo, work, verify=measure):
                     continue
                 saves[digest(data)] = data
             entry.update(
-                attribution(credits), source=dict(revision=revision, upstream_score=raw)
+                credits=credits, source=dict(revision=revision, upstream_score=raw)
             )
             candidates.append(entry)
     if trees != previous:

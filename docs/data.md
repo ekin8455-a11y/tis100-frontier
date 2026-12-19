@@ -10,7 +10,7 @@ In schema version 3, `upstream.revision` is the upstream commit used for the las
 
 ## Entries
 
-Filter by `active` for current scores. Each entry has a stable numeric ID, [puzzle ID](../puzzles.json), category (`normal`, `c`, `h`), score array in cycles/nodes/instructions order, credits, source, and optional method, model and ancestry. Imported credits retain the exact upstream spelling and formatting. Recognized AI names in upstream credits imply method `ai`.
+Filter by `active` for current scores. Each entry has a stable numeric ID, [puzzle ID](../puzzles.json), category (`normal`, `c`, `h`), score array in cycles/nodes/instructions order, credits, source, and optional method, model and ancestry. Imported credits retain the exact upstream spelling and formatting. Upstream imports omit `method` because upstream `solutions.psv` does not record structured method metadata. Only Frontier submissions record a declared `method`.
 
 For submissions, `source.submitter` is the GitHub account that opened `source.pr`. The optional `based_on` array contains numeric entry IDs or pinned community save URLs. Resolve IDs against the full list, including archived entries. Each submission stores the combined credits at acceptance, while program links follow later moves into the archive.
 
