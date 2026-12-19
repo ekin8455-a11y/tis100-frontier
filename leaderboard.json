@@ -81693,8 +81693,8 @@
         "submitter": "gregbartell"
       },
       "id": 2618,
-      "active": true,
-      "file": "solutions/53897/53897.1120-11-148.txt"
+      "active": false,
+      "file": "archive/2618.txt"
     },
     {
       "puzzle": "70601",
@@ -82391,8 +82391,8 @@
         "submitter": "gregbartell"
       },
       "id": 2637,
-      "active": true,
-      "file": "solutions/53897/53897.1116-11-150.txt"
+      "active": false,
+      "file": "archive/2637.txt"
     },
     {
       "puzzle": "33762",
@@ -82429,6 +82429,42 @@
       "id": 2638,
       "active": true,
       "file": "solutions/33762/33762.120-11-108.txt"
+    },
+    {
+      "puzzle": "53897",
+      "score": [
+        1115,
+        11,
+        148
+      ],
+      "category": "normal",
+      "sha256": "5d69df4406c2a7eb2bdcffc7a2cf07bcad8a3b25bcd69ff235845ca0f472a596",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "39813224..39818223"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Via the local -9 bottom delimiter variant of 2637 and its 149-instruction LAST relay. Removed the wait on 1 after sending both copies of the fourth height.",
+      "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2637
+      ],
+      "source": {
+        "pr": 139,
+        "head": "0e25fa516f962c11a305b1566e8f0752ada0764c",
+        "submitter": "gregbartell"
+      },
+      "id": 2639,
+      "active": true,
+      "file": "solutions/53897/53897.1115-11-148.txt"
     }
   ],
   "upstream": {
