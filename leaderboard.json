@@ -11967,8 +11967,8 @@
         "upstream_score": "1381/2/14"
       },
       "id": 416,
-      "active": true,
-      "file": "solutions/51781/51781.1381-2-14.txt"
+      "active": false,
+      "file": "archive/416.txt"
     },
     {
       "puzzle": "51781",
@@ -80204,6 +80204,41 @@
       "id": 2577,
       "active": true,
       "file": "solutions/51781/51781.1536-2-12.txt"
+    },
+    {
+      "puzzle": "51781",
+      "score": [
+        1364,
+        2,
+        14
+      ],
+      "category": "normal",
+      "sha256": "d101fb3a9a8c25727363fa765408bff35594022731a7d5916af3f0aec19f9913",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 0,
+        "ran": 0,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Applied the row ending from my 1724/2/10 to 416's three-white loop. The last accumulator output ends each row.",
+      "credits": "LongingForRest / GuiltyBystander / MAKESPEARE / Astra 6.3",
+      "based_on": [
+        416,
+        423,
+        424
+      ],
+      "source": {
+        "pr": 78,
+        "head": "ce12425700275270f2e365f9e5081ed8aee4a2e8",
+        "submitter": "gregbartell"
+      },
+      "id": 2578,
+      "active": true,
+      "file": "solutions/51781/51781.1364-2-14.txt"
     }
   ],
   "upstream": {
