@@ -80347,6 +80347,42 @@
       "id": 2581,
       "active": true,
       "file": "solutions/63534/63534.429-9-117.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        431,
+        9,
+        116
+      ],
+      "category": "normal",
+      "sha256": "4e1cbdef05491bf2efda01ee9226fa547a7782ddcefeec96e3c215677c41e20c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1948286054..1948291053"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 0 duplicates every word from word 7. Node 3 keeps its longer zero path.",
+      "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        863
+      ],
+      "source": {
+        "pr": 82,
+        "head": "eb3270ab28eeae99da7b72b4d7133dbd244f3b97",
+        "submitter": "gregbartell"
+      },
+      "id": 2582,
+      "active": true,
+      "file": "solutions/63534/63534.431-9-116.txt"
     }
   ],
   "upstream": {
