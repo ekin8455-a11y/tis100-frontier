@@ -81586,6 +81586,43 @@
       "id": 2615,
       "active": true,
       "file": "solutions/43786/43786.205-8-68.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        216,
+        8,
+        66
+      ],
+      "category": "normal",
+      "sha256": "405ee92611c1572b922379e4867272dbfc05193aac4dd224b965b955a1125178",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "49689642..49694641"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Combined the 871 merger and 855 stack lane with a new -3-d direct table. Digit zero jumps straight to the correction write at node 4 and subtraction at node 6.",
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
+      "based_on": [
+        871,
+        855
+      ],
+      "source": {
+        "pr": 116,
+        "head": "16235143075a7732ae048f824216e9a5d91b8800",
+        "submitter": "gregbartell"
+      },
+      "id": 2616,
+      "active": true,
+      "file": "solutions/43786/43786.216-8-66.txt"
     }
   ],
   "upstream": {
