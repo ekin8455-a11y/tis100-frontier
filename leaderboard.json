@@ -24954,8 +24954,8 @@
         "submitter": "gregbartell"
       },
       "id": 855,
-      "active": true,
-      "file": "solutions/43786/43786.206-8-71.txt"
+      "active": false,
+      "file": "archive/855.txt"
     },
     {
       "puzzle": "52544",
@@ -81217,6 +81217,42 @@
       "id": 2605,
       "active": true,
       "file": "solutions/41427/41427.154-11-144.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        189,
+        8,
+        71
+      ],
+      "category": "normal",
+      "sha256": "8564f48fc39101623eb4d47a25edc4ce0924b134519e09c01150cf5652445138",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "598855722..598860721"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Adapted the stack correction table from entry 871 to the direct lane. For digit 3 the direct lane computes 4x minus x, as in the correction timing study of entry 811.",
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6.3",
+      "based_on": [
+        871
+      ],
+      "source": {
+        "pr": 106,
+        "head": "4cb96f2ec6b3b2376caca030e74a9e60211ea24b",
+        "submitter": "gregbartell"
+      },
+      "id": 2606,
+      "active": true,
+      "file": "solutions/43786/43786.189-8-71.txt"
     }
   ],
   "upstream": {
