@@ -1419,8 +1419,8 @@
         "upstream_score": "140/9/61/c"
       },
       "id": 49,
-      "active": true,
-      "file": "solutions/22280/22280.140-9-61-c.txt"
+      "active": false,
+      "file": "archive/49.txt"
     },
     {
       "puzzle": "22280",
@@ -82135,6 +82135,43 @@
       "id": 2630,
       "active": true,
       "file": "solutions/22280/22280.142-9-43.txt"
+    },
+    {
+      "puzzle": "22280",
+      "score": [
+        140,
+        9,
+        47
+      ],
+      "category": "normal",
+      "sha256": "8329c2139f5c97d22fd316abc68234a407396f6350031b406e747fd3f2388c6e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1442784975..1442789974"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Used the even tests from the local 140/9/47 predecessor of 817 (ca98d7a4). Node 6 takes a second selector directly after a sum, as in the study’s sum-dispatch variant.",
+      "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        51,
+        817
+      ],
+      "source": {
+        "pr": 131,
+        "head": "76d08030e5886cc8a3f43b06bf1a249f97c95959",
+        "submitter": "gregbartell"
+      },
+      "id": 2631,
+      "active": true,
+      "file": "solutions/22280/22280.140-9-47.txt"
     }
   ],
   "upstream": {
