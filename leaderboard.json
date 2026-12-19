@@ -82172,6 +82172,43 @@
       "id": 2631,
       "active": true,
       "file": "solutions/22280/22280.140-9-47.txt"
+    },
+    {
+      "puzzle": "22280",
+      "score": [
+        141,
+        9,
+        44
+      ],
+      "category": "normal",
+      "sha256": "bbef3096d14c0f3e0c326ccf7b6fe375a67a4f9a398cb248f24a93888d13ce1c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1113463364..1113468363"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Used the even tests from the local 140/9/47 predecessor of 817 (ca98d7a4). One odd dispatch now wraps on B and jumps back after a sum.",
+      "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        51,
+        817
+      ],
+      "source": {
+        "pr": 132,
+        "head": "3400fc5abbdff4495b23f812502c65de3e28bc4c",
+        "submitter": "gregbartell"
+      },
+      "id": 2632,
+      "active": true,
+      "file": "solutions/22280/22280.141-9-44.txt"
     }
   ],
   "upstream": {
