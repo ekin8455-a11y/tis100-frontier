@@ -81362,8 +81362,8 @@
         "submitter": "gregbartell"
       },
       "id": 2609,
-      "active": true,
-      "file": "solutions/43786/43786.210-8-68.txt"
+      "active": false,
+      "file": "archive/2609.txt"
     },
     {
       "puzzle": "43786",
@@ -81549,6 +81549,43 @@
       "id": 2614,
       "active": true,
       "file": "solutions/62711/62711.252-9-119.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        205,
+        8,
+        68
+      ],
+      "category": "normal",
+      "sha256": "34e91e90c82a60be52392ce90451ef2bee6331d39b6fe46514297fd610e5d677",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1795245127..1795250126"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Adapted 871 with a -3-d stack table derived from 855 and the compact direct lane of the local Multiplier study. Node 5 adds one after reading the digit to delay the relay.",
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
+      "based_on": [
+        871,
+        855
+      ],
+      "source": {
+        "pr": 115,
+        "head": "99ca00e618b53d1ef20483bc6172a3334b2a5028",
+        "submitter": "gregbartell"
+      },
+      "id": 2615,
+      "active": true,
+      "file": "solutions/43786/43786.205-8-68.txt"
     }
   ],
   "upstream": {
