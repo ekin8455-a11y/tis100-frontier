@@ -1535,8 +1535,8 @@
         "upstream_score": "146/9/41"
       },
       "id": 53,
-      "active": true,
-      "file": "solutions/22280/22280.146-9-41.txt"
+      "active": false,
+      "file": "archive/53.txt"
     },
     {
       "puzzle": "22280",
@@ -82209,6 +82209,43 @@
       "id": 2632,
       "active": true,
       "file": "solutions/22280/22280.141-9-44.txt"
+    },
+    {
+      "puzzle": "22280",
+      "score": [
+        144,
+        9,
+        41
+      ],
+      "category": "normal",
+      "sha256": "83eaa59387b51708db1fbd23cf3393fa115deab3fa2c9867458a097e76a09be9",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "603864689..603869688"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 6 preloads B from node 7 and shares its output on sums and B-only rows. Node 8 keeps the two tests from the local 140/9/47 predecessor of 817 (ca98d7a4).",
+      "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        51,
+        817
+      ],
+      "source": {
+        "pr": 133,
+        "head": "f05721b9b1a714e633e6bcb9e61bc3919c673f41",
+        "submitter": "gregbartell"
+      },
+      "id": 2633,
+      "active": true,
+      "file": "solutions/22280/22280.144-9-41.txt"
     }
   ],
   "upstream": {
