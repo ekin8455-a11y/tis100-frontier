@@ -83030,6 +83030,42 @@
       "id": 2654,
       "active": true,
       "file": "solutions/53897/53897.1115-11-147.txt"
+    },
+    {
+      "puzzle": "53897",
+      "score": [
+        1114,
+        11,
+        149
+      ],
+      "category": "normal",
+      "sha256": "1ddc9c6b698c419531a067ffb1b2f5bc513a8864b6431c1296a87f1887f3e96f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1349447563..1349452562"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "From 2639 via a local shorter startup echo and a three-copy h4 experiment. Sending the delimiter from 5 keeps it busy while 7 takes the command from 6.",
+      "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2639
+      ],
+      "source": {
+        "pr": 155,
+        "head": "53b6ef095d4802e3a142011f26f13e4c4df3664d",
+        "submitter": "gregbartell"
+      },
+      "id": 2655,
+      "active": true,
+      "file": "solutions/53897/53897.1114-11-149.txt"
     }
   ],
   "upstream": {
