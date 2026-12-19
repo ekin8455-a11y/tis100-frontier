@@ -80419,6 +80419,42 @@
       "id": 2583,
       "active": true,
       "file": "solutions/63534/63534.434-9-115.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        419,
+        9,
+        119
+      ],
+      "category": "c",
+      "sha256": "5b7b25889108e941c78ce6901ab71450d04051fa5e8515374233781108c0c407",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "721579651..721584650"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4501,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "After testing all delimiters from word 7, I restored the ordinary seventh pair while keeping the shorter return jump at node 3.",
+      "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        863
+      ],
+      "source": {
+        "pr": 84,
+        "head": "5b7c5a8d46eb9bbca77d86e01a53c1eafe0be9a8",
+        "submitter": "gregbartell"
+      },
+      "id": 2584,
+      "active": true,
+      "file": "solutions/63534/63534.419-9-119-c.txt"
     }
   ],
   "upstream": {
