@@ -81511,8 +81511,8 @@
         "submitter": "gregbartell"
       },
       "id": 2613,
-      "active": true,
-      "file": "solutions/62711/62711.248-9-123-c.txt"
+      "active": false,
+      "file": "archive/2613.txt"
     },
     {
       "puzzle": "62711",
@@ -83102,6 +83102,43 @@
       "id": 2656,
       "active": true,
       "file": "solutions/21340/21340.177-7-93-c.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        248,
+        9,
+        118
+      ],
+      "category": "c",
+      "sha256": "5c28535c0ac75aa268266dbd97a4fa6b6b9ed35f26412daac99a2a0c6659fad2",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "864322331..864327330"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 1989,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Via the shared output version of 2613. Node 6 checks several words in a loop. Node 7 saves entry 5 before sending, as in the cycle 8 variant of 2614.",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2613,
+        2614
+      ],
+      "source": {
+        "pr": 157,
+        "head": "0f505a17bbe7240d53fbef937b678f2091371a81",
+        "submitter": "gregbartell"
+      },
+      "id": 2657,
+      "active": true,
+      "file": "solutions/62711/62711.248-9-118-c.txt"
     }
   ],
   "upstream": {
