@@ -25418,8 +25418,8 @@
         "submitter": "Xyntax"
       },
       "id": 868,
-      "active": true,
-      "file": "solutions/41427/41427.155-11-146.txt"
+      "active": false,
+      "file": "archive/868.txt"
     },
     {
       "puzzle": "62711",
@@ -80489,8 +80489,8 @@
         "submitter": "gregbartell"
       },
       "id": 2585,
-      "active": true,
-      "file": "solutions/41427/41427.154-11-148.txt"
+      "active": false,
+      "file": "archive/2585.txt"
     },
     {
       "puzzle": "41427",
@@ -80525,8 +80525,8 @@
         "submitter": "gregbartell"
       },
       "id": 2586,
-      "active": true,
-      "file": "solutions/41427/41427.154-11-144-c.txt"
+      "active": false,
+      "file": "archive/2586.txt"
     },
     {
       "puzzle": "61212",
@@ -81181,6 +81181,42 @@
       "id": 2604,
       "active": true,
       "file": "solutions/42656/42656.173-9-94.txt"
+    },
+    {
+      "puzzle": "41427",
+      "score": [
+        154,
+        11,
+        144
+      ],
+      "category": "normal",
+      "sha256": "33fcecc59f557020ba5699d128ffb78d2334989744e684041d5ac93277903a77",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "45632176..45637175"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I reused node 10's countdown to space the pulses. I then removed both clock reads from the pair recovery at node 9.",
+      "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2585
+      ],
+      "source": {
+        "pr": 105,
+        "head": "917f903cd0a8ef72cba9ed7a58f423ba14c50c1a",
+        "submitter": "gregbartell"
+      },
+      "id": 2605,
+      "active": true,
+      "file": "solutions/41427/41427.154-11-144.txt"
     }
   ],
   "upstream": {
