@@ -5,8 +5,9 @@ import tempfile
 from pathlib import Path
 
 from .board import refresh
+from .catalog import PUZZLES, ROOT
 from .pages import render
-from .sim import PUZZLES, ROOT, build, measure
+from .sim import build, measure
 from .storage import load, save
 from .upstream import URL, sync
 
@@ -38,6 +39,11 @@ def main():
     reg.add_argument("puzzle", choices=PUZZLES)
     reg.add_argument("seed", type=int)
     args = parser.parse_args()
+    if args.cmd == "regression":
+        if PUZZLES[args.puzzle].get("fixed_output"):
+            parser.error("Cannot add a Regression Seed to a Fixed-Output Puzzle")
+        if not 1000 <= args.seed < 2**32:
+            parser.error("Invalid seed: expected 1000 through 4294967295")
     board, saves = load()
     if args.cmd == "render":
         render(board)
@@ -60,12 +66,8 @@ def main():
         file = ROOT / "regressions.json"
         suite = json.loads(file.read_text())
         seeds = suite.setdefault(args.puzzle, [])
-        if (
-            args.puzzle in ("50370", "51781")
-            or not 1000 <= args.seed < 2**32
-            or args.seed in seeds
-        ):
-            parser.error("Invalid or duplicate seed")
+        if args.seed in seeds:
+            parser.error("Duplicate seed")
         seeds.append(args.seed)
         file.write_text(json.dumps(suite, indent=2) + "\n")
         reverify(board, args.puzzle)

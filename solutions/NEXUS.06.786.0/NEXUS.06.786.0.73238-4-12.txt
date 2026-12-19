@@ -1,0 +1,39 @@
+@0
+
+
+@1
+MOV UP   RIGHT
+MOV RIGHT NIL
+
+@2
+E: MOV 97   ANY
+   ADD ANY
+   ADD -100
+   JEZ E
+G: SUB 1
+   JGZ G
+
+@3
+
+
+@4
+
+
+@5
+MOV ANY ACC
+ADD 1
+MOV ACC DOWN
+
+@6
+
+
+@7
+
+
+@8
+
+
+@9
+MOV UP ANY
+
+@10

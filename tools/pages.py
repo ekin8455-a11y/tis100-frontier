@@ -1,9 +1,10 @@
 import html
 import re
 from math import prod
+from pathlib import Path
 
 from .board import CATEGORIES
-from .sim import PUZZLES, ROOT
+from .catalog import PUZZLE_SETS, ROOT, SEGMENT_MAP
 
 
 def escape(text):
@@ -33,11 +34,12 @@ def highlights(rows, axis):
     return result
 
 
-def summary(entries, prefix):
+def summary(puzzles, entries, prefix):
     lines = ["| Puzzle | Cycles | Nodes | Instructions |", "|---|---|---|---|"]
-    for p, name in PUZZLES.items():
+    for puzzle in puzzles:
+        p, name = puzzle["id"], puzzle["name"]
         rows = [e for e in entries if e["puzzle"] == p]
-        cells = [f"[{name}]({prefix}puzzles/{p}.md)"]
+        cells = [f"[{escape(name)}]({prefix}puzzles/{p}.md)"]
         for i in range(3):
             cells.append("<br>".join(link(e, prefix, {i}) for e in highlights(rows, i)))
         lines.append("| " + " | ".join(cells) + " |")
@@ -55,7 +57,7 @@ def base_links(entry, by_id):
             else:
                 links.append(f"{score} (score only)")
         else:
-            score = ref.rsplit("/", 1)[1].split(".")[1].replace("-", "/")
+            score = ref.rsplit(".", 2)[1].replace("-", "/")
             links.append(f"[{score}]({ref})")
     return "<br>".join(links)
 
@@ -68,56 +70,98 @@ def submitted_by(entry):
     return f"[{escape(source['submitter'])}]({url})"
 
 
+TITLES = {"normal": "Normal", "c": "Cheat (/c)", "h": "Hardcoded (/h)"}
+PAGES = {"normal": "README.md", "c": "c.md", "h": "h.md"}
+
+
+def summary_directory(puzzle_set):
+    return Path() if puzzle_set == SEGMENT_MAP else Path("sets") / puzzle_set["slug"]
+
+
+def set_link(puzzle_set, prefix):
+    readme = summary_directory(puzzle_set) / PAGES["normal"]
+    return f"[{puzzle_set['name']}]({prefix}{readme})"
+
+
+def render_summaries(puzzle_set, by_category):
+    relative = summary_directory(puzzle_set)
+    prefix = "../" * len(relative.parts)
+    directory = ROOT / relative
+    directory.mkdir(parents=True, exist_ok=True)
+    navigation = " · ".join(
+        set_link(other, prefix) if other != puzzle_set else f"**{other['name']}**"
+        for other in PUZZLE_SETS
+    )
+    for category, rows in by_category.items():
+        categories = " · ".join(
+            f"[{TITLES[cat]} records]({page})"
+            for cat, page in PAGES.items()
+            if cat != category
+        )
+        table = summary(puzzle_set["puzzles"], rows, prefix)
+        if directory == ROOT and category == "normal":
+            template = (ROOT / "docs/overview.md").read_text()
+            content = (
+                template.replace("<!-- sets -->", navigation)
+                .replace("<!-- categories -->", categories)
+                .replace("<!-- scores -->", table)
+            )
+        else:
+            content = (
+                f"# {puzzle_set['name']} · {TITLES[category]} records\n\n"
+                f"{navigation}\n\n{categories}\n\n{table}\n"
+            )
+        (directory / PAGES[category]).write_text(content)
+
+
+def render_puzzle(puzzle_set, puzzle, by_category, by_id):
+    links = ["[Leaderboard](../README.md)"]
+    if puzzle_set != SEGMENT_MAP:
+        links.append(set_link(puzzle_set, "../"))
+    links.append("[Scoring](../docs/scoring.md)")
+    p, name = puzzle["id"], puzzle["name"]
+    lines = [
+        f"# {p} {escape(name)}" if p != name else f"# {escape(name)}",
+        "",
+        " · ".join(links),
+    ]
+    for cat, entries in by_category.items():
+        rows = sorted(
+            (e for e in entries if e["puzzle"] == p), key=lambda e: e["score"]
+        )
+        if not rows:
+            continue
+        lines.extend(
+            [
+                "",
+                f"## {TITLES[cat]}",
+                "",
+                "| Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |",
+                "|---|---|---|---|---|---|---|",
+            ]
+        )
+        minima = [min(e["score"][i] for e in rows) for i in range(3)]
+        for e in rows:
+            axes = {i for i, n in enumerate(e["score"]) if n == minima[i]}
+            cells = [
+                link(e, "../", axes),
+                escape(e.get("method", "")),
+                escape(e.get("model", "")),
+                base_links(e, by_id),
+                escape(e.get("ancestry", "")),
+                submitted_by(e),
+                str(e["id"]),
+            ]
+            lines.append("| " + " | ".join(cells) + " |")
+    (ROOT / f"puzzles/{p}.md").write_text("\n".join(lines) + "\n")
+
+
 def render(board):
     by_id = {e["id"]: e for e in board["entries"]}
     active = [e for e in board["entries"] if e["active"]]
-    groups = {k: [e for e in active if e["category"] == k] for k in CATEGORIES}
-    titles = {"normal": "Normal", "c": "Cheat (/c)", "h": "Hardcoded (/h)"}
-    for category, rows in groups.items():
-        if category == "normal":
-            template = (ROOT / "docs/overview.md").read_text()
-            (ROOT / "README.md").write_text(
-                template.replace("<!-- scores -->", summary(rows, ""))
-            )
-        else:
-            (ROOT / f"{category}.md").write_text(
-                f"# {titles[category]}\n\n[Leaderboard](README.md)\n\n"
-                + summary(rows, "")
-                + "\n"
-            )
+    by_category = {k: [e for e in active if e["category"] == k] for k in CATEGORIES}
     (ROOT / "puzzles").mkdir(exist_ok=True)
-    for p, name in PUZZLES.items():
-        lines = [
-            f"# {p} {name}" if p != name else "# UNKNOWN",
-            "",
-            "[Leaderboard](../README.md) · [Scoring](../docs/scoring.md)",
-        ]
-        for cat, entries in groups.items():
-            rows = sorted(
-                (e for e in entries if e["puzzle"] == p), key=lambda e: e["score"]
-            )
-            if not rows:
-                continue
-            lines.extend(
-                [
-                    "",
-                    f"## {titles[cat]}",
-                    "",
-                    "| Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |",
-                    "|---|---|---|---|---|---|---|",
-                ]
-            )
-            minima = [min(e["score"][i] for e in rows) for i in range(3)]
-            for e in rows:
-                axes = {i for i, n in enumerate(e["score"]) if n == minima[i]}
-                cells = [
-                    link(e, "../", axes),
-                    escape(e.get("method", "")),
-                    escape(e.get("model", "")),
-                    base_links(e, by_id),
-                    escape(e.get("ancestry", "")),
-                    submitted_by(e),
-                    str(e["id"]),
-                ]
-                lines.append("| " + " | ".join(cells) + " |")
-        (ROOT / f"puzzles/{p}.md").write_text("\n".join(lines) + "\n")
+    for puzzle_set in PUZZLE_SETS:
+        render_summaries(puzzle_set, by_category)
+        for puzzle in puzzle_set["puzzles"]:
+            render_puzzle(puzzle_set, puzzle, by_category, by_id)

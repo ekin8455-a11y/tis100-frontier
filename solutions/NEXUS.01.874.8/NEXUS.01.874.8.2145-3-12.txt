@@ -1,0 +1,37 @@
+@0
+
+
+@1
+MOV UP ACC
+ADD ACC
+L: MOV ACC DOWN
+SUB 4
+JGZ L
+MOV 999 DOWN
+
+@2
+
+
+@3
+
+
+@4
+MOV UP DOWN
+
+@5
+
+
+@6
+
+
+@7
+
+
+@8
+MOV  -998 ACC
+D:SUB 1
+ADD UP
+JLZ D
+MOV ACC DOWN
+
+@9

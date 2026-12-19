@@ -5,7 +5,9 @@
 3. Open a pull request against `main`. Check the MIT license box if you have the right to license the solution under MIT.
 4. Read the bot's comment. You can correct the file or edit the form on an open PR. For a closed rejection, reopen with an improved solution.
 
-The bot detects the puzzle and checks [every frontier the program qualifies for](docs/scoring.md). It commits accepted saves under canonical filenames, labels the PR **accepted**, and closes it. The submission branch stays separate from the leaderboard history.
+The bot tests one save across all three Puzzle Sets. TIS-100 Segment Map and TIS-NET Directory contain Built-in Puzzles. Tournament 2018 uses Custom Puzzles defined by [vendored Lua Specs](specs/tournament-2018). Submit only the save, even if it solves multiple puzzles.
+
+The bot checks [every frontier the program qualifies for](docs/scoring.md). It commits accepted saves under canonical filenames, labels the PR **accepted**, and closes it. The submission branch stays separate from the leaderboard history.
 
 ## Give credit
 
@@ -14,7 +16,7 @@ Fill in **Credits** or **Model**. GitHub records the submitter separately. If yo
 - **Credits** lists contributors separated by `/`. Include yourself if you contributed to the solution. Use up to 500 characters.
 - **Method** accepts `human`, `ai`, `hybrid`, or `other`.
 - **Model** names the model or tool that produced this version in up to 100 characters. The leaderboard adds it to the credits.
-- **Based on** links to predecessors. Enter comma-separated entry IDs from the puzzle page, including archived IDs if needed. The leaderboard carries their credits forward and removes duplicates. For an upstream save missing here, paste its GitHub file URL pinned to a full commit and include its contributors in Credits. Use up to 500 characters.
+- **Based on** links to predecessors. Enter comma-separated entry IDs from the puzzle page, including archived IDs if needed. The leaderboard carries their credits forward and removes duplicates. For an upstream save from any of these Puzzle Sets, paste its GitHub file URL pinned to a full commit and include its contributors in Credits. Keep the entire puzzle ID, including dots in IDs like `NEXUS.00.526.6`. Use up to 500 characters.
 - **Ancestry** describes other sources or intermediate versions in up to 200 characters.
 
 For example, if a model improved entry 361, enter `361` under Based on and the model name under Model. Leave Credits blank unless there are additional contributors. For an independent solution, leave Based on blank.
@@ -23,7 +25,7 @@ Keep each value on one line. Put any explanation below the horizontal rule. The 
 
 ## Local verification
 
-Use Python 3.11 or later, Git, CMake and a C++23 compiler on Linux. The first run fetches and builds the pinned simulator. Set `CXX=g++-14` if your default compiler is older. Later runs reuse the executable.
+Use Python 3.11 or later, Git, Make, CMake, a C compiler and a C++23 compiler on Linux. The first run builds the pinned simulator and LuaJIT from source. You do not need a system LuaJIT package. Set `CXX=g++-14` if your default compiler is older. Later runs reuse the executable.
 
 Add `--json` for the measured scores, receipts and IDs of dominating entries in [the manifest](leaderboard.json). Exit 0 means at least one frontier would improve. Exit 1 means no improvement if verification completed. Fresh seeds or a concurrent submission can change the final result.
 

@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from tools import automation
-from tools.sim import ROOT
+from tools.catalog import ROOT
 from tools.submission import LICENSE
 
 
@@ -72,7 +72,9 @@ class Landing(unittest.TestCase):
             git("init", "-q", "--bare", "../remote")
             git("remote", "add", "origin", "../remote")
             shutil.copytree(ROOT / "docs", root / "docs")
-            (root / "leaderboard.json").write_text('{"entries":[]}')
+            board = json.loads((ROOT / "leaderboard.json").read_text())
+            board["entries"] = []
+            (root / "leaderboard.json").write_text(json.dumps(board))
             git("add", "-A")
             git("commit", "-qm", "test: initialize empty board")
             with patch.dict(os.environ, GITHUB_OUTPUT=str(output)):
@@ -89,7 +91,10 @@ class Landing(unittest.TestCase):
                 with chdir(root):
                     automation.land(1)
             self.assertEqual(git("rev-parse", "origin/main"), git("rev-parse", "HEAD"))
-            entry = json.loads((root / "leaderboard.json").read_text())["entries"][0]
+            landed = json.loads(git("show", "origin/main:leaderboard.json"))
+            self.assertEqual(landed["schema_version"], 3)
+            self.assertEqual(landed["upstream"], board["upstream"])
+            entry = landed["entries"][0]
             self.assertEqual((root / entry["file"]).read_bytes(), data)
             self.assertEqual(entry["credits"], "Pat")
             self.assertEqual(entry["source"]["submitter"], "tester")

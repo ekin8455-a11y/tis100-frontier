@@ -1,0 +1,39 @@
+@0
+
+
+@1
+MOV 1 ACC
+ADD UP
+G: SUB 8
+JGZ G
+ADD 996
+MOV ACC DOWN
+
+@2
+
+
+@3
+
+
+@4
+
+
+@5
+MOV ANY RIGHT
+
+@6
+MOV ACC ANY
+MOV -999 ACC
+L: ADD LEFT
+JLZ L
+
+@7
+
+
+@8
+MOV 10 UP
+
+@9
+MOV UP DOWN
+
+@10

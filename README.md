@@ -4,11 +4,15 @@ A collection of Pareto-frontier TIS-100 solutions. Fully open to human, AI, and 
 
 [Submit a solution](CONTRIBUTING.md) · [Scoring](docs/scoring.md) · [Leaderboard data](leaderboard.json) · [Data format](docs/data.md)
 
+## Puzzle Sets
+
+**TIS-100 Segment Map** · [TIS-NET Directory](sets/tis-net/README.md) · [Tournament 2018](sets/tournament-2018/README.md)
+
 ## Normal records
 
 Each score shows cycles/nodes/instructions, with the column's minimum in bold. Select a score to open the save or a puzzle to see its full frontier.
 
-[Cheat records](c.md) · [Hardcoded records](h.md)
+[Cheat (/c) records](c.md) · [Hardcoded (/h) records](h.md)
 
 | Puzzle | Cycles | Nodes | Instructions |
 |---|---|---|---|

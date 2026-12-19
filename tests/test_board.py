@@ -51,12 +51,13 @@ class Board(unittest.TestCase):
         self.assertEqual(first["file"], "solutions/10981/10981.100-4-8.txt")
 
     def test_summary(self):
+        from tools.catalog import SEGMENT_MAP
         from tools.pages import summary
 
         rows = []
         for score in [[100, 4, 20], [100, 8, 10], [100, 5, 12], [100, 6, 11]]:
             rows.append(dict(entry(score), credits="Alice", file="save.txt"))
-        table = summary(rows, "")
+        table = summary(SEGMENT_MAP["puzzles"], rows, "")
         self.assertIn("[📄 **100**/4/20 Alice](save.txt)", table)
         self.assertIn("[📄 **100**/8/10 Alice](save.txt)", table)
         self.assertIn("[📄 **100**/5/12 Alice](save.txt)", table)

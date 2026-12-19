@@ -1,7 +1,8 @@
 import json
 
+from .catalog import ROOT
 from .pages import render
-from .sim import ROOT, digest
+from .sim import digest
 
 MANIFEST = ROOT / "leaderboard.json"
 
