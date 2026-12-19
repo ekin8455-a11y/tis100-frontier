@@ -83176,6 +83176,43 @@
       "id": 2658,
       "active": true,
       "file": "solutions/40196/40196.141-4-19.txt"
+    },
+    {
+      "puzzle": "40196",
+      "score": [
+        150,
+        4,
+        17
+      ],
+      "category": "normal",
+      "sha256": "028a55b149880205368aeae5c77c4d123157e1fe05425913b87731d2d1aa670b",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "755928959..755933958"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Enumerated the three input states and their output counts. Node 9 decodes a single zero, two zeros or one match from each offset.",
+      "credits": "Brian142857 / jpgrossman / Astra 6.3",
+      "based_on": [
+        260,
+        265
+      ],
+      "source": {
+        "pr": 159,
+        "head": "604d8d65e823af28e65b1092372b0eb264eaf0aa",
+        "submitter": "gregbartell"
+      },
+      "id": 2659,
+      "active": true,
+      "file": "solutions/40196/40196.150-4-17.txt"
     }
   ],
   "upstream": {
