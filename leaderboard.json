@@ -8959,8 +8959,8 @@
         "upstream_score": "183/8/62/a"
       },
       "id": 309,
-      "active": true,
-      "file": "solutions/42656/42656.183-8-62.txt"
+      "active": false,
+      "file": "archive/309.txt"
     },
     {
       "puzzle": "42656",
@@ -80816,6 +80816,42 @@
       "id": 2594,
       "active": true,
       "file": "solutions/42656/42656.180-8-63.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        182,
+        8,
+        61
+      ],
+      "category": "normal",
+      "sha256": "0a54b85e5c90732e1eacd846c46d9408dbc25e28134e269e43eb5a5ca4abe5d2",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "799723191..799728190"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Removed the direct route and its controller, then shortened the opening path for an empty run at node 1.",
+      "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        853
+      ],
+      "source": {
+        "pr": 95,
+        "head": "5969736c26d613d22ed5ab90047455a1f6f97689",
+        "submitter": "gregbartell"
+      },
+      "id": 2595,
+      "active": true,
+      "file": "solutions/42656/42656.182-8-61.txt"
     }
   ],
   "upstream": {
