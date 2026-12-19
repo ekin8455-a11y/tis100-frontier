@@ -81401,6 +81401,42 @@
       "id": 2610,
       "active": true,
       "file": "solutions/43786/43786.214-8-67.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        253,
+        9,
+        117
+      ],
+      "category": "normal",
+      "sha256": "bcbc56c8f385894811041fdd275bf6fa7019b4cf50562eacef38c988378dfb80",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1362867394..1362872393"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Via the 253-cycle high-index layout from 869. Node 6 removes the first wait and serves all words after entry 0 in one loop.",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        869
+      ],
+      "source": {
+        "pr": 111,
+        "head": "fd5896b0c0996ca66c5ec4facb6033e747c06bbe",
+        "submitter": "gregbartell"
+      },
+      "id": 2611,
+      "active": true,
+      "file": "solutions/62711/62711.253-9-117.txt"
     }
   ],
   "upstream": {
