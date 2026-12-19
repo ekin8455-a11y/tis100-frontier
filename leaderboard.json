@@ -12071,8 +12071,8 @@
         "upstream_score": "1553/2/12"
       },
       "id": 420,
-      "active": true,
-      "file": "solutions/51781/51781.1553-2-12.txt"
+      "active": false,
+      "file": "archive/420.txt"
     },
     {
       "puzzle": "51781",
@@ -80169,6 +80169,41 @@
       "id": 2576,
       "active": true,
       "file": "solutions/51781/51781.1724-2-10.txt"
+    },
+    {
+      "puzzle": "51781",
+      "score": [
+        1536,
+        2,
+        12
+      ],
+      "category": "normal",
+      "sha256": "77400c8cf9716594756d511636fff1fd15fe675429f059df8265e4f2ed59287b",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 0,
+        "ran": 0,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Applied the 15-white row counter from my 1724/2/10 to 420's paired loop. LAST suppresses the first white so the next zero becomes Y.",
+      "credits": "easone / Hersmunch / GuiltyBystander / MAKESPEARE / Astra 6.3",
+      "based_on": [
+        420,
+        423,
+        424
+      ],
+      "source": {
+        "pr": 77,
+        "head": "c4e88cbea00887e4de8aaa2df44ff886b9e1b08c",
+        "submitter": "gregbartell"
+      },
+      "id": 2577,
+      "active": true,
+      "file": "solutions/51781/51781.1536-2-12.txt"
     }
   ],
   "upstream": {
