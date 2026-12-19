@@ -4174,8 +4174,8 @@
         "upstream_score": "103/10/113"
       },
       "id": 144,
-      "active": true,
-      "file": "solutions/32050/32050.103-10-113.txt"
+      "active": false,
+      "file": "archive/144.txt"
     },
     {
       "puzzle": "32050",
@@ -4203,8 +4203,8 @@
         "upstream_score": "104/10/112"
       },
       "id": 145,
-      "active": true,
-      "file": "solutions/32050/32050.104-10-112.txt"
+      "active": false,
+      "file": "archive/145.txt"
     },
     {
       "puzzle": "32050",
@@ -81952,6 +81952,43 @@
       "id": 2625,
       "active": true,
       "file": "solutions/32050/32050.102-11-107.txt"
+    },
+    {
+      "puzzle": "32050",
+      "score": [
+        103,
+        10,
+        109
+      ],
+      "category": "normal",
+      "sha256": "fcb6048ea8ff7ce173eae996bb5ea8da3771bd3a0db4bc2b4a7dd953d49bdcba",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "918835521..918840520"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I routed the last three flags through node 6. Node 10 uses negative absolute differences to keep its next block behind node 6.",
+      "credits": "Hersmunch / Astra-6 / Astra 6.3",
+      "based_on": [
+        140,
+        144
+      ],
+      "source": {
+        "pr": 126,
+        "head": "0a7862d92567dd67721768d30342f99e52d62615",
+        "submitter": "gregbartell"
+      },
+      "id": 2626,
+      "active": true,
+      "file": "solutions/32050/32050.103-10-109.txt"
     }
   ],
   "upstream": {
