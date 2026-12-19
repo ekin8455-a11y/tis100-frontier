@@ -80922,8 +80922,8 @@
         "submitter": "gregbartell"
       },
       "id": 2597,
-      "active": true,
-      "file": "solutions/62711/62711.251-9-116-c.txt"
+      "active": false,
+      "file": "archive/2597.txt"
     },
     {
       "puzzle": "70601",
@@ -81437,6 +81437,44 @@
       "id": 2611,
       "active": true,
       "file": "solutions/62711/62711.253-9-117.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        250,
+        9,
+        112
+      ],
+      "category": "c",
+      "sha256": "c75c57434929944fdeb5512093ee0a94ea0c5d4507f5f1aa04ad8bb9abbdf3ae",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1598114444..1598119443"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 5008,
+        "ran": 6000,
+        "first_failure": 2
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Via the earlier cycle 8 opening from 869. Node 4 starts node 7 directly and takes back a zero on cycle 5. The first query arrives on cycle 7.",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        869,
+        2596,
+        2597
+      ],
+      "source": {
+        "pr": 112,
+        "head": "e5b6e5a44603fcccaf13fd9aa6825fd1b2de6b66",
+        "submitter": "gregbartell"
+      },
+      "id": 2612,
+      "active": true,
+      "file": "solutions/62711/62711.250-9-112-c.txt"
     }
   ],
   "upstream": {
