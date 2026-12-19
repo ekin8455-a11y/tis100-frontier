@@ -25593,8 +25593,8 @@
         "submitter": "Xyntax"
       },
       "id": 873,
-      "active": true,
-      "file": "solutions/53897/53897.1125-11-147.txt"
+      "active": false,
+      "file": "archive/873.txt"
     },
     {
       "puzzle": "70601",
@@ -79950,6 +79950,42 @@
       "id": 2570,
       "active": true,
       "file": "solutions/SPEC79324720/SPEC79324720.766-4-17.txt"
+    },
+    {
+      "puzzle": "53897",
+      "score": [
+        1123,
+        11,
+        146
+      ],
+      "category": "normal",
+      "sha256": "dca01384141956430808f7f9b2984008a622deffd016b160b18d710effce00ff",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "176418659..176423658"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Changed the reset after a black fifth pixel. An intermediate version sent the second command from node 3. The final version sends it from node 6.",
+      "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        873
+      ],
+      "source": {
+        "pr": 71,
+        "head": "2657043f9701b241e197f9b55a134bc71e1cdb97",
+        "submitter": "gregbartell"
+      },
+      "id": 2571,
+      "active": true,
+      "file": "solutions/53897/53897.1123-11-146.txt"
     }
   ],
   "upstream": {
