@@ -3,7 +3,7 @@ import re
 from math import prod
 
 from .board import CATEGORIES
-from .sim import PUZZLES, ROOT
+from .catalog import ROOT, SEGMENT_MAP
 
 
 def escape(text):
@@ -35,7 +35,8 @@ def highlights(rows, axis):
 
 def summary(entries, prefix):
     lines = ["| Puzzle | Cycles | Nodes | Instructions |", "|---|---|---|---|"]
-    for p, name in PUZZLES.items():
+    for puzzle in SEGMENT_MAP["puzzles"]:
+        p, name = puzzle["id"], puzzle["name"]
         rows = [e for e in entries if e["puzzle"] == p]
         cells = [f"[{name}]({prefix}puzzles/{p}.md)"]
         for i in range(3):
@@ -86,7 +87,8 @@ def render(board):
                 + "\n"
             )
     (ROOT / "puzzles").mkdir(exist_ok=True)
-    for p, name in PUZZLES.items():
+    for puzzle in SEGMENT_MAP["puzzles"]:
+        p, name = puzzle["id"], puzzle["name"]
         lines = [
             f"# {p} {name}" if p != name else "# UNKNOWN",
             "",

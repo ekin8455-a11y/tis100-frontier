@@ -1,25 +1,261 @@
-{
-  "00150": "SELF-TEST DIAGNOSTIC",
-  "10981": "SIGNAL AMPLIFIER",
-  "20176": "DIFFERENTIAL CONVERTER",
-  "21340": "SIGNAL COMPARATOR",
-  "22280": "SIGNAL MULTIPLEXER",
-  "30647": "SEQUENCE GENERATOR",
-  "31904": "SEQUENCE COUNTER",
-  "32050": "SIGNAL EDGE DETECTOR",
-  "33762": "INTERRUPT HANDLER",
-  "40196": "SIGNAL PATTERN DETECTOR",
-  "41427": "SEQUENCE PEAK DETECTOR",
-  "42656": "SEQUENCE REVERSER",
-  "43786": "SIGNAL MULTIPLIER",
-  "50370": "IMAGE TEST PATTERN 1",
-  "51781": "IMAGE TEST PATTERN 2",
-  "52544": "EXPOSURE MASK VIEWER",
-  "53897": "HISTOGRAM VIEWER",
-  "60099": "SIGNAL WINDOW FILTER",
-  "61212": "SIGNAL DIVIDER",
-  "62711": "SEQUENCE INDEXER",
-  "63534": "SEQUENCE SORTER",
-  "70601": "STORED IMAGE DECODER",
-  "UNKNOWN": "UNKNOWN"
-}
+[
+  {
+    "slug": "segment-map",
+    "name": "TIS-100 Segment Map",
+    "upstream": "TIS_100_SEGMENT_MAP",
+    "puzzles": [
+      {
+        "id": "00150",
+        "name": "SELF-TEST DIAGNOSTIC"
+      },
+      {
+        "id": "10981",
+        "name": "SIGNAL AMPLIFIER"
+      },
+      {
+        "id": "20176",
+        "name": "DIFFERENTIAL CONVERTER"
+      },
+      {
+        "id": "21340",
+        "name": "SIGNAL COMPARATOR"
+      },
+      {
+        "id": "22280",
+        "name": "SIGNAL MULTIPLEXER"
+      },
+      {
+        "id": "30647",
+        "name": "SEQUENCE GENERATOR"
+      },
+      {
+        "id": "31904",
+        "name": "SEQUENCE COUNTER"
+      },
+      {
+        "id": "32050",
+        "name": "SIGNAL EDGE DETECTOR"
+      },
+      {
+        "id": "33762",
+        "name": "INTERRUPT HANDLER"
+      },
+      {
+        "id": "40196",
+        "name": "SIGNAL PATTERN DETECTOR"
+      },
+      {
+        "id": "41427",
+        "name": "SEQUENCE PEAK DETECTOR"
+      },
+      {
+        "id": "42656",
+        "name": "SEQUENCE REVERSER"
+      },
+      {
+        "id": "43786",
+        "name": "SIGNAL MULTIPLIER"
+      },
+      {
+        "id": "50370",
+        "name": "IMAGE TEST PATTERN 1",
+        "fixed_output": true
+      },
+      {
+        "id": "51781",
+        "name": "IMAGE TEST PATTERN 2",
+        "fixed_output": true
+      },
+      {
+        "id": "52544",
+        "name": "EXPOSURE MASK VIEWER",
+        "skips_invalid_seeds": true
+      },
+      {
+        "id": "53897",
+        "name": "HISTOGRAM VIEWER"
+      },
+      {
+        "id": "60099",
+        "name": "SIGNAL WINDOW FILTER"
+      },
+      {
+        "id": "61212",
+        "name": "SIGNAL DIVIDER"
+      },
+      {
+        "id": "62711",
+        "name": "SEQUENCE INDEXER"
+      },
+      {
+        "id": "63534",
+        "name": "SEQUENCE SORTER"
+      },
+      {
+        "id": "70601",
+        "name": "STORED IMAGE DECODER"
+      },
+      {
+        "id": "UNKNOWN",
+        "name": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "slug": "tis-net",
+    "name": "TIS-NET Directory",
+    "upstream": "TIS_NET_DIRECTORY",
+    "puzzles": [
+      {
+        "id": "NEXUS.00.526.6",
+        "name": "SEQUENCE MERGER"
+      },
+      {
+        "id": "NEXUS.01.874.8",
+        "name": "INTEGER SERIES CALCULATOR"
+      },
+      {
+        "id": "NEXUS.02.981.2",
+        "name": "SEQUENCE RANGE LIMITER"
+      },
+      {
+        "id": "NEXUS.03.176.9",
+        "name": "SIGNAL ERROR CORRECTOR"
+      },
+      {
+        "id": "NEXUS.04.340.5",
+        "name": "SUBSEQUENCE EXTRACTOR"
+      },
+      {
+        "id": "NEXUS.05.647.1",
+        "name": "SIGNAL PRESCALER"
+      },
+      {
+        "id": "NEXUS.06.786.0",
+        "name": "SIGNAL AVERAGER"
+      },
+      {
+        "id": "NEXUS.07.050.0",
+        "name": "SUBMAXIMUM SELECTOR"
+      },
+      {
+        "id": "NEXUS.08.633.9",
+        "name": "DECIMAL DECOMPOSER"
+      },
+      {
+        "id": "NEXUS.09.904.9",
+        "name": "SEQUENCE MODE CALCULATOR"
+      },
+      {
+        "id": "NEXUS.10.656.5",
+        "name": "SEQUENCE NORMALIZER"
+      },
+      {
+        "id": "NEXUS.11.711.2",
+        "name": "IMAGE TEST PATTERN 3",
+        "fixed_output": true
+      },
+      {
+        "id": "NEXUS.12.534.4",
+        "name": "IMAGE TEST PATTERN 4",
+        "fixed_output": true
+      },
+      {
+        "id": "NEXUS.13.370.9",
+        "name": "SPATIAL PATH VIEWER"
+      },
+      {
+        "id": "NEXUS.14.781.3",
+        "name": "CHARACTER TERMINAL"
+      },
+      {
+        "id": "NEXUS.15.897.9",
+        "name": "BACK-REFERENCE REIFIER"
+      },
+      {
+        "id": "NEXUS.16.212.8",
+        "name": "DYNAMIC PATTERN DETECTOR"
+      },
+      {
+        "id": "NEXUS.17.135.0",
+        "name": "SEQUENCE GAP INTERPOLATOR"
+      },
+      {
+        "id": "NEXUS.18.427.7",
+        "name": "DECIMAL TO OCTAL CONVERTER"
+      },
+      {
+        "id": "NEXUS.19.762.9",
+        "name": "PROLONGED SEQUENCE SORTER"
+      },
+      {
+        "id": "NEXUS.20.433.1",
+        "name": "PRIME FACTOR CALCULATOR"
+      },
+      {
+        "id": "NEXUS.21.601.6",
+        "name": "SIGNAL EXPONENTIATOR"
+      },
+      {
+        "id": "NEXUS.22.280.8",
+        "name": "T20 NODE EMULATOR"
+      },
+      {
+        "id": "NEXUS.23.727.9",
+        "name": "T31 NODE EMULATOR"
+      },
+      {
+        "id": "NEXUS.24.511.7",
+        "name": "WAVE COLLAPSE SUPERVISOR"
+      }
+    ]
+  },
+  {
+    "slug": "tournament-2018",
+    "name": "Tournament 2018",
+    "upstream": "TOURNAMENT_2018",
+    "puzzles": [
+      {
+        "id": "SPEC49083185",
+        "name": "NUMERAL AMALGAMATOR",
+        "spec": "specs/tournament-2018/49083185.lua"
+      },
+      {
+        "id": "SPEC65521532",
+        "name": "IMAGE TEST PATTERN: HWAIR",
+        "spec": "specs/tournament-2018/65521532.lua",
+        "fixed_output": true
+      },
+      {
+        "id": "SPEC44149538",
+        "name": "UNDECIMAL TWIN ROUNDER",
+        "spec": "specs/tournament-2018/44149538.lua"
+      },
+      {
+        "id": "SPEC26159035",
+        "name": "TRI-SEQUENCE IDENTIFIER",
+        "spec": "specs/tournament-2018/26159035.lua"
+      },
+      {
+        "id": "SPEC35049542",
+        "name": "STRIATION PLOTTER",
+        "spec": "specs/tournament-2018/35049542.lua"
+      },
+      {
+        "id": "SPEC28320828",
+        "name": "OUT-OF-RANGE DIGIT VIEWER A",
+        "spec": "specs/tournament-2018/28320828.lua"
+      },
+      {
+        "id": "SPEC64160260",
+        "name": "INTERSECTION IDENTIFIER",
+        "spec": "specs/tournament-2018/64160260.lua"
+      },
+      {
+        "id": "SPEC79324720",
+        "name": "ERROR: 8 `+.$_ - 79324720",
+        "spec": "specs/tournament-2018/79324720.lua"
+      }
+    ]
+  }
+]

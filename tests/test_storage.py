@@ -1,7 +1,7 @@
 import unittest
 
 from tools.board import frontier
-from tools.sim import PUZZLES
+from tools.catalog import PUZZLES, SEGMENT_MAP
 from tools.storage import load
 
 
@@ -10,7 +10,9 @@ class Inventory(unittest.TestCase):
         board, saves = load()
         active = [e for e in board["entries"] if e["active"]]
         self.assertEqual(frontier(board["entries"]), active)
-        self.assertEqual({e["puzzle"] for e in active}, set(PUZZLES))
+        ids = {e["puzzle"] for e in active}
+        self.assertLessEqual({p["id"] for p in SEGMENT_MAP["puzzles"]}, ids)
+        self.assertLessEqual(ids, PUZZLES.keys())
         self.assertEqual(
             len({e["file"] for e in board["entries"] if e["file"]}),
             sum(bool(e["file"]) for e in board["entries"]),

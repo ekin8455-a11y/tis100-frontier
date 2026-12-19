@@ -6,7 +6,8 @@ from pathlib import Path
 if __name__ == "__main__" and not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from tools.board import accept, dominates
-from tools.sim import PUZZLES, build, measure
+from tools.catalog import PUZZLES
+from tools.sim import build, measure
 from tools.storage import load
 
 

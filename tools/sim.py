@@ -5,12 +5,11 @@ import re
 import secrets
 import subprocess
 import sys
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from .catalog import PUZZLES, ROOT
+
 PIN = (ROOT / "simulator.sha").read_text().strip()
 BIN = ROOT / ".cache" / PIN / "build/TIS-100-CXX"
-PUZZLES = json.loads((ROOT / "puzzles.json").read_text())
 MAX_SIZE = 65536
 
 
@@ -30,7 +29,7 @@ def digest(data):
 
 
 def simulator_command(file, *args, spec=None):
-    command = [BIN]
+    command = [str(BIN)]
     target = file.resolve()
     if os.getenv("FRONTIER_SANDBOX") == "1":
         command = [
@@ -63,18 +62,20 @@ def simulator_command(file, *args, spec=None):
 def measure(file, puzzle, fixed=False):
     if file.stat().st_size > MAX_SIZE:
         raise ValueError("Save exceeds 64 KiB")
+    metadata = PUZZLES[puzzle]
+    spec = ROOT / metadata["spec"] if "spec" in metadata else None
+    level = [] if spec else ["-l", puzzle]
     extra = json.loads((ROOT / "regressions.json").read_text()).get(puzzle, [])
     ranges = []
     args = ["-r", "0"]
-    if not fixed and puzzle not in ("50370", "51781"):
+    if not fixed and not metadata.get("fixed_output"):
         start = 1000 + secrets.randbelow(2**31 - 6000)
         ranges = ["0..999", f"{start}..{start + 4999}", *map(str, extra)]
         args = ["--seeds", ",".join(ranges)]
     result = subprocess.run(
         simulator_command(
             file,
-            "-l",
-            puzzle,
+            *level,
             "-j",
             "1",
             "--info",
@@ -84,6 +85,7 @@ def measure(file, puzzle, fixed=False):
             "--total-limit",
             "1000000000",
             *args,
+            spec=spec,
         ),
         capture_output=True,
         timeout=600,
@@ -101,7 +103,9 @@ def measure(file, puzzle, fixed=False):
         raise RuntimeError("Unexpected simulator response")
     score, category = parse_score(match[1])
     passed, ran = int(match[2] or 0), int(match[3] or 0)
-    if ranges and (not ran or (puzzle != "52544" and ran != 6000 + len(extra))):
+    if ranges and (
+        not ran or (not metadata.get("skips_invalid_seeds") and ran != 6000 + len(extra))
+    ):
         raise RuntimeError("Incomplete verification")
     failed = re.search(
         rb"Random test failed for seed: (\d+)", result.stderr + result.stdout
@@ -114,6 +118,8 @@ def measure(file, puzzle, fixed=False):
         ran=ran,
         first_failure=int(failed[1]) if failed else None,
     )
+    if spec:
+        receipt["spec"] = digest(spec.read_bytes())
     return dict(
         puzzle=puzzle,
         score=score,

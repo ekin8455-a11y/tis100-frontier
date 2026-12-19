@@ -5,6 +5,31 @@ from tools.verify import evaluate, probe
 
 
 class Pipeline(unittest.TestCase):
+    def test_tis_net_directory_includes_regression_seeds(self):
+        (result,) = probe(ROOT / "tests/fixtures/NEXUS.07.050.0.336-11-65.txt")
+        self.assertEqual(result["puzzle"], "NEXUS.07.050.0")
+        self.assertEqual(result["score"], [336, 11, 65])
+        receipt = result["receipt"]
+        self.assertNotIn("spec", receipt)
+        self.assertGreaterEqual(receipt["ran"], 6006)
+        self.assertLessEqual(
+            {"200009", "200031", "200713", "201163", "204958", "207559"},
+            set(receipt["ranges"][2:]),
+        )
+
+    def test_tournament_uses_numeric_lua_spec_seed(self):
+        (result,) = probe(ROOT / "tests/fixtures/SPEC26159035.177-6-43.txt")
+        self.assertEqual(result["puzzle"], "SPEC26159035")
+        # A nonnumeric Lua Spec filename gives 174 cycles with base seed 0.
+        self.assertEqual(result["score"], [177, 6, 43])
+        receipt = result["receipt"]
+        self.assertGreaterEqual(receipt["ran"], 6001)
+        self.assertIn("222666", receipt["ranges"][2:])
+        self.assertEqual(
+            receipt["spec"],
+            "a41839640766fd294358d4b06ce5f413fdbb8d75a905c4d9883cab3a47c9062f",
+        )
+
     def test_real_save_and_duplicate(self):
         board = dict(entries=[])
         result = probe(ROOT / "tests/fixtures/10981.84-5-9.txt")

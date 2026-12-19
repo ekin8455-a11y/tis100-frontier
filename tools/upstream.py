@@ -2,9 +2,10 @@ import re
 import subprocess
 
 from .board import accept
-from .sim import MAX_SIZE, PUZZLES, digest, measure, parse_score
+from .catalog import SEGMENT_MAP
+from .sim import MAX_SIZE, digest, measure, parse_score
 
-MAP = "TIS_100_SEGMENT_MAP"
+MAP = SEGMENT_MAP["upstream"]
 URL = "https://github.com/zachtronics-leaderboards/tis100-leaderboard"
 
 
@@ -32,7 +33,8 @@ def sync(board, saves, repo, work, verify=measure):
             .splitlines()
         )
     candidates = []
-    for p in PUZZLES:
+    for puzzle in SEGMENT_MAP["puzzles"]:
+        p = puzzle["id"]
         base = f"{MAP}/{p}/"
         for line in git("show", "HEAD:" + base + "solutions.psv").decode().splitlines():
             raw, credits, *_ = line.split("|")
