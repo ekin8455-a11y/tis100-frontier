@@ -81659,6 +81659,42 @@
       "id": 2617,
       "active": true,
       "file": "solutions/53897/53897.1117-11-151.txt"
+    },
+    {
+      "puzzle": "53897",
+      "score": [
+        1120,
+        11,
+        148
+      ],
+      "category": "normal",
+      "sha256": "04609b997e745bbde53c147c3b56124f41bb6f63946f4d263d5d041dccfe5648",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1930074140..1930079139"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Via the four-color study at bf3079cf and the 1120/11/149 count program. Node 5 generates the bottom command locally after echoing the sixth height.",
+      "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2571
+      ],
+      "source": {
+        "pr": 118,
+        "head": "f3982f39a081a0a9a59daaf93a10bab994e2997d",
+        "submitter": "gregbartell"
+      },
+      "id": 2618,
+      "active": true,
+      "file": "solutions/53897/53897.1120-11-148.txt"
     }
   ],
   "upstream": {
