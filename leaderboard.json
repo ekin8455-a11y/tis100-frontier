@@ -81288,8 +81288,8 @@
         "submitter": "gregbartell"
       },
       "id": 2607,
-      "active": true,
-      "file": "solutions/43786/43786.195-8-70.txt"
+      "active": false,
+      "file": "archive/2607.txt"
     },
     {
       "puzzle": "43786",
@@ -81325,8 +81325,8 @@
         "submitter": "gregbartell"
       },
       "id": 2608,
-      "active": true,
-      "file": "solutions/43786/43786.196-8-69.txt"
+      "active": false,
+      "file": "archive/2608.txt"
     },
     {
       "puzzle": "43786",
@@ -81584,8 +81584,8 @@
         "submitter": "gregbartell"
       },
       "id": 2615,
-      "active": true,
-      "file": "solutions/43786/43786.205-8-68.txt"
+      "active": false,
+      "file": "archive/2615.txt"
     },
     {
       "puzzle": "43786",
@@ -81768,6 +81768,43 @@
       "id": 2620,
       "active": true,
       "file": "solutions/41427/41427.147-10-103-c.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        191,
+        8,
+        68
+      ],
+      "category": "normal",
+      "sha256": "8a36fb110149e3bd14941722ff4f2e41c30c1bd5b0c149b961e24fc7764c56dd",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1139769648..1139774647"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "The stack lane uses a sign test with the -3-d table to shorten node 8. The direct lane retains the fourfold and eightfold corrections of 871.",
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
+      "based_on": [
+        2615,
+        871
+      ],
+      "source": {
+        "pr": 121,
+        "head": "a9c049c98428e06a52ec09a5aa212160f543f3e7",
+        "submitter": "gregbartell"
+      },
+      "id": 2621,
+      "active": true,
+      "file": "solutions/43786/43786.191-8-68.txt"
     }
   ],
   "upstream": {
