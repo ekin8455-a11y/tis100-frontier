@@ -81327,6 +81327,43 @@
       "id": 2608,
       "active": true,
       "file": "solutions/43786/43786.196-8-69.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        210,
+        8,
+        68
+      ],
+      "category": "normal",
+      "sha256": "ba56791f198a993a4166b080bf472097fa683fe553940b769f86514b51643a08",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1072979254..1072984253"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Combined the merger of 871 and stack lane of 855 with a synthesized reversed direct lane. Node 6 adds a signed correction from node 4.",
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
+      "based_on": [
+        871,
+        855
+      ],
+      "source": {
+        "pr": 109,
+        "head": "6ec273ead86fdf036cf9b33ba45ffc6617b1bec0",
+        "submitter": "gregbartell"
+      },
+      "id": 2609,
+      "active": true,
+      "file": "solutions/43786/43786.210-8-68.txt"
     }
   ],
   "upstream": {
