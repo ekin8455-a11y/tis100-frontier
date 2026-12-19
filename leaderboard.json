@@ -10621,8 +10621,8 @@
         "upstream_score": "245/8/67"
       },
       "id": 367,
-      "active": true,
-      "file": "solutions/43786/43786.245-8-67.txt"
+      "active": false,
+      "file": "archive/367.txt"
     },
     {
       "puzzle": "43786",
@@ -81364,6 +81364,43 @@
       "id": 2609,
       "active": true,
       "file": "solutions/43786/43786.210-8-68.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        214,
+        8,
+        67
+      ],
+      "category": "normal",
+      "sha256": "207b7b7f89c9b44aa6a5f9fc577e97fe0c9bd8b09d42f1c1bddbe79c0fd2b977",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1296773695..1296778694"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Replaced both tables in 871 with the reversed stack arithmetic from 855. Node 6 uses ANY and LAST to route direct products through the merger.",
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
+      "based_on": [
+        871,
+        855
+      ],
+      "source": {
+        "pr": 110,
+        "head": "90a81e6b18dcef726ff1f10ec257f1cc229065ef",
+        "submitter": "gregbartell"
+      },
+      "id": 2610,
+      "active": true,
+      "file": "solutions/43786/43786.214-8-67.txt"
     }
   ],
   "upstream": {
