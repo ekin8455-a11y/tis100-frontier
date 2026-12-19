@@ -80669,8 +80669,8 @@
         "submitter": "gregbartell"
       },
       "id": 2590,
-      "active": true,
-      "file": "solutions/42656/42656.171-9-97.txt"
+      "active": false,
+      "file": "archive/2590.txt"
     },
     {
       "puzzle": "42656",
@@ -80705,8 +80705,8 @@
         "submitter": "gregbartell"
       },
       "id": 2591,
-      "active": true,
-      "file": "solutions/42656/42656.172-9-96.txt"
+      "active": false,
+      "file": "archive/2591.txt"
     },
     {
       "puzzle": "42656",
@@ -81073,6 +81073,42 @@
       "id": 2601,
       "active": true,
       "file": "solutions/61212/61212.770-9-132-c.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        171,
+        9,
+        96
+      ],
+      "category": "normal",
+      "sha256": "0b6b48dddb6accaa0050b1deece3813b57beeb78e53b7bd9dc4576cc8ede3d86",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1508333990..1508338989"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I shortened node 0 of the 171/9/97 save, now entry 2590. Its two input sites share the sign test and the return to the first negation.",
+      "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2590
+      ],
+      "source": {
+        "pr": 102,
+        "head": "95c7032823af69182727907cca1199fc7bd85402",
+        "submitter": "gregbartell"
+      },
+      "id": 2602,
+      "active": true,
+      "file": "solutions/42656/42656.171-9-96.txt"
     }
   ],
   "upstream": {
