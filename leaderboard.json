@@ -25383,8 +25383,8 @@
         "submitter": "Xyntax"
       },
       "id": 867,
-      "active": true,
-      "file": "solutions/42656/42656.171-9-100.txt"
+      "active": false,
+      "file": "archive/867.txt"
     },
     {
       "puzzle": "41427",
@@ -80635,6 +80635,42 @@
       "id": 2589,
       "active": true,
       "file": "solutions/61212/61212.763-9-133-c.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        171,
+        9,
+        97
+      ],
+      "category": "normal",
+      "sha256": "e588f4bfe54b3c7de059a4f8b7f68fe60ebe791cb561b380b56365856685fe5b",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "269890887..269895886"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Replaced node 0 delays with a sign test after NEG. Positive words take two negations, and signed words after a singleton take a third. This keeps the original packet 35 test.",
+      "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        867
+      ],
+      "source": {
+        "pr": 90,
+        "head": "5f734b26d836dbc854db989d473a3780685acaea",
+        "submitter": "gregbartell"
+      },
+      "id": 2590,
+      "active": true,
+      "file": "solutions/42656/42656.171-9-97.txt"
     }
   ],
   "upstream": {
