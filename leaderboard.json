@@ -80239,6 +80239,42 @@
       "id": 2578,
       "active": true,
       "file": "solutions/51781/51781.1364-2-14.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        420,
+        9,
+        119
+      ],
+      "category": "normal",
+      "sha256": "3a4bcf06c8a4a7ad8f3155da5e99034836efe92f37734d2a66c299bb2c8428a2",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2000013079..2000018078"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 0 marks delimiters from word 7 so node 3 can share one return jump.",
+      "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        863
+      ],
+      "source": {
+        "pr": 79,
+        "head": "ac8e0b1f8e775a4a5db776c12191cb7c86aa4fd3",
+        "submitter": "gregbartell"
+      },
+      "id": 2579,
+      "active": true,
+      "file": "solutions/63534/63534.420-9-119.txt"
     }
   ],
   "upstream": {
