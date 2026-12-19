@@ -2985,8 +2985,8 @@
         "upstream_score": "111/11/31/c"
       },
       "id": 103,
-      "active": true,
-      "file": "solutions/31904/31904.111-11-31-c.txt"
+      "active": false,
+      "file": "archive/103.txt"
     },
     {
       "puzzle": "31904",
@@ -79986,6 +79986,43 @@
       "id": 2571,
       "active": true,
       "file": "solutions/53897/53897.1123-11-146.txt"
+    },
+    {
+      "puzzle": "31904",
+      "score": [
+        111,
+        10,
+        31
+      ],
+      "category": "c",
+      "sha256": "b7ddd3a6f4db337f670ae7ad1b8bd20f19c874a981f510750371b4f944f2548b",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "368223838..368228837"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 2204,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I adapted the startup transfer from #106 to supply the first reset for #103. Node 6 sends alternating resets after node 4 wins the first read at node 5.",
+      "credits": "jpgrossman / LongingForRest / Astra 6.3",
+      "based_on": [
+        106,
+        103
+      ],
+      "source": {
+        "pr": 72,
+        "head": "05bcd1364487ac2b436795e7a1ca844ee81cb55b",
+        "submitter": "gregbartell"
+      },
+      "id": 2572,
+      "active": true,
+      "file": "solutions/31904/31904.111-10-31-c.txt"
     }
   ],
   "upstream": {
