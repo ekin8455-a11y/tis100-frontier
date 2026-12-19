@@ -81071,8 +81071,8 @@
         "submitter": "gregbartell"
       },
       "id": 2601,
-      "active": true,
-      "file": "solutions/61212/61212.770-9-132-c.txt"
+      "active": false,
+      "file": "archive/2601.txt"
     },
     {
       "puzzle": "42656",
@@ -82690,6 +82690,44 @@
       "id": 2645,
       "active": true,
       "file": "solutions/61212/61212.765-9-133.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        770,
+        9,
+        132
+      ],
+      "category": "normal",
+      "sha256": "735c55e6730bb140262ef4bb5efa10e8d3bc38419dfe60471affde5e93cfba2c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1986679545..1986684544"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I adapted the early correction, stack timing and middle divisor arithmetic using the local credit6 experiment. Node 8 starts nonunit inputs at A minus 1B and takes steps of 5B.",
+      "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        822,
+        2587,
+        2588
+      ],
+      "source": {
+        "pr": 146,
+        "head": "c7808a4840ae47be3b091e15ce3d740b7ac3adee",
+        "submitter": "gregbartell"
+      },
+      "id": 2646,
+      "active": true,
+      "file": "solutions/61212/61212.770-9-132.txt"
     }
   ],
   "upstream": {
