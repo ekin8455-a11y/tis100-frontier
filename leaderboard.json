@@ -80997,6 +80997,44 @@
       "id": 2599,
       "active": true,
       "file": "solutions/61212/61212.755-9-133-c.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        773,
+        9,
+        131
+      ],
+      "category": "c",
+      "sha256": "61b64efe70be6811b41a85d6f643d0c5a07cda3083c8fc0131fec4f94c319391",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "135992742..135997741"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4343,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 0 shares its repeat on positive and negative residuals. Node 4 subtracts 7 to time the stack exchange. The middle lane uses radix three.",
+      "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        822,
+        2588,
+        2589
+      ],
+      "source": {
+        "pr": 100,
+        "head": "9f55b72b44f51ca6d52c9009df5f756a327c86c5",
+        "submitter": "gregbartell"
+      },
+      "id": 2600,
+      "active": true,
+      "file": "solutions/61212/61212.773-9-131-c.txt"
     }
   ],
   "upstream": {
