@@ -80671,6 +80671,42 @@
       "id": 2590,
       "active": true,
       "file": "solutions/42656/42656.171-9-97.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        172,
+        9,
+        96
+      ],
+      "category": "normal",
+      "sha256": "1940693c9f7ade37459541477c02973187659824c793ebbfed5b5634f269c551",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1804249859..1804254858"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Replaced node 0 delays with a sign test after NEG. Node 5 repeats one direct relay after the packet 35 test.",
+      "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        867
+      ],
+      "source": {
+        "pr": 91,
+        "head": "056809b309f3f90520aa1a0e7b726261e2f2ca37",
+        "submitter": "gregbartell"
+      },
+      "id": 2591,
+      "active": true,
+      "file": "solutions/42656/42656.172-9-96.txt"
     }
   ],
   "upstream": {
