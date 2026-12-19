@@ -82878,6 +82878,44 @@
       "id": 2650,
       "active": true,
       "file": "solutions/20176/20176.162-6-19.txt"
+    },
+    {
+      "puzzle": "20176",
+      "score": [
+        180,
+        6,
+        18
+      ],
+      "category": "normal",
+      "sha256": "b308ac127e663ed5d449b862e5b51ee665e41a9e2dc0b5299ea0b669adc272ea",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1352953511..1352958510"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I combined two different routes for alternate pairs and merged compatible port operations by testing receiver readiness.",
+      "credits": "Entity_ / easone / LongingForRest / Astra 6.3",
+      "based_on": [
+        10,
+        11,
+        13
+      ],
+      "source": {
+        "pr": 151,
+        "head": "2a2ccddb25e007349cce70f77d468f8e06b4643e",
+        "submitter": "gregbartell"
+      },
+      "id": 2651,
+      "active": true,
+      "file": "solutions/20176/20176.180-6-18.txt"
     }
   ],
   "upstream": {
