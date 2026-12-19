@@ -82320,6 +82320,43 @@
       "id": 2635,
       "active": true,
       "file": "solutions/22280/22280.149-9-38.txt"
+    },
+    {
+      "puzzle": "22280",
+      "score": [
+        152,
+        9,
+        37
+      ],
+      "category": "normal",
+      "sha256": "903c529e63d07fe386fe97d9f48a12ac6d4fa3f4b95620cfc92208c8f02acb85",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "404966311..404971310"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 6 preloads B from node 7 and shares its output on sums and B-only rows. Node 8 shares MOV ANY RIGHT after discarding the unwanted operand.",
+      "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        51,
+        817
+      ],
+      "source": {
+        "pr": 136,
+        "head": "8ca616d27ee9f3555bbe8effe3dba8babfad0359",
+        "submitter": "gregbartell"
+      },
+      "id": 2636,
+      "active": true,
+      "file": "solutions/22280/22280.152-9-37.txt"
     }
   ],
   "upstream": {
