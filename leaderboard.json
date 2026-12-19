@@ -81732,6 +81732,42 @@
       "id": 2619,
       "active": true,
       "file": "solutions/70601/70601.1156-11-96-c.txt"
+    },
+    {
+      "puzzle": "41427",
+      "score": [
+        147,
+        10,
+        103
+      ],
+      "category": "c",
+      "sha256": "a5c005173ebd12c92835fb306b73987257c84691f15d8fc2bf824404f2afd5db",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1774297579..1774302578"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 1112,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I adapted our second-payload echo experiment. I discarded fifth payloads, removed node 3 and simplified the pulse loop by making node 9 take each new seed only from the left.",
+      "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2605
+      ],
+      "source": {
+        "pr": 120,
+        "head": "2c124f19b41fce75832080aa5bdfc0f3bb4cd5b6",
+        "submitter": "gregbartell"
+      },
+      "id": 2620,
+      "active": true,
+      "file": "solutions/41427/41427.147-10-103-c.txt"
     }
   ],
   "upstream": {
