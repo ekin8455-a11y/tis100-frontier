@@ -23481,8 +23481,8 @@
         "submitter": "gregbartell"
       },
       "id": 814,
-      "active": true,
-      "file": "solutions/42656/42656.179-9-84.txt",
+      "active": false,
+      "file": "archive/814.txt",
       "based_on": [
         309
       ]
@@ -24888,8 +24888,8 @@
         "submitter": "gregbartell"
       },
       "id": 853,
-      "active": true,
-      "file": "solutions/42656/42656.180-9-83.txt"
+      "active": false,
+      "file": "archive/853.txt"
     },
     {
       "puzzle": "43786",
@@ -80743,6 +80743,42 @@
       "id": 2592,
       "active": true,
       "file": "solutions/42656/42656.173-9-95.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        179,
+        8,
+        66
+      ],
+      "category": "normal",
+      "sha256": "5fe4331d782f7d7ff20bd3d8473db617775e76357a8b3b66303be357bb3b17a4",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "327850580..327855579"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Removed the upper stack controller and all direct deliveries. Node 6 opens with -1 and two filler words to put node 8 on its first regular read.",
+      "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        826
+      ],
+      "source": {
+        "pr": 93,
+        "head": "e096e00818cd4f7061a4a223dcb60cb23af44e1d",
+        "submitter": "gregbartell"
+      },
+      "id": 2593,
+      "active": true,
+      "file": "solutions/42656/42656.179-8-66.txt"
     }
   ],
   "upstream": {
