@@ -1,12 +1,19 @@
 import re
 
-from .upstream import MAP, URL
+from .catalog import PUZZLE_SETS
+from .upstream import URL
 
+UPSTREAM_PATHS = "|".join(
+    re.escape(f"{puzzle_set['upstream']}/{p['id']}/{p['id']}")
+    for puzzle_set in PUZZLE_SETS
+    if "upstream" in puzzle_set
+    for p in puzzle_set["puzzles"]
+)
 UPSTREAM_SAVE = re.compile(
     re.escape(URL)
     + r"/blob/[a-f0-9]{40}/"
-    + MAP
-    + r"/([0-9]{5}|UNKNOWN)/\1\.\d+-\d+-\d+(?:-[ach]+)?\.txt"
+    + f"(?:{UPSTREAM_PATHS})"
+    + r"\.\d+-\d+-\d+(?:-[ach]+)?\.txt"
 )
 
 

@@ -1,6 +1,8 @@
-# Cheat (/c)
+# TIS-100 Segment Map · Cheat (/c) records
 
-[Leaderboard](README.md)
+**TIS-100 Segment Map** · [TIS-NET Directory](sets/tis-net/README.md) · [Tournament 2018](sets/tournament-2018/README.md)
+
+[Normal records](README.md) · [Hardcoded (/h) records](h.md)
 
 | Puzzle | Cycles | Nodes | Instructions |
 |---|---|---|---|

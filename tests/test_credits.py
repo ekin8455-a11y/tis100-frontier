@@ -62,3 +62,30 @@ class Credits(unittest.TestCase):
         )
         self.assertEqual(fields["credits"], "Pat / Astra-6.2")
         self.assertEqual(base_links(fields, {}), f"[1165/9/87]({url})")
+
+    def test_pinned_sources_match_their_puzzle_set_and_show_full_scores(self):
+        from tools.pages import base_links
+
+        prefix = (
+            "https://github.com/zachtronics-leaderboards/tis100-leaderboard/blob/"
+            "0f9de2501e3e032a121176bdaf7dc0b32ba24bc3/"
+        )
+        directory = (
+            prefix + "TIS_NET_DIRECTORY/NEXUS.00.526.6/NEXUS.00.526.6.123-4-56-c.txt"
+        )
+        tournament = prefix + "TOURNAMENT_2018/SPEC26159035/SPEC26159035.177-6-43.txt"
+        body = CHECKED + "\nCredits: Pat\nBased on: "
+        fields = metadata(body + directory + ", " + tournament, [])
+        self.assertEqual(
+            base_links(fields, {}),
+            f"[123/4/56/c]({directory})<br>[177/6/43]({tournament})",
+        )
+        for invalid in (
+            directory.replace("TIS_NET_DIRECTORY", "TOURNAMENT_2018"),
+            directory.replace("NEXUS.", "NEXUSx"),
+            directory.replace(".526.", ".527."),
+            directory.replace("NEXUS.00.526.6.123", "NEXUS.01.874.8.123"),
+            tournament.replace(prefix, prefix.split("blob/")[0] + "blob/main/"),
+        ):
+            with self.subTest(url=invalid), self.assertRaises(ValueError):
+                metadata(body + invalid, [])

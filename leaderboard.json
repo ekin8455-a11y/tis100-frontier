@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "entries": [
     {
       "puzzle": "00150",
@@ -25772,6 +25772,8 @@
   ],
   "upstream": {
     "revision": "0f9de2501e3e032a121176bdaf7dc0b32ba24bc3",
-    "tree": "342123a9a72e2375046caedf2184dcb39a22e849"
+    "trees": {
+      "TIS_100_SEGMENT_MAP": "342123a9a72e2375046caedf2184dcb39a22e849"
+    }
   }
 }

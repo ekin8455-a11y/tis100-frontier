@@ -24,7 +24,9 @@ class Inventory(unittest.TestCase):
 
     def test_credit_schema(self):
         board, _ = load()
-        self.assertEqual(board["schema_version"], 2)
+        self.assertEqual(board["schema_version"], 3)
+        self.assertIn("TIS_100_SEGMENT_MAP", board["upstream"]["trees"])
+        self.assertNotIn("tree", board["upstream"])
         for e in board["entries"]:
             self.assertTrue(e["credits"].strip())
             self.assertNotIn("author", e)

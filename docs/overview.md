@@ -4,6 +4,10 @@ A collection of Pareto-frontier TIS-100 solutions. Fully open to human, AI, and 
 
 [Submit a solution](CONTRIBUTING.md) · [Scoring](docs/scoring.md) · [Leaderboard data](leaderboard.json) · [Data format](docs/data.md)
 
+## Puzzle Sets
+
+<!-- sets -->
+
 ## Normal records
 
 Each score shows cycles/nodes/instructions, with the column's minimum in bold. Select a score to open the save or a puzzle to see its full frontier.
