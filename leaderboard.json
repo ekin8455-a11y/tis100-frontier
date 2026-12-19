@@ -81879,6 +81879,43 @@
       "id": 2623,
       "active": true,
       "file": "solutions/43786/43786.211-8-66.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        212,
+        8,
+        63
+      ],
+      "category": "normal",
+      "sha256": "14d77571b40a1fd9a72107090e35adf2fe9766bc024dc286410e6022015e070c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1205006490..1205011489"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "The two -3-d tables use a sign test to share the corrections for digits 4 and 5, keeping ten lines in each consumer. Both lanes keep the direct jump to the write for digit 0.",
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
+      "based_on": [
+        2615,
+        2616
+      ],
+      "source": {
+        "pr": 124,
+        "head": "1a0b638ce14c8458996574cb41199b80fc0e719f",
+        "submitter": "gregbartell"
+      },
+      "id": 2624,
+      "active": true,
+      "file": "solutions/43786/43786.212-8-63.txt"
     }
   ],
   "upstream": {
