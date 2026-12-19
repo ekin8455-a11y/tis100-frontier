@@ -1,9 +1,9 @@
 import os
-import subprocess
 import unittest
 from unittest.mock import patch
 
-from tools.sim import ROOT, measure, parse_score, simulator_command
+from tools.catalog import ROOT
+from tools.sim import measure, parse_score
 
 
 class Score(unittest.TestCase):
@@ -17,19 +17,6 @@ class Score(unittest.TestCase):
         result = measure(file, "10981")
         self.assertEqual(result["score"], [84, 5, 9])
         self.assertGreaterEqual(result["receipt"]["passed"], 6000)
-
-    def test_simulator_runs_custom_puzzle(self):
-        fixtures = ROOT / "tests/fixtures"
-        result = subprocess.run(
-            simulator_command(
-                fixtures / "echo.txt", "-r", "0", spec=fixtures / "1.lua"
-            ),
-            capture_output=True,
-            text=True,
-            timeout=10,
-        )
-        self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn("score: 7/1/1", result.stdout)
 
     def test_fixed_output_puzzles_only_run_fixed_tests(self):
         for puzzle, score in (

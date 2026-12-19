@@ -1,7 +1,7 @@
 import re
 
+from .catalog import ROOT
 from .credits import attribution
-from .sim import ROOT
 
 LICENSE = (ROOT / ".github/pull_request_template.md").read_text().splitlines()[0]
 

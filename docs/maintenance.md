@@ -16,7 +16,7 @@ A missing tree triggers a full import for that Puzzle Set, even at the recorded 
 
 - To add a Regression Seed, run `python3 -m tools.manage regression PUZZLE SEED`. Fixed-Output Puzzles cannot take Regression Seeds. Review reclassification of that puzzle, including archived entries.
 - For a disqualification, run `python3 -m tools.manage disqualify ID "Reason and issue URL"`. Check the restored scores and archive.
-- For a simulator upgrade, update `simulator.sha` to a reviewed full commit and run `python3 -m tools.manage reverify`. Submit the pin, receipts and all frontier changes in one migration commit through a maintainer PR.
+- For a simulator or LuaJIT upgrade, update the relevant pin in [`simulator.sha`](../simulator.sha) or [`tools/build.sh`](../tools/build.sh) to a reviewed full commit and run `python3 -m tools.manage reverify`. Submit the pin, receipts and all frontier changes in one migration commit through a maintainer PR.
 
 ## GitHub setup
 

@@ -39,6 +39,11 @@ def main():
     reg.add_argument("puzzle", choices=PUZZLES)
     reg.add_argument("seed", type=int)
     args = parser.parse_args()
+    if args.cmd == "regression":
+        if PUZZLES[args.puzzle].get("fixed_output"):
+            parser.error("Cannot add a Regression Seed to a Fixed-Output Puzzle")
+        if not 1000 <= args.seed < 2**32:
+            parser.error("Invalid seed: expected 1000 through 4294967295")
     board, saves = load()
     if args.cmd == "render":
         render(board)
@@ -58,13 +63,11 @@ def main():
         e["disqualified"] = args.reason
         refresh(board)
     elif args.cmd == "regression":
-        if PUZZLES[args.puzzle].get("fixed_output"):
-            parser.error("Cannot add a Regression Seed to a Fixed-Output Puzzle")
         file = ROOT / "regressions.json"
         suite = json.loads(file.read_text())
         seeds = suite.setdefault(args.puzzle, [])
-        if not 1000 <= args.seed < 2**32 or args.seed in seeds:
-            parser.error("Invalid or duplicate seed")
+        if args.seed in seeds:
+            parser.error("Duplicate seed")
         seeds.append(args.seed)
         file.write_text(json.dumps(suite, indent=2) + "\n")
         reverify(board, args.puzzle)

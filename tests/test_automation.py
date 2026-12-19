@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from tools import automation
-from tools.sim import ROOT
+from tools.catalog import ROOT
 from tools.submission import LICENSE
 
 

@@ -63,7 +63,7 @@ class Sync(unittest.TestCase):
         name = f"{folder.name}.{score.replace('/', '-')}.txt"
         (folder / name).write_bytes((ROOT / "tests/fixtures" / name).read_bytes())
 
-    def test_new_sets_import_in_full_at_the_same_revision(self) -> None:
+    def test_new_sets_import_in_full_at_the_same_revision(self):
         self.publish(self.segment, "84/5/9")
         self.publish(self.directory, "336/11/65")
         self.publish(self.tournament, "177/6/43")
@@ -71,11 +71,11 @@ class Sync(unittest.TestCase):
         trees = {
             "TIS_100_SEGMENT_MAP": self.git("rev-parse", "HEAD:TIS_100_SEGMENT_MAP")
         }
-        board: dict = {
+        board = {
             "entries": [],
             "upstream": {"revision": revision, "trees": trees},
         }
-        saves: dict[str, bytes] = {}
+        saves = {}
         sync(board, saves, self.repo, self.work)
         self.assertEqual(
             [e["puzzle"] for e in board["entries"]], ["NEXUS.07.050.0", "SPEC26159035"]
@@ -94,11 +94,11 @@ class Sync(unittest.TestCase):
             },
         )
 
-    def test_incremental_sync_fills_only_frontier_placeholders(self) -> None:
+    def test_incremental_sync_fills_only_frontier_placeholders(self):
         self.publish(self.tournament, "177/6/43")
         self.publish(self.segment, "84/5/9")
-        board: dict = {"entries": []}
-        saves: dict[str, bytes] = {}
+        board = {"entries": []}
+        saves = {}
         self.commit()
         sync(board, saves, self.repo, self.work)
 

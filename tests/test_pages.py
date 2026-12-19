@@ -37,6 +37,7 @@ class Pages(unittest.TestCase):
         self.assertFalse((self.root / "tournament-2018").exists())
         root = self.read("README.md")
         self.assertIn("[SIGNAL AMPLIFIER](puzzles/10981.md)", root)
+        self.assertIn("[Cheat (/c) records](c.md) · [Hardcoded (/h) records](h.md)", root)
         self.assertNotIn("SEQUENCE MERGER", root)
         self.assertIn("[TIS-NET Directory](sets/tis-net/README.md)", root)
         self.assertIn("[Tournament 2018](sets/tournament-2018/README.md)", root)
@@ -55,12 +56,15 @@ class Pages(unittest.TestCase):
         for category in ("c", "h"):
             self.assertIn(f"]({category}.md)", self.read("sets/tis-net/README.md"))
         puzzle = self.read("puzzles/NEXUS.00.526.6.md")
-        self.assertIn("[TIS-NET Directory](../sets/tis-net/README.md)", puzzle)
-        self.assertIn("[Leaderboard](../README.md)", puzzle)
+        self.assertIn(
+            "[Leaderboard](../README.md) · [TIS-NET Directory](../sets/tis-net/README.md)"
+            " · [Scoring](../docs/scoring.md)",
+            puzzle.splitlines(),
+        )
         self.assertIn(f"](../{save})", puzzle)
         self.assertIn(
-            "[TIS-100 Segment Map](../README.md#normal-records)",
-            self.read("puzzles/10981.md"),
+            "[Leaderboard](../README.md) · [Scoring](../docs/scoring.md)",
+            self.read("puzzles/10981.md").splitlines(),
         )
 
     def test_tournament_titles_render_literally_in_round_order(self):

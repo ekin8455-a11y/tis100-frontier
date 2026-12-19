@@ -74,23 +74,22 @@ TITLES = {"normal": "Normal", "c": "Cheat (/c)", "h": "Hardcoded (/h)"}
 PAGES = {"normal": "README.md", "c": "c.md", "h": "h.md"}
 
 
-class SummaryLayout:
-    def __init__(self, puzzle_set):
-        root = puzzle_set == SEGMENT_MAP
-        directory = Path() if root else Path("sets") / puzzle_set["slug"]
-        self.readme = directory / PAGES["normal"]
-        self.prefix = "../" * len(directory.parts)
-        self.backlink = f"../{self.readme}" + ("#normal-records" if root else "")
+def summary_directory(puzzle_set):
+    return Path() if puzzle_set == SEGMENT_MAP else Path("sets") / puzzle_set["slug"]
+
+
+def set_link(puzzle_set, prefix):
+    readme = summary_directory(puzzle_set) / PAGES["normal"]
+    return f"[{puzzle_set['name']}]({prefix}{readme})"
 
 
 def render_summaries(puzzle_set, by_category):
-    layout = SummaryLayout(puzzle_set)
-    directory = ROOT / layout.readme.parent
+    relative = summary_directory(puzzle_set)
+    prefix = "../" * len(relative.parts)
+    directory = ROOT / relative
     directory.mkdir(parents=True, exist_ok=True)
     navigation = " · ".join(
-        f"[{other['name']}]({layout.prefix}{SummaryLayout(other).readme})"
-        if other != puzzle_set
-        else f"**{other['name']}**"
+        set_link(other, prefix) if other != puzzle_set else f"**{other['name']}**"
         for other in PUZZLE_SETS
     )
     for category, rows in by_category.items():
@@ -99,11 +98,13 @@ def render_summaries(puzzle_set, by_category):
             for cat, page in PAGES.items()
             if cat != category
         )
-        table = summary(puzzle_set["puzzles"], rows, layout.prefix)
+        table = summary(puzzle_set["puzzles"], rows, prefix)
         if directory == ROOT and category == "normal":
             template = (ROOT / "docs/overview.md").read_text()
-            content = template.replace("<!-- sets -->", navigation).replace(
-                "<!-- scores -->", table
+            content = (
+                template.replace("<!-- sets -->", navigation)
+                .replace("<!-- categories -->", categories)
+                .replace("<!-- scores -->", table)
             )
         else:
             content = (
@@ -114,12 +115,15 @@ def render_summaries(puzzle_set, by_category):
 
 
 def render_puzzle(puzzle_set, puzzle, by_category, by_id):
-    backlink = SummaryLayout(puzzle_set).backlink
+    links = ["[Leaderboard](../README.md)"]
+    if puzzle_set != SEGMENT_MAP:
+        links.append(set_link(puzzle_set, "../"))
+    links.append("[Scoring](../docs/scoring.md)")
     p, name = puzzle["id"], puzzle["name"]
     lines = [
         f"# {p} {escape(name)}" if p != name else f"# {escape(name)}",
         "",
-        f"[Leaderboard](../README.md) · [{puzzle_set['name']}]({backlink}) · [Scoring](../docs/scoring.md)",
+        " · ".join(links),
     ]
     for cat, entries in by_category.items():
         rows = sorted(

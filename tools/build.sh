@@ -12,6 +12,9 @@ fi
 
 fetch() {
   git init -q "$1"
+  if test "$(git -C "$1" rev-parse --verify -q HEAD)" = "$3"; then
+    return 0
+  fi
   git -C "$1" fetch -q --depth=1 "$2" "$3"
   git -C "$1" checkout -q --detach FETCH_HEAD
 }

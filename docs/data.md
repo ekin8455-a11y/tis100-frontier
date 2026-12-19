@@ -20,7 +20,9 @@ The repository-relative file path and SHA-256 identify a save. Both are null for
 
 The receipt records the simulator commit, inclusive seed ranges, passed and executed random test counts, and first reported failure. `receipt.regression` is the SHA-256 of the puzzle's Regression Seed list encoded with Python's `json.dumps(seeds).encode()`. For Custom Puzzles, `receipt.spec` is the SHA-256 of the Lua Spec bytes. Built-in Puzzle receipts omit it.
 
-Use a checkout matching the receipt's simulator pin and Lua Spec hash. Build with `sh tools/build.sh`. Set `FILE` to the save path and `RANGES` to the strings in `receipt.ranges` joined with commas in order. For a Built-in Puzzle, set `PUZZLE` to its ID and run
+Use the checkout that produced the receipt to match the simulator pin, Lua Spec hash and LuaJIT revision. The [build script](../tools/build.sh) pins LuaJIT separately. Build with `sh tools/build.sh`.
+
+Set `FILE` to the save path and `RANGES` to the strings in `receipt.ranges` joined with commas in order. For a Built-in Puzzle, set `PUZZLE` to its ID and run
 
 ```sh
 sim=".cache/$(cat simulator.sha)/build/TIS-100-CXX"

@@ -1,6 +1,6 @@
 import unittest
 
-from tools.sim import ROOT
+from tools.catalog import ROOT
 from tools.verify import evaluate, probe
 
 
