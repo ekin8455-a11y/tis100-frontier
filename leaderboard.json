@@ -82463,8 +82463,8 @@
         "submitter": "gregbartell"
       },
       "id": 2639,
-      "active": true,
-      "file": "solutions/53897/53897.1115-11-148.txt"
+      "active": false,
+      "file": "archive/2639.txt"
     },
     {
       "puzzle": "32050",
@@ -82994,6 +82994,42 @@
       "id": 2653,
       "active": true,
       "file": "solutions/20176/20176.160-6-28.txt"
+    },
+    {
+      "puzzle": "53897",
+      "score": [
+        1115,
+        11,
+        147
+      ],
+      "category": "normal",
+      "sha256": "c1e0b13d16ae56fdbffe4c47edcbe936fdce009de2066525cdf380057246d0c2",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1197419036..1197424035"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Applied the shorter echo from the local three-white opening experiment to entry 2639, keeping the four bottom whites from node 6.",
+      "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2639
+      ],
+      "source": {
+        "pr": 154,
+        "head": "c9d4eaa30617522f6664969ca0fec015fc68a5f0",
+        "submitter": "gregbartell"
+      },
+      "id": 2654,
+      "active": true,
+      "file": "solutions/53897/53897.1115-11-147.txt"
     }
   ],
   "upstream": {
