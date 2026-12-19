@@ -4261,8 +4261,8 @@
         "upstream_score": "106/11/107"
       },
       "id": 147,
-      "active": true,
-      "file": "solutions/32050/32050.106-11-107.txt"
+      "active": false,
+      "file": "archive/147.txt"
     },
     {
       "puzzle": "32050",
@@ -81916,6 +81916,42 @@
       "id": 2624,
       "active": true,
       "file": "solutions/43786/43786.212-8-63.txt"
+    },
+    {
+      "puzzle": "32050",
+      "score": [
+        102,
+        11,
+        107
+      ],
+      "category": "normal",
+      "sha256": "36c3d20ba53d0f53d401d6d7c50445153868cf8627f781f45465988bc108ffc2",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "657922441..657927440"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I subtract nine from even samples instead of adding nine to odd ones. Node 2 sends a startup zero with LAST before binding the left port.",
+      "credits": "Hersmunch / Astra-6 / Astra 6.3",
+      "based_on": [
+        140
+      ],
+      "source": {
+        "pr": 125,
+        "head": "1732b6d446ad3bb67e1c9ba48d0becb0f6affd75",
+        "submitter": "gregbartell"
+      },
+      "id": 2625,
+      "active": true,
+      "file": "solutions/32050/32050.102-11-107.txt"
     }
   ],
   "upstream": {
