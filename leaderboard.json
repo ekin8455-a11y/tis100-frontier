@@ -81145,6 +81145,42 @@
       "id": 2603,
       "active": true,
       "file": "solutions/42656/42656.172-9-95.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        173,
+        9,
+        94
+      ],
+      "category": "normal",
+      "sha256": "7876e4b8d050ab57aa7b61acdc3265f7067c7b1c137816cc6975019fa48c2bcd",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "889313855..889318854"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I shortened node 0 of entry 2592. After trying faster payload paths, I enumerated jump targets and shared the repeated-zero test with the first sign test.",
+      "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2592
+      ],
+      "source": {
+        "pr": 104,
+        "head": "a43460c857a2984756eb07f470cc6e07d85aca68",
+        "submitter": "gregbartell"
+      },
+      "id": 2604,
+      "active": true,
+      "file": "solutions/42656/42656.173-9-94.txt"
     }
   ],
   "upstream": {
