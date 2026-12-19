@@ -80888,6 +80888,42 @@
       "id": 2596,
       "active": true,
       "file": "solutions/62711/62711.254-9-114.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        251,
+        9,
+        116
+      ],
+      "category": "c",
+      "sha256": "a18209bfa747f7af09d245ff0edae46d2aa0e54afd23cb52c6410c843ed27433",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1856049479..1856054478"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 5512,
+        "ran": 6000,
+        "first_failure": 5
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 7 sends zero to node 4 at cycle 6. Node 4 discards the query node's zero at 7, loads entry 2, and returns one spare copy. Node 8 takes its startup command before entries 3 and 4.",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        869
+      ],
+      "source": {
+        "pr": 97,
+        "head": "f705c03f0fd539e7f2849197db103e31205bf8eb",
+        "submitter": "gregbartell"
+      },
+      "id": 2597,
+      "active": true,
+      "file": "solutions/62711/62711.251-9-116-c.txt"
     }
   ],
   "upstream": {
