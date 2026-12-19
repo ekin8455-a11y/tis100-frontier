@@ -80023,6 +80023,44 @@
       "id": 2572,
       "active": true,
       "file": "solutions/31904/31904.111-10-31-c.txt"
+    },
+    {
+      "puzzle": "31904",
+      "score": [
+        112,
+        8,
+        36
+      ],
+      "category": "c",
+      "sha256": "deb743e522ab13ccc9400f743d5bdb048251765c046c245dbf299916a9311575",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1318665741..1318670740"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 2205,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I routed #106's initial jump through node 8 as in #100. I unrolled the output relay from #104 twice so its jump follows even runs.",
+      "credits": "jpgrossman / LongingForRest / Brian142857 / Astra 6.3",
+      "based_on": [
+        106,
+        100,
+        104
+      ],
+      "source": {
+        "pr": 73,
+        "head": "d1fa34d3d9ebc037a05ad1d9c174aaa5769a4816",
+        "submitter": "gregbartell"
+      },
+      "id": 2573,
+      "active": true,
+      "file": "solutions/31904/31904.112-8-36-c.txt"
     }
   ],
   "upstream": {
