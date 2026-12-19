@@ -81989,6 +81989,43 @@
       "id": 2626,
       "active": true,
       "file": "solutions/32050/32050.103-10-109.txt"
+    },
+    {
+      "puzzle": "32050",
+      "score": [
+        102,
+        10,
+        112
+      ],
+      "category": "normal",
+      "sha256": "3f4b4fdfae347f345c0976f815c6a0fbd2b8cb11476efc82c8965ee60a8ee034",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "268493506..268498505"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I routed the last three flags through node 6. I bias even samples by minus nine, skip the opening boundary at node 2 and unroll one following flag at node 5.",
+      "credits": "Hersmunch / Astra-6 / Astra 6.3",
+      "based_on": [
+        140,
+        144
+      ],
+      "source": {
+        "pr": 127,
+        "head": "1169a38a93fbc79d4ba1c8ba087823a431955308",
+        "submitter": "gregbartell"
+      },
+      "id": 2627,
+      "active": true,
+      "file": "solutions/32050/32050.102-10-112.txt"
     }
   ],
   "upstream": {
