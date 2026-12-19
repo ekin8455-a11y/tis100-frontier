@@ -80099,6 +80099,42 @@
       "id": 2574,
       "active": true,
       "file": "solutions/31904/31904.113-8-35-c.txt"
+    },
+    {
+      "puzzle": "60099",
+      "score": [
+        148,
+        9,
+        108
+      ],
+      "category": "normal",
+      "sha256": "8bae292ce4faf16c8d863060fcf6a237573226c31f33746980a2f7a2ffe08cb1",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "414496486..414501485"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Uses the local gate and drain openings from 4d429e1a and gpt-6.3-astra's direct relay drafts. Node 5 now passes the first four-sample sum through the lower stack.",
+      "credits": "easone / Astra-6.2 / Astra 6.3",
+      "based_on": [
+        499
+      ],
+      "source": {
+        "pr": 75,
+        "head": "906d8a8536786fe0ce251412cb2ad746351784d2",
+        "submitter": "gregbartell"
+      },
+      "id": 2575,
+      "active": true,
+      "file": "solutions/60099/60099.148-9-108.txt"
     }
   ],
   "upstream": {
