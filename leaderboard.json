@@ -82955,6 +82955,45 @@
       "id": 2652,
       "active": true,
       "file": "solutions/20176/20176.159-6-29.txt"
+    },
+    {
+      "puzzle": "20176",
+      "score": [
+        160,
+        6,
+        28
+      ],
+      "category": "normal",
+      "sha256": "e11a0956ce2eb2e6791807f6ac86f1d2f666b7053ae62872199b9e9fbf9c3e9c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "323999471..324004470"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I replaced the four transfers on node 2 of my 159/6/29 route with a pair of transfers separated by NOP.",
+      "credits": "Entity_ / easone / LongingForRest / Astra 6.3",
+      "based_on": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "source": {
+        "pr": 153,
+        "head": "02e4218751f9eac9f564b22a7e4da9fe505a73a3",
+        "submitter": "gregbartell"
+      },
+      "id": 2653,
+      "active": true,
+      "file": "solutions/20176/20176.160-6-28.txt"
     }
   ],
   "upstream": {
