@@ -25348,8 +25348,8 @@
         "submitter": "Xyntax"
       },
       "id": 866,
-      "active": true,
-      "file": "solutions/33762/33762.120-11-116.txt"
+      "active": false,
+      "file": "archive/866.txt"
     },
     {
       "puzzle": "42656",
@@ -82393,6 +82393,42 @@
       "id": 2637,
       "active": true,
       "file": "solutions/53897/53897.1116-11-150.txt"
+    },
+    {
+      "puzzle": "33762",
+      "score": [
+        120,
+        11,
+        108
+      ],
+      "category": "normal",
+      "sha256": "1ca653c04bc663ade1d43b55590e0b4f344240e41eaf1b04c7474d8e3bfccb8e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "173778985..173783984"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "After two startup handoffs, nodes 6 and 7 also exchange zero. Node 3 puts its high loop immediately after the initial jump.",
+      "credits": "LowLevel- / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        866
+      ],
+      "source": {
+        "pr": 138,
+        "head": "3c336ba7c5575df288a675b106e7162916fa5ae5",
+        "submitter": "gregbartell"
+      },
+      "id": 2638,
+      "active": true,
+      "file": "solutions/33762/33762.120-11-108.txt"
     }
   ],
   "upstream": {
