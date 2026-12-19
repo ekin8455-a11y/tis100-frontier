@@ -81695,6 +81695,43 @@
       "id": 2618,
       "active": true,
       "file": "solutions/53897/53897.1120-11-148.txt"
+    },
+    {
+      "puzzle": "70601",
+      "score": [
+        1156,
+        11,
+        96
+      ],
+      "category": "c",
+      "sha256": "f951605201125894c0b981a72e7e7025db001f3e4d24fdbbb8734dbc4b2299d6",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2082537709..2082542708"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 1460,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "From the eleven-node seventeen-pixel skip (f6b9ece0f0), with six opening paints at node 2 and a uniform count bias of 18 at node 0.",
+      "credits": "LongingForRest / easone / Astra-6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6.3",
+      "based_on": [
+        874,
+        2598
+      ],
+      "source": {
+        "pr": 119,
+        "head": "eaa74990fb47fe4eb0d6abf1767316c5a98989e0",
+        "submitter": "gregbartell"
+      },
+      "id": 2619,
+      "active": true,
+      "file": "solutions/70601/70601.1156-11-96-c.txt"
     }
   ],
   "upstream": {
