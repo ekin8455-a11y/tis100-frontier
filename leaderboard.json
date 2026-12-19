@@ -80707,6 +80707,42 @@
       "id": 2591,
       "active": true,
       "file": "solutions/42656/42656.172-9-96.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        173,
+        9,
+        95
+      ],
+      "category": "normal",
+      "sha256": "7857634a5e8ddf75be662ec20705d286254ed17f0073a3a6741e93407fa841d7",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "631146253..631151252"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 0 uses NEG and a sign test for delay. Node 5 repeats one direct relay and probes after six equal groups and one relay. Node 2 supplies the corresponding offsets.",
+      "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        867
+      ],
+      "source": {
+        "pr": 92,
+        "head": "096bc102e3063a1e22ced49f720fe1eed89973eb",
+        "submitter": "gregbartell"
+      },
+      "id": 2592,
+      "active": true,
+      "file": "solutions/42656/42656.173-9-95.txt"
     }
   ],
   "upstream": {
