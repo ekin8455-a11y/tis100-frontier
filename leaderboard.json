@@ -80061,6 +80061,44 @@
       "id": 2573,
       "active": true,
       "file": "solutions/31904/31904.112-8-36-c.txt"
+    },
+    {
+      "puzzle": "31904",
+      "score": [
+        113,
+        8,
+        35
+      ],
+      "category": "c",
+      "sha256": "7f5293e2d9cf177ec24c928aa9b172c583f2c6146c1ac7f6615f68f7f3bfe334",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1326888936..1326893935"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 2241,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I routed the startup transfer of #106 through node 8 as in #100, doubled the output relay from #104, then removed the clock delay in a 112/8/36 draft.",
+      "credits": "jpgrossman / LongingForRest / Brian142857 / Astra 6.3",
+      "based_on": [
+        106,
+        100,
+        104
+      ],
+      "source": {
+        "pr": 74,
+        "head": "331b0cd97c53836a727fa4ca606e9d21a169184a",
+        "submitter": "gregbartell"
+      },
+      "id": 2574,
+      "active": true,
+      "file": "solutions/31904/31904.113-8-35-c.txt"
     }
   ],
   "upstream": {
