@@ -82764,6 +82764,42 @@
       "id": 2647,
       "active": true,
       "file": "solutions/21340/21340.184-6-88.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        178,
+        6,
+        84
+      ],
+      "category": "c",
+      "sha256": "c3aaa8545a75ee1369653a179339dc82809ba28e2cbc843f3e94577f5ec009b3",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1370720920..1370725919"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 2776,
+        "ran": 6000,
+        "first_failure": 2
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I reused the opening path after each zero and gave command 2 direct paths at nodes 5 and 7.",
+      "credits": "easone / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        870
+      ],
+      "source": {
+        "pr": 148,
+        "head": "3cf6e6ead2d31ff42b9f51fa9cd26ec6aab61ce1",
+        "submitter": "gregbartell"
+      },
+      "id": 2648,
+      "active": true,
+      "file": "solutions/21340/21340.178-6-84-c.txt"
     }
   ],
   "upstream": {
