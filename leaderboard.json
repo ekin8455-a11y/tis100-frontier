@@ -12149,8 +12149,8 @@
         "upstream_score": "1741/2/10"
       },
       "id": 423,
-      "active": true,
-      "file": "solutions/51781/51781.1741-2-10.txt"
+      "active": false,
+      "file": "archive/423.txt"
     },
     {
       "puzzle": "51781",
@@ -80135,6 +80135,40 @@
       "id": 2575,
       "active": true,
       "file": "solutions/60099/60099.148-9-108.txt"
+    },
+    {
+      "puzzle": "51781",
+      "score": [
+        1724,
+        2,
+        10
+      ],
+      "category": "normal",
+      "sha256": "1d912624a2879b46ff454741ead755af5ee3be21442d5cf6bbff7e91136dbe20",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 0,
+        "ran": 0,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Combined 423's alternating X with 424's accumulator output, as in the local alternating-x study. Retuned the row counter to 15 white writes.",
+      "credits": "GuiltyBystander / MAKESPEARE / Astra 6.3",
+      "based_on": [
+        423,
+        424
+      ],
+      "source": {
+        "pr": 76,
+        "head": "b8d9e93b92ab62bfa47d66a41f78eff3555415b1",
+        "submitter": "gregbartell"
+      },
+      "id": 2576,
+      "active": true,
+      "file": "solutions/51781/51781.1724-2-10.txt"
     }
   ],
   "upstream": {
