@@ -83066,6 +83066,42 @@
       "id": 2655,
       "active": true,
       "file": "solutions/53897/53897.1114-11-149.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        177,
+        7,
+        93
+      ],
+      "category": "c",
+      "sha256": "a1fe03edc76cd0e248a1a4c95c0200ad9eb6437261d2f2725c5056f6164382e9",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1477413074..1477418073"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 1684,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I moved commands 5 and 8 to 4 and 7 in the early handoff control. Node 1 treats a second zero as positive.",
+      "credits": "easone / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        870
+      ],
+      "source": {
+        "pr": 156,
+        "head": "443440d5370b859d39faa639350202098f747ae0",
+        "submitter": "gregbartell"
+      },
+      "id": 2656,
+      "active": true,
+      "file": "solutions/21340/21340.177-7-93-c.txt"
     }
   ],
   "upstream": {
