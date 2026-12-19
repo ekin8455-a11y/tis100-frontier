@@ -83213,6 +83213,42 @@
       "id": 2659,
       "active": true,
       "file": "solutions/40196/40196.150-4-17.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        190,
+        9,
+        123
+      ],
+      "category": "c",
+      "sha256": "620c6fe20c888773e0d244c9a8085bf05b17a1dbdd83b4a7dfa9b39ae2cf7603",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "111882776..111887775"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 3358,
+        "ran": 6000,
+        "first_failure": 3
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "The earlier Astra search moved the short command before the increment, then changed helper word 37 and the final addition. This is its unchanged pen control.",
+      "credits": "Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        834
+      ],
+      "source": {
+        "pr": 160,
+        "head": "c96dc1897a23f6a14f35886e2b7cc831700658bc",
+        "submitter": "gregbartell"
+      },
+      "id": 2660,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.190-9-123-c.txt"
     }
   ],
   "upstream": {
