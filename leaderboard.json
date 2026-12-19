@@ -80455,6 +80455,42 @@
       "id": 2584,
       "active": true,
       "file": "solutions/63534/63534.419-9-119-c.txt"
+    },
+    {
+      "puzzle": "41427",
+      "score": [
+        154,
+        11,
+        148
+      ],
+      "category": "normal",
+      "sha256": "31f6872d08d87bbd74f2f4fee5fdf69eda7ae8d27c818561365c392e9df5093c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "894722093..894727092"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I shortened the fifth restart, routed a sixth comparison through nodes 4 and 5 and used LAST to recover the minimum when a final run lacks a successor.",
+      "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        868
+      ],
+      "source": {
+        "pr": 85,
+        "head": "1f1d9eb2ecd0471fe4a4bc9835c73417c50b265e",
+        "submitter": "gregbartell"
+      },
+      "id": 2585,
+      "active": true,
+      "file": "solutions/41427/41427.154-11-148.txt"
     }
   ],
   "upstream": {
