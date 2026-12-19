@@ -23,7 +23,7 @@ Keep each value on one line. Put any explanation below the horizontal rule. The 
 
 ## Local verification
 
-Use Python 3.11 or later, Git, CMake and a C++23 compiler on Linux. The first run fetches and builds the pinned simulator. Set `CXX=g++-14` if your default compiler is older. Later runs reuse the executable.
+Use Python 3.11 or later, Git, Make, CMake, a C compiler and a C++23 compiler on Linux. The first run builds the pinned simulator and LuaJIT from source. You do not need a system LuaJIT package. Set `CXX=g++-14` if your default compiler is older. Later runs reuse the executable.
 
 Add `--json` for the measured scores, receipts and IDs of dominating entries in [the manifest](leaderboard.json). Exit 0 means at least one frontier would improve. Exit 1 means no improvement if verification completed. Fresh seeds or a concurrent submission can change the final result.
 

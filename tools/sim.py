@@ -22,24 +22,14 @@ def parse_score(value):
 
 
 def build():
-    if not BIN.exists():
-        subprocess.run(["sh", ROOT / "tools/build.sh"], stdout=sys.stderr, check=True)
+    subprocess.run(["sh", ROOT / "tools/build.sh"], stdout=sys.stderr, check=True)
 
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def measure(file, puzzle, fixed=False):
-    if file.stat().st_size > MAX_SIZE:
-        raise ValueError("Save exceeds 64 KiB")
-    extra = json.loads((ROOT / "regressions.json").read_text()).get(puzzle, [])
-    ranges = []
-    args = ["-r", "0"]
-    if not fixed and puzzle not in ("50370", "51781"):
-        start = 1000 + secrets.randbelow(2**31 - 6000)
-        ranges = ["0..999", f"{start}..{start + 4999}", *map(str, extra)]
-        args = ["--seeds", ",".join(ranges)]
+def simulator_command(file, *args, spec=None):
     command = [BIN]
     target = file.resolve()
     if os.getenv("FRONTIER_SANDBOX") == "1":
@@ -58,13 +48,31 @@ def measure(file, puzzle, fixed=False):
             f"{BIN}:/sim:ro",
             "-v",
             f"{target}:/save.txt:ro",
-            "ubuntu:24.04",
-            "/sim",
         ]
+        if spec is not None:
+            mounted_spec = f"/specs/{spec.name}"
+            command.extend(["-v", f"{spec.resolve()}:{mounted_spec}:ro"])
+            spec = mounted_spec
+        command.extend(["ubuntu:24.04", "/sim"])
         target = "/save.txt"
+    if spec is not None:
+        command.extend(["-L", spec])
+    return [*command, *args, target]
+
+
+def measure(file, puzzle, fixed=False):
+    if file.stat().st_size > MAX_SIZE:
+        raise ValueError("Save exceeds 64 KiB")
+    extra = json.loads((ROOT / "regressions.json").read_text()).get(puzzle, [])
+    ranges = []
+    args = ["-r", "0"]
+    if not fixed and puzzle not in ("50370", "51781"):
+        start = 1000 + secrets.randbelow(2**31 - 6000)
+        ranges = ["0..999", f"{start}..{start + 4999}", *map(str, extra)]
+        args = ["--seeds", ",".join(ranges)]
     result = subprocess.run(
-        [
-            *command,
+        simulator_command(
+            file,
             "-l",
             puzzle,
             "-j",
@@ -76,8 +84,7 @@ def measure(file, puzzle, fixed=False):
             "--total-limit",
             "1000000000",
             *args,
-            target,
-        ],
+        ),
         capture_output=True,
         timeout=600,
     )

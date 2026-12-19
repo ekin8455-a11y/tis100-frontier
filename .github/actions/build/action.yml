@@ -13,7 +13,9 @@ runs:
         echo "version=$(g++-14 -dumpfullversion)" >> "$GITHUB_OUTPUT"
     - uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25
       with:
-        path: .cache/*/build/TIS-100-CXX
+        path: |
+          .cache/*/build/TIS-100-CXX
+          .cache/*/build/checksums
         key: simulator-${{ runner.arch }}-${{ steps.compiler.outputs.version }}-${{ hashFiles('simulator.sha','tools/build.sh') }}
     - shell: bash
       run: |
