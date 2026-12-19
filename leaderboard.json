@@ -80633,8 +80633,8 @@
         "submitter": "gregbartell"
       },
       "id": 2589,
-      "active": true,
-      "file": "solutions/61212/61212.763-9-133-c.txt"
+      "active": false,
+      "file": "archive/2589.txt"
     },
     {
       "puzzle": "42656",
@@ -80960,6 +80960,43 @@
       "id": 2598,
       "active": true,
       "file": "solutions/70601/70601.1158-9-96.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        755,
+        9,
+        133
+      ],
+      "category": "c",
+      "sha256": "e71e780db9b81aa78ab0a1ec2a861919a879577ce5cea74b56e90c402e31434c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "404030231..404035230"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4352,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 0 shares its repeat on positive and negative residuals. Node 4 subtracts 7 to time the stack exchange. The middle lane uses radix four.",
+      "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        822,
+        2589
+      ],
+      "source": {
+        "pr": 99,
+        "head": "b2e5f69a8bf58620a2b5359044553614e7dac908",
+        "submitter": "gregbartell"
+      },
+      "id": 2599,
+      "active": true,
+      "file": "solutions/61212/61212.755-9-133-c.txt"
     }
   ],
   "upstream": {
