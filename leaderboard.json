@@ -81399,8 +81399,8 @@
         "submitter": "gregbartell"
       },
       "id": 2610,
-      "active": true,
-      "file": "solutions/43786/43786.214-8-67.txt"
+      "active": false,
+      "file": "archive/2610.txt"
     },
     {
       "puzzle": "62711",
@@ -81805,6 +81805,43 @@
       "id": 2621,
       "active": true,
       "file": "solutions/43786/43786.191-8-68.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        193,
+        8,
+        67
+      ],
+      "category": "normal",
+      "sha256": "4d6eaa9aa53d8dbbfdff96060e33b7053910b3a2670b5b7edd86c209e79ea056",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1107653708..1107658707"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "The stack lane uses a sign test with the -3-d table to shorten node 8. The compact direct lane forwards the selector one cycle earlier.",
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
+      "based_on": [
+        2615,
+        2606
+      ],
+      "source": {
+        "pr": 122,
+        "head": "ea558b7be4e8af82b79b1e26c5b8a56fe3f3e643",
+        "submitter": "gregbartell"
+      },
+      "id": 2622,
+      "active": true,
+      "file": "solutions/43786/43786.193-8-67.txt"
     }
   ],
   "upstream": {
