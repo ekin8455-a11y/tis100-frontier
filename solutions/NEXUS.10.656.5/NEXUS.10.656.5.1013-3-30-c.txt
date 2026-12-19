@@ -1,0 +1,55 @@
+@0
+
+
+@1
+G:MOV ANY ACC
+MOV ACC RIGHT
+L:ADD 1
+JLZ L
+
+@2
+
+
+@3
+
+
+@4
+
+
+@5
+G: MOV ACC  RIGHT
+   MOV UP ACC
+   JGZ G
+   SUB 60
+
+G2:MOV ACC   UP
+   MOV RIGHT ACC
+   MOV ACC   DOWN
+   MOV ACC   DOWN
+   JGZ G2
+
+G3:MOV UP    ACC
+   MOV ACC   DOWN
+   JGZ G3
+
+@6
+
+
+@7
+   MOV -115 ACC
+L: SAV
+   ADD UP
+   JGZ S
+   SUB ACC
+S: SUB UP
+   JLZ L
+
+E: SWP
+   SAV
+   ADD UP
+   JLZ O
+   MOV ACC  DOWN
+   JMP E
+O: MOV -1   DOWN
+
+@8

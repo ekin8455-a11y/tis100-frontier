@@ -1,0 +1,51 @@
+@0
+
+
+@1
+ ADD UP
+ MOV ACC RIGHT
+ SWP
+ SUB 8
+ SAV
+ SUB 8
+
+@2
+   MOV LEFT ACC
+  JGZ G
+
+L: MOV UP ACC
+   SUB DOWN
+  JLZ Z
+   MOV -999 DOWN
+
+   MOV LEFT ACC
+  JLZ L
+
+G: MOV DOWN NIL
+   MOV UP NIL
+Z: MOV ACC DOWN
+
+@3
+
+
+@4
+
+
+@5
+ ADD 8
+ MOV ACC UP
+ MOV ACC LAST
+ MOV UP ANY
+
+@6
+
+
+@7
+   ADD UP
+  JGZ G
+   MOV 0 DOWN
+  JMP S
+G: MOV ACC DOWN
+S: MOV UP ACC
+
+@8

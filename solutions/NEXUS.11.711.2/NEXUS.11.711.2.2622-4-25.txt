@@ -1,0 +1,57 @@
+@0
+## I RECORD
+
+# HIDING SECRETS
+# I WONDER WHAT
+# MAGIC I USED
+
+@1
+MOV ACC DOWN
+MOV 805 DOWN
+ADD 123
+SWP
+
+@2
+
+
+@3
+
+
+@4
+
+
+@5
+D: MOV UP ACC
+A: SUB 115
+   MOV 1 DOWN
+   JGZ A
+B: ADD 4
+   MOV -1 ANY
+   JLZ B
+   MOV ACC DOWN
+
+@6
+
+
+@7
+
+
+@8
+
+
+@9
+   MOV 0 DOWN
+   MOV ACC DOWN
+   JRO UP
+   NEG
+   ADD RIGHT
+A: MOV 3 DOWN
+   JRO UP
+   MOV 0 DOWN
+   JRO UP
+   JMP A
+   MOV -1 DOWN
+
+@10
+MOV 17 LEFT
+MOV 18 LEFT
