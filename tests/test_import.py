@@ -4,20 +4,7 @@ import unittest
 from pathlib import Path
 
 from tools.catalog import PUZZLE_SETS, ROOT
-from tools.upstream import attribution, sync
-
-
-class Attribution(unittest.TestCase):
-    def test_ai(self):
-        for name in (
-            "Community (Sol 6.1)",
-            "wincon (gemini-4-argon)",
-            "Astra-6.2",
-            "A/Neon",
-            "Bob/gpt-6-astra",
-        ):
-            self.assertEqual(attribution(name), dict(credits=name, method="ai"))
-        self.assertEqual(attribution("Solo"), dict(credits="Solo"))
+from tools.upstream import sync
 
 
 class Sync(unittest.TestCase):
@@ -58,10 +45,37 @@ class Sync(unittest.TestCase):
         )
         return self.git("rev-parse", "HEAD")
 
-    def publish(self, folder, score):
-        (folder / "solutions.psv").write_text(f"{score}|Pat\n")
+    def publish(self, folder, score, credits="Pat"):
+        (folder / "solutions.psv").write_text(f"{score}|{credits}\n")
         name = f"{folder.name}.{score.replace('/', '-')}.txt"
         (folder / name).write_bytes((ROOT / "tests/fixtures" / name).read_bytes())
+
+    def test_sync_preserves_credits_without_inferring_method(self):
+        self.publish(self.segment, "84/5/9", credits="Astra-6.2")
+        score_only_credits = [
+            "Community (Sol 6.1)",
+            "wincon (gemini-4-argon)",
+            "A/Neon",
+            "Bob/gpt-6-astra",
+            "opus-5-5",
+            "Solo",
+        ]
+        rows = [
+            f"{100 + i}/{10 - i}/10|{credits}\n"
+            for i, credits in enumerate(score_only_credits)
+        ]
+        (self.directory / "solutions.psv").write_text("".join(rows))
+        self.commit()
+        board = {"entries": []}
+        saves = {}
+        sync(board, saves, self.repo, self.work)
+        self.assertEqual(
+            [e["credits"] for e in board["entries"]],
+            ["Astra-6.2", *score_only_credits],
+        )
+        for entry in board["entries"]:
+            with self.subTest(credits=entry["credits"]):
+                self.assertNotIn("method", entry)
 
     def test_new_sets_import_in_full_at_the_same_revision(self):
         self.publish(self.segment, "84/5/9")

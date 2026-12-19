@@ -23,9 +23,9 @@
 | [📄 717/10/110 Csaboka/LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.717-10-110.txt) |  |  |  |  |  | 1998 |
 | [📄 720/10/109 Csaboka/LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.720-10-109.txt) |  |  |  |  |  | 1999 |
 | [📄 729/10/108 Csaboka/LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.729-10-108.txt) |  |  |  |  |  | 2000 |
-| [📄 1226/8/100 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1226-8-100.txt) | ai |  |  |  |  | 2002 |
-| [📄 1392/8/98 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1392-8-98.txt) | ai |  |  |  |  | 2009 |
-| [📄 1494/8/96 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1494-8-96.txt) | ai |  |  |  |  | 2013 |
+| [📄 1226/8/100 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1226-8-100.txt) |  |  |  |  |  | 2002 |
+| [📄 1392/8/98 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1392-8-98.txt) |  |  |  |  |  | 2009 |
+| [📄 1494/8/96 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1494-8-96.txt) |  |  |  |  |  | 2013 |
 | [📄 2842/10/74 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.2842-10-74.txt) |  |  |  |  |  | 2025 |
 | [📄 3543/7/98 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.3543-7-98.txt) |  |  |  |  |  | 2026 |
 | [📄 3545/7/97 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.3545-7-97.txt) |  |  |  |  |  | 2027 |
@@ -77,16 +77,16 @@
 | [📄 683/9/90 Csaboka/LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.683-9-90-c.txt) |  |  |  |  |  | 1992 |
 | [📄 689/9/89 Csaboka/LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.689-9-89-c.txt) |  |  |  |  |  | 1994 |
 | [📄 691/9/88 Csaboka/LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.691-9-88-c.txt) |  |  |  |  |  | 1996 |
-| [📄 1222/8/92 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1222-8-92-c.txt) | ai |  |  |  |  | 2001 |
+| [📄 1222/8/92 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1222-8-92-c.txt) |  |  |  |  |  | 2001 |
 | [📄 1237/10/84 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1237-10-84-c.txt) |  |  |  |  |  | 2003 |
 | [📄 1239/10/82 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1239-10-82-c.txt) |  |  |  |  |  | 2004 |
 | [📄 1253/10/80 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1253-10-80-c.txt) |  |  |  |  |  | 2005 |
 | [📄 1276/10/78 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1276-10-78-c.txt) |  |  |  |  |  | 2006 |
 | [📄 1383/10/77 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1383-10-77-c.txt) |  |  |  |  |  | 2007 |
-| [📄 1384/8/90 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1384-8-90-c.txt) | ai |  |  |  |  | 2008 |
+| [📄 1384/8/90 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1384-8-90-c.txt) |  |  |  |  |  | 2008 |
 | [📄 1415/9/80 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1415-9-80-c.txt) |  |  |  |  |  | 2010 |
 | [📄 1442/9/79 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1442-9-79-c.txt) |  |  |  |  |  | 2011 |
-| [📄 1486/8/88 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1486-8-88-c.txt) | ai |  |  |  |  | 2012 |
+| [📄 1486/8/88 wincon (gpt-6-astra)](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1486-8-88-c.txt) |  |  |  |  |  | 2012 |
 | [📄 1541/9/78 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1541-9-78-c.txt) |  |  |  |  |  | 2014 |
 | [📄 1568/9/77 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.1568-9-77-c.txt) |  |  |  |  |  | 2015 |
 | [📄 2116/10/71 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.2116-10-71-c.txt) |  |  |  |  |  | 2016 |

@@ -53,6 +53,8 @@ class Inventory(unittest.TestCase):
             self.assertNotIn("author", e)
             if "pr" in e["source"]:
                 self.assertTrue(e["source"]["submitter"])
+            if "upstream_score" in e["source"]:
+                self.assertNotIn("method", e)
             for ref in e.get("based_on", []):
                 if isinstance(ref, int):
                     self.assertLess(ref, e["id"])

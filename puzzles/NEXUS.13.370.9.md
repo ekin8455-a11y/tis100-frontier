@@ -21,7 +21,7 @@
 | [📄 1286/5/33 easone/Hersmunch](../solutions/NEXUS.13.370.9/NEXUS.13.370.9.1286-5-33.txt) |  |  |  |  |  | 1578 |
 | [📄 1287/5/29 easone/Hersmunch](../solutions/NEXUS.13.370.9/NEXUS.13.370.9.1287-5-29.txt) |  |  |  |  |  | 1579 |
 | [📄 1290/5/28 easone/Hersmunch](../solutions/NEXUS.13.370.9/NEXUS.13.370.9.1290-5-28.txt) |  |  |  |  |  | 1580 |
-| [📄 1340/**4**/30 wincon (gemini-4-argon)](../solutions/NEXUS.13.370.9/NEXUS.13.370.9.1340-4-30.txt) | ai |  |  |  |  | 1581 |
+| [📄 1340/**4**/30 wincon (gemini-4-argon)](../solutions/NEXUS.13.370.9/NEXUS.13.370.9.1340-4-30.txt) |  |  |  |  |  | 1581 |
 | [📄 1359/5/25 easone/Hersmunch](../solutions/NEXUS.13.370.9/NEXUS.13.370.9.1359-5-25.txt) |  |  |  |  |  | 1582 |
 | [📄 1446/**4**/29 easone/Hersmunch](../solutions/NEXUS.13.370.9/NEXUS.13.370.9.1446-4-29.txt) |  |  |  |  |  | 1583 |
 | [📄 1448/5/24 easone/Hersmunch](../solutions/NEXUS.13.370.9/NEXUS.13.370.9.1448-5-24.txt) |  |  |  |  |  | 1584 |

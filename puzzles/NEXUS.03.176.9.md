@@ -22,7 +22,7 @@
 | [📄 153/6/52 LongingForRest](../solutions/NEXUS.03.176.9/NEXUS.03.176.9.153-6-52.txt) |  |  |  |  |  | 1007 |
 | [📄 156/6/51 easone](../solutions/NEXUS.03.176.9/NEXUS.03.176.9.156-6-51.txt) |  |  |  |  |  | 1008 |
 | [📄 163/10/37 Hersmunch](../solutions/NEXUS.03.176.9/NEXUS.03.176.9.163-10-37.txt) |  |  |  |  |  | 1010 |
-| [📄 171/6/36 wincon (gpt-6-astra)](../solutions/NEXUS.03.176.9/NEXUS.03.176.9.171-6-36.txt) | ai |  |  |  |  | 1011 |
+| [📄 171/6/36 wincon (gpt-6-astra)](../solutions/NEXUS.03.176.9/NEXUS.03.176.9.171-6-36.txt) |  |  |  |  |  | 1011 |
 | [📄 181/8/31 easone](../solutions/NEXUS.03.176.9/NEXUS.03.176.9.181-8-31.txt) |  |  |  |  |  | 1012 |
 | [📄 187/7/35 LongingForRest](../solutions/NEXUS.03.176.9/NEXUS.03.176.9.187-7-35.txt) |  |  |  |  |  | 1013 |
 | [📄 188/7/32 LongingForRest](../solutions/NEXUS.03.176.9/NEXUS.03.176.9.188-7-32.txt) |  |  |  |  |  | 1014 |
