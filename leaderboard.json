@@ -10592,8 +10592,8 @@
         "upstream_score": "230/9/69"
       },
       "id": 366,
-      "active": true,
-      "file": "solutions/43786/43786.230-9-69.txt"
+      "active": false,
+      "file": "archive/366.txt"
     },
     {
       "puzzle": "43786",
@@ -81290,6 +81290,43 @@
       "id": 2607,
       "active": true,
       "file": "solutions/43786/43786.195-8-70.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        196,
+        8,
+        69
+      ],
+      "category": "normal",
+      "sha256": "9a82f9adffe23c04f936af1158838afc9dfe5b3cf6a320910d4df13b18b31bae",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2125632000..2125636999"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Combined entry 871 with the reversed stack table of 855. The direct lane uses small corrections and computes digit 3 as 4x minus x.",
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
+      "based_on": [
+        871,
+        855
+      ],
+      "source": {
+        "pr": 108,
+        "head": "de10edc27f3fcc8dab00bd8ff9ed8b887ddd393d",
+        "submitter": "gregbartell"
+      },
+      "id": 2608,
+      "active": true,
+      "file": "solutions/43786/43786.196-8-69.txt"
     }
   ],
   "upstream": {
