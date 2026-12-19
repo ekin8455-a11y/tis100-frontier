@@ -81435,8 +81435,8 @@
         "submitter": "gregbartell"
       },
       "id": 2611,
-      "active": true,
-      "file": "solutions/62711/62711.253-9-117.txt"
+      "active": false,
+      "file": "archive/2611.txt"
     },
     {
       "puzzle": "62711",
@@ -81547,8 +81547,8 @@
         "submitter": "gregbartell"
       },
       "id": 2614,
-      "active": true,
-      "file": "solutions/62711/62711.252-9-119.txt"
+      "active": false,
+      "file": "archive/2614.txt"
     },
     {
       "puzzle": "43786",
@@ -82026,6 +82026,42 @@
       "id": 2627,
       "active": true,
       "file": "solutions/32050/32050.102-10-112.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        252,
+        9,
+        115
+      ],
+      "category": "normal",
+      "sha256": "26854379c3b5aec29f8d7dd0ccce3ca1291526107b21aca3c191d3fbf286db0f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1760308827..1760313826"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "From entry 2614 via a five-cycle relay at node 6. The four-cycle loop pushes entry 3 on the same cycle as entry 4.",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2614
+      ],
+      "source": {
+        "pr": 128,
+        "head": "8fef6f797d8c2fde323795a626eafb498d077ff4",
+        "submitter": "gregbartell"
+      },
+      "id": 2628,
+      "active": true,
+      "file": "solutions/62711/62711.252-9-115.txt"
     }
   ],
   "upstream": {
