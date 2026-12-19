@@ -23734,8 +23734,8 @@
         "submitter": "gregbartell"
       },
       "id": 821,
-      "active": true,
-      "file": "solutions/61212/61212.761-9-134.txt",
+      "active": false,
+      "file": "archive/821.txt",
       "based_on": [
         508
       ]
@@ -80527,6 +80527,42 @@
       "id": 2586,
       "active": true,
       "file": "solutions/41427/41427.154-11-144-c.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        757,
+        9,
+        134
+      ],
+      "category": "normal",
+      "sha256": "6c21ccd0a10a7684c3fc5dc3eb2e4305dcb135dc029e3db0e6801b3cdac3a6d1",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "167685830..167690829"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 6 tests 4B with a literal and reads the left stack before taking its first credit. Node 4 changes the dividend offset and drops one wait.",
+      "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        822
+      ],
+      "source": {
+        "pr": 87,
+        "head": "a3291e6ff0c69fd0188a55d1f461e2eba424c148",
+        "submitter": "gregbartell"
+      },
+      "id": 2587,
+      "active": true,
+      "file": "solutions/61212/61212.757-9-134.txt"
     }
   ],
   "upstream": {
