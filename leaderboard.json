@@ -25628,8 +25628,8 @@
         "submitter": "Xyntax"
       },
       "id": 874,
-      "active": true,
-      "file": "solutions/70601/70601.1158-10-102.txt"
+      "active": false,
+      "file": "archive/874.txt"
     },
     {
       "puzzle": "61212",
@@ -80924,6 +80924,42 @@
       "id": 2597,
       "active": true,
       "file": "solutions/62711/62711.251-9-116-c.txt"
+    },
+    {
+      "puzzle": "70601",
+      "score": [
+        1158,
+        9,
+        96
+      ],
+      "category": "normal",
+      "sha256": "422d0ec84f004fbd2dca15cd04f4f07528ce92bc19c899cda1c49c76c669a26e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1850601813..1850606812"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Moved the first column to node 9, checked crossing geometry before reading the flag, shifted the second color copy to paint five and replaced six clock exchanges with a counted wait.",
+      "credits": "LongingForRest / easone / Astra-6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6.3",
+      "based_on": [
+        874
+      ],
+      "source": {
+        "pr": 98,
+        "head": "d45c8e3a586e50c49c26195e9ed1f620c0acdc9e",
+        "submitter": "gregbartell"
+      },
+      "id": 2598,
+      "active": true,
+      "file": "solutions/70601/70601.1158-9-96.txt"
     }
   ],
   "upstream": {
