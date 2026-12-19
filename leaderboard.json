@@ -81657,8 +81657,8 @@
         "submitter": "gregbartell"
       },
       "id": 2617,
-      "active": true,
-      "file": "solutions/53897/53897.1117-11-151.txt"
+      "active": false,
+      "file": "archive/2617.txt"
     },
     {
       "puzzle": "53897",
@@ -82357,6 +82357,42 @@
       "id": 2636,
       "active": true,
       "file": "solutions/22280/22280.152-9-37.txt"
+    },
+    {
+      "puzzle": "53897",
+      "score": [
+        1116,
+        11,
+        150
+      ],
+      "category": "normal",
+      "sha256": "dfc2aa6a711cf8085128c40da85f1bb009087fd7c45f4b2bcfb565615d985c0f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "497221390..497226389"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Via a local 1117/11/150 relay. Sent the sixth height through 4 to 0, moved one bottom white to 6 and shifted a wait from 8 to the second copy of the fourth height on 1.",
+      "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2617
+      ],
+      "source": {
+        "pr": 137,
+        "head": "2f5352c212b78c4104dc7d291551f3ba0ed3906e",
+        "submitter": "gregbartell"
+      },
+      "id": 2637,
+      "active": true,
+      "file": "solutions/53897/53897.1116-11-150.txt"
     }
   ],
   "upstream": {
