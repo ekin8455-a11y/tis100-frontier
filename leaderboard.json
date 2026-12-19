@@ -24921,8 +24921,8 @@
         "submitter": "gregbartell"
       },
       "id": 854,
-      "active": true,
-      "file": "solutions/43786/43786.215-8-70.txt"
+      "active": false,
+      "file": "archive/854.txt"
     },
     {
       "puzzle": "43786",
@@ -81253,6 +81253,43 @@
       "id": 2606,
       "active": true,
       "file": "solutions/43786/43786.189-8-71.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        195,
+        8,
+        70
+      ],
+      "category": "normal",
+      "sha256": "f5c18729c6377ffbabb6024dbabf8c7b8d90b7a12753b3872b59bf1f76f1f169",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "158324111..158329110"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Kept the direct lane from 871 and used the reversed stack table of 855. The stack still handles even pairs.",
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
+      "based_on": [
+        871,
+        855
+      ],
+      "source": {
+        "pr": 107,
+        "head": "ddca5a361cfc629cfe76f7ccc8871cb0b64befbb",
+        "submitter": "gregbartell"
+      },
+      "id": 2607,
+      "active": true,
+      "file": "solutions/43786/43786.195-8-70.txt"
     }
   ],
   "upstream": {
