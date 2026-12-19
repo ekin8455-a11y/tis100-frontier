@@ -81475,6 +81475,44 @@
       "id": 2612,
       "active": true,
       "file": "solutions/62711/62711.250-9-112-c.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        248,
+        9,
+        123
+      ],
+      "category": "c",
+      "sha256": "57c8101773345b59f6b82cb181111378d8efcd02506876267dc984596d7b0a88",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1878330371..1878335370"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 3077,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "From the high-index layouts derived from 869. Start at cycle 5 and replace the delayed opening 9 in the second published case.",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        869,
+        2596,
+        2597
+      ],
+      "source": {
+        "pr": 113,
+        "head": "ce18710276a143ad272b290378df891313711eb0",
+        "submitter": "gregbartell"
+      },
+      "id": 2613,
+      "active": true,
+      "file": "solutions/62711/62711.248-9-123-c.txt"
     }
   ],
   "upstream": {
