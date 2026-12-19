@@ -1448,8 +1448,8 @@
         "upstream_score": "143/9/57/c"
       },
       "id": 50,
-      "active": true,
-      "file": "solutions/22280/22280.143-9-57-c.txt"
+      "active": false,
+      "file": "archive/50.txt"
     },
     {
       "puzzle": "22280",
@@ -1477,8 +1477,8 @@
         "upstream_score": "144/9/46"
       },
       "id": 51,
-      "active": true,
-      "file": "solutions/22280/22280.144-9-46.txt"
+      "active": false,
+      "file": "archive/51.txt"
     },
     {
       "puzzle": "22280",
@@ -1506,8 +1506,8 @@
         "upstream_score": "145/9/43"
       },
       "id": 52,
-      "active": true,
-      "file": "solutions/22280/22280.145-9-43.txt"
+      "active": false,
+      "file": "archive/52.txt"
     },
     {
       "puzzle": "22280",
@@ -82098,6 +82098,43 @@
       "id": 2629,
       "active": true,
       "file": "solutions/62711/62711.253-9-114.txt"
+    },
+    {
+      "puzzle": "22280",
+      "score": [
+        142,
+        9,
+        43
+      ],
+      "category": "normal",
+      "sha256": "977ce76510c8e469102b2c24882f0f557f775717354bf8236a03856f8bc5babc",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1602080916..1602085915"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Used the even tests from the local 140/9/47 predecessor of 817 (ca98d7a4). Node 6 discards the unused operand and shares MOV ANY DOWN on both single-operand branches.",
+      "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        51,
+        817
+      ],
+      "source": {
+        "pr": 130,
+        "head": "d6dbf17de1ef3e9c105c1aaf3ba64c57b9c15ee5",
+        "submitter": "gregbartell"
+      },
+      "id": 2630,
+      "active": true,
+      "file": "solutions/22280/22280.142-9-43.txt"
     }
   ],
   "upstream": {
