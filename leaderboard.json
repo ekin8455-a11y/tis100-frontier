@@ -8901,8 +8901,8 @@
         "upstream_score": "182/8/64/ac"
       },
       "id": 307,
-      "active": true,
-      "file": "solutions/42656/42656.182-8-64-c.txt"
+      "active": false,
+      "file": "archive/307.txt"
     },
     {
       "puzzle": "42656",
@@ -80779,6 +80779,43 @@
       "id": 2593,
       "active": true,
       "file": "solutions/42656/42656.179-8-66.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        180,
+        8,
+        63
+      ],
+      "category": "normal",
+      "sha256": "d77905346fb9c2a9aa6f5c763625bbff1ea1742388fa75eef3bfb3b00eadc368",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1574800130..1574805129"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Combined the reader of entry 826 with the output pair of 814. Node 5 sends the whole stream through nodes 6 and 8. No upper stack controller is needed.",
+      "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        826,
+        814
+      ],
+      "source": {
+        "pr": 94,
+        "head": "737142fab35ee9045fb0361a6e06989ddd639e82",
+        "submitter": "gregbartell"
+      },
+      "id": 2594,
+      "active": true,
+      "file": "solutions/42656/42656.180-8-63.txt"
     }
   ],
   "upstream": {
