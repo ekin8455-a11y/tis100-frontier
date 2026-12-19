@@ -80599,6 +80599,42 @@
       "id": 2588,
       "active": true,
       "file": "solutions/61212/61212.773-9-133.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        763,
+        9,
+        133
+      ],
+      "category": "c",
+      "sha256": "f1da46d91ab619d3f216305eab0a885b6bf88f3391c6c642cd6594517704d40c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "689965726..689970725"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 5928,
+        "ran": 6000,
+        "first_failure": 55
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Node 4 uses a subtract-three loop to time its push. Node 0 shares a repeat and skips the first adjustment.",
+      "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        822
+      ],
+      "source": {
+        "pr": 89,
+        "head": "8d55e72d4a4752e65a21d5e9970bf0db981c51ac",
+        "submitter": "gregbartell"
+      },
+      "id": 2589,
+      "active": true,
+      "file": "solutions/61212/61212.763-9-133-c.txt"
     }
   ],
   "upstream": {
