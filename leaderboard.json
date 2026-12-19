@@ -83139,6 +83139,43 @@
       "id": 2657,
       "active": true,
       "file": "solutions/62711/62711.248-9-118-c.txt"
+    },
+    {
+      "puzzle": "40196",
+      "score": [
+        141,
+        4,
+        19
+      ],
+      "category": "normal",
+      "sha256": "345f77ebd5d138ac3bfa6c65a2bc1c428694bb631281464b6ebdc22981a02cf0",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "448532435..448537434"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Enumerated the three input states and their output counts. Node 9 decodes a run of up to three zeros from one jump offset.",
+      "credits": "Brian142857 / Astra 6.3",
+      "based_on": [
+        259,
+        260
+      ],
+      "source": {
+        "pr": 158,
+        "head": "009755ec6732c264a1a57b110b9df04c04422a4e",
+        "submitter": "gregbartell"
+      },
+      "id": 2658,
+      "active": true,
+      "file": "solutions/40196/40196.141-4-19.txt"
     }
   ],
   "upstream": {
