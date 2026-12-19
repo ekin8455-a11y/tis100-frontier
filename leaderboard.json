@@ -80886,8 +80886,8 @@
         "submitter": "gregbartell"
       },
       "id": 2596,
-      "active": true,
-      "file": "solutions/62711/62711.254-9-114.txt"
+      "active": false,
+      "file": "archive/2596.txt"
     },
     {
       "puzzle": "62711",
@@ -82062,6 +82062,42 @@
       "id": 2628,
       "active": true,
       "file": "solutions/62711/62711.252-9-115.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        253,
+        9,
+        114
+      ],
+      "category": "normal",
+      "sha256": "1e27b12b8da38bc3798636900da13a73440822b04cf3e1172a203a1caf5e93cf",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "67856354..67861353"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "From entry 2614 via five- and four-cycle relay loops. Removing the last wait at node 6 reverses entries 3 and 4. Node 5 exchanges their commands.",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        2614
+      ],
+      "source": {
+        "pr": 129,
+        "head": "19371d4a7b2cfa27c5bfe9e0a358f6f8408db73f",
+        "submitter": "gregbartell"
+      },
+      "id": 2629,
+      "active": true,
+      "file": "solutions/62711/62711.253-9-114.txt"
     }
   ],
   "upstream": {
