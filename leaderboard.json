@@ -578,8 +578,8 @@
         "upstream_score": "185/6/89"
       },
       "id": 20,
-      "active": true,
-      "file": "solutions/21340/21340.185-6-89.txt"
+      "active": false,
+      "file": "archive/20.txt"
     },
     {
       "puzzle": "21340",
@@ -607,8 +607,8 @@
         "upstream_score": "187/6/88"
       },
       "id": 21,
-      "active": true,
-      "file": "solutions/21340/21340.187-6-88.txt"
+      "active": false,
+      "file": "archive/21.txt"
     },
     {
       "puzzle": "21340",
@@ -82728,6 +82728,42 @@
       "id": 2646,
       "active": true,
       "file": "solutions/61212/61212.770-9-132.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        184,
+        6,
+        88
+      ],
+      "category": "normal",
+      "sha256": "f57feedf3b0f168ce45dd427cdf1100bcb942e0c9596a32c9456734abe1712fc",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "234017774..234022773"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I moved the zero row into node 0, then reused the two writes for offset -12 at reset because the opening zero now sends command 3.",
+      "credits": "easone / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        870
+      ],
+      "source": {
+        "pr": 147,
+        "head": "adad22602a18111ae890947305a4053b9edafa81",
+        "submitter": "gregbartell"
+      },
+      "id": 2647,
+      "active": true,
+      "file": "solutions/21340/21340.184-6-88.txt"
     }
   ],
   "upstream": {
