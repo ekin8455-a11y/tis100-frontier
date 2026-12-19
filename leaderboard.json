@@ -24753,8 +24753,8 @@
         "submitter": "gregbartell"
       },
       "id": 848,
-      "active": true,
-      "file": "solutions/31904/31904.266-4-12.txt"
+      "active": false,
+      "file": "archive/848.txt"
     },
     {
       "puzzle": "53897",
@@ -25739,10 +25739,39 @@
       "id": 876,
       "active": true,
       "file": "solutions/61212/61212.1354-7-57.txt"
+    },
+    {
+      "puzzle": "31904",
+      "score": [
+        230,
+        4,
+        12
+      ],
+      "category": "normal",
+      "sha256": "e5258f2530af7e4cd74746888b668b2305d8b89bd1d61f378710a168efe5c2ab",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "330711721..330716720"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "easone/LongingForRest",
+      "source": {
+        "revision": "0f9de2501e3e032a121176bdaf7dc0b32ba24bc3",
+        "upstream_score": "230/4/12"
+      },
+      "id": 877,
+      "active": true,
+      "file": "solutions/31904/31904.230-4-12.txt"
     }
   ],
   "upstream": {
-    "revision": "c4024d15bdd4d6600175f88b35b96078cbb9b9ab",
-    "tree": "240e3a392980f587b1209464cc1df329ec5836bd"
+    "revision": "0f9de2501e3e032a121176bdaf7dc0b32ba24bc3",
+    "tree": "342123a9a72e2375046caedf2184dcb39a22e849"
   }
 }
