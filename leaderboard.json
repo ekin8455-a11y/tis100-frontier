@@ -80563,6 +80563,42 @@
       "id": 2587,
       "active": true,
       "file": "solutions/61212/61212.757-9-134.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        773,
+        9,
+        133
+      ],
+      "category": "normal",
+      "sha256": "e407f712ef6d8189954073ad439fc061eb0356c25fcc484406a6ab67b38f9e67",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1709628781..1709633780"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I combined a radix-five middle lane with a JRO ANY counter at node 5. On unit divisors node 5 reuses zero to accept the first credit before an exact release.",
+      "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        822
+      ],
+      "source": {
+        "pr": 88,
+        "head": "9f17deb9efee278e7b480ca344ca1e6efb80724a",
+        "submitter": "gregbartell"
+      },
+      "id": 2588,
+      "active": true,
+      "file": "solutions/61212/61212.773-9-133.txt"
     }
   ],
   "upstream": {
