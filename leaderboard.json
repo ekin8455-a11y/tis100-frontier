@@ -80491,6 +80491,42 @@
       "id": 2585,
       "active": true,
       "file": "solutions/41427/41427.154-11-148.txt"
+    },
+    {
+      "puzzle": "41427",
+      "score": [
+        154,
+        11,
+        144
+      ],
+      "category": "c",
+      "sha256": "a52e4f38efb4cb96818f48b428139c8e5cc33317be04bbaeb66251569690774f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "371553673..371558672"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4014,
+        "ran": 6000,
+        "first_failure": 5
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "After a faster fifth-word restart, I routed a jump through nodes 4 and 5 for a real sixth payload. I also added a fallback from node 0 to cover the final four.",
+      "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        868
+      ],
+      "source": {
+        "pr": 86,
+        "head": "bfb041241c7a8ab05faf0dd68528e29ef2f6e43f",
+        "submitter": "gregbartell"
+      },
+      "id": 2586,
+      "active": true,
+      "file": "solutions/41427/41427.154-11-144-c.txt"
     }
   ],
   "upstream": {
