@@ -2,10 +2,8 @@
 
 This repository uses one shared vocabulary and one set of architecture decision records (ADRs):
 
-- `GLOSSARY.md` at the repo root defines domain terms used across the leaderboard and tooling.
-- `docs/adr/` records architectural decisions and the trade-offs behind them.
-
-Neither exists until we have agreed terms or decisions worth writing down. If they are missing, carry on without flagging their absence or creating empty placeholders.
+- [`GLOSSARY.md`](../../GLOSSARY.md) at the repo root defines domain terms used across the leaderboard and tooling.
+- [`docs/adr/`](../adr/) records architectural decisions and the trade-offs behind them.
 
 ## Using the glossary
 
