@@ -80309,8 +80309,8 @@
         "submitter": "gregbartell"
       },
       "id": 2580,
-      "active": true,
-      "file": "solutions/63534/63534.426-9-118.txt"
+      "active": false,
+      "file": "archive/2580.txt"
     },
     {
       "puzzle": "63534",
@@ -80345,8 +80345,8 @@
         "submitter": "gregbartell"
       },
       "id": 2581,
-      "active": true,
-      "file": "solutions/63534/63534.429-9-117.txt"
+      "active": false,
+      "file": "archive/2581.txt"
     },
     {
       "puzzle": "63534",
@@ -80381,8 +80381,8 @@
         "submitter": "gregbartell"
       },
       "id": 2582,
-      "active": true,
-      "file": "solutions/63534/63534.431-9-116.txt"
+      "active": false,
+      "file": "archive/2582.txt"
     },
     {
       "puzzle": "63534",
@@ -80417,8 +80417,8 @@
         "submitter": "gregbartell"
       },
       "id": 2583,
-      "active": true,
-      "file": "solutions/63534/63534.434-9-115.txt"
+      "active": false,
+      "file": "archive/2583.txt"
     },
     {
       "puzzle": "63534",
@@ -86397,6 +86397,41 @@
       "id": 2746,
       "active": true,
       "file": "solutions/21340/21340.196-6-54-c.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        422,
+        8,
+        115
+      ],
+      "category": "normal",
+      "sha256": "784408b34289f9e988838d817a49f112b043690d176b27ab6b5b6d9ea806fd06",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1533961969..1533966968"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        863
+      ],
+      "source": {
+        "pr": 249,
+        "head": "2f715610d406466c2ed8f6b3f2f7751641c44fd2",
+        "submitter": "gregbartell"
+      },
+      "id": 2747,
+      "active": true,
+      "file": "solutions/63534/63534.422-8-115.txt"
     }
   ],
   "upstream": {
