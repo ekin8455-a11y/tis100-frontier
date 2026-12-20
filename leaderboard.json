@@ -90823,6 +90823,43 @@
       "id": 2870,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.297-5-46.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        298,
+        5,
+        45
+      ],
+      "category": "normal",
+      "sha256": "202461e8835cc0b921f127520801b9d75a075c279e2ac4300cdab153fcc717e9",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "397872843..397877842"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "LongingForRest / Brian142857 / easone / Astra 6.3",
+      "based_on": [
+        772,
+        785,
+        2690
+      ],
+      "source": {
+        "pr": 374,
+        "head": "b5d2edee3119d580e483ac086346a989c573b359",
+        "submitter": "gregbartell"
+      },
+      "id": 2871,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.298-5-45.txt"
     }
   ],
   "upstream": {
