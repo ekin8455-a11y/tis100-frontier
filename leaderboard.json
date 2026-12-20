@@ -91534,8 +91534,8 @@
         "submitter": "gregbartell"
       },
       "id": 2890,
-      "active": true,
-      "file": "solutions/32050/32050.155-4-46-h.txt"
+      "active": false,
+      "file": "archive/2890.txt"
     },
     {
       "puzzle": "32050",
@@ -94056,6 +94056,42 @@
       "id": 2961,
       "active": true,
       "file": "solutions/32050/32050.161-4-41-h.txt"
+    },
+    {
+      "puzzle": "32050",
+      "score": [
+        153,
+        4,
+        42
+      ],
+      "category": "h",
+      "sha256": "1ce132f634c19bbbec6284edbb30233fa1b47c6fad59ee7c286d77512c00bc23",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1881847159..1881852158"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 3,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "LongingForRest / Astra 6.3",
+      "based_on": [
+        2890,
+        2891
+      ],
+      "source": {
+        "pr": 466,
+        "head": "7b381d38b3d057e040f828ab9775640b14161dd6",
+        "submitter": "gregbartell"
+      },
+      "id": 2962,
+      "active": true,
+      "file": "solutions/32050/32050.153-4-42-h.txt"
     }
   ],
   "upstream": {
