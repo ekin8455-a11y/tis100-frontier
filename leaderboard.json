@@ -83399,6 +83399,40 @@
       "id": 2664,
       "active": true,
       "file": "solutions/50370/50370.1556-1-10.txt"
+    },
+    {
+      "puzzle": "50370",
+      "score": [
+        1252,
+        2,
+        16
+      ],
+      "category": "normal",
+      "sha256": "de21f8812f0c26b65fd0de24545e175f00192f2ea97fec06fab5b5aadd5e4f8d",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 0,
+        "ran": 0,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I changed #396 to relay four words in five and used #397's cold X. The helper skips a white on startup, moving the first X and Y one position later in the relay loop.",
+      "credits": "LongingForRest / Brian142857 / Astra 6.3",
+      "based_on": [
+        396,
+        397
+      ],
+      "source": {
+        "pr": 165,
+        "head": "cc47a7a79f6f05d5472121bbe6fcbeae54373432",
+        "submitter": "gregbartell"
+      },
+      "id": 2665,
+      "active": true,
+      "file": "solutions/50370/50370.1252-2-16.txt"
     }
   ],
   "upstream": {
