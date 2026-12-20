@@ -22,7 +22,7 @@
 | [IMAGE TEST PATTERN 1](puzzles/50370.md) |  |  |  |
 | [IMAGE TEST PATTERN 2](puzzles/51781.md) |  |  |  |
 | [EXPOSURE MASK VIEWER](puzzles/52544.md) |  |  |  |
-| [HISTOGRAM VIEWER](puzzles/53897.md) |  |  |  |
+| [HISTOGRAM VIEWER](puzzles/53897.md) | [📄 **1414**/8/94 easone / 12345ieee / Astra 6.3](solutions/53897/53897.1414-8-94-h.txt) | [📄 1414/**8**/94 easone / 12345ieee / Astra 6.3](solutions/53897/53897.1414-8-94-h.txt) | [📄 1414/8/**94** easone / 12345ieee / Astra 6.3](solutions/53897/53897.1414-8-94-h.txt) |
 | [SIGNAL WINDOW FILTER](puzzles/60099.md) |  |  |  |
 | [SIGNAL DIVIDER](puzzles/61212.md) |  |  |  |
 | [SEQUENCE INDEXER](puzzles/62711.md) | [📄 **603**/6/68 easone / Astra 6.3](solutions/62711/62711.603-6-68-h.txt) | [📄 603/**6**/68 easone / Astra 6.3](solutions/62711/62711.603-6-68-h.txt) | [📄 603/6/**68** easone / Astra 6.3](solutions/62711/62711.603-6-68-h.txt) |
