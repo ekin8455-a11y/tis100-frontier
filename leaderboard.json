@@ -4986,8 +4986,8 @@
         "upstream_score": "160/5/33/c"
       },
       "id": 172,
-      "active": true,
-      "file": "solutions/32050/32050.160-5-33-c.txt"
+      "active": false,
+      "file": "archive/172.txt"
     },
     {
       "puzzle": "32050",
@@ -5015,8 +5015,8 @@
         "upstream_score": "160/5/34"
       },
       "id": 173,
-      "active": true,
-      "file": "solutions/32050/32050.160-5-34.txt"
+      "active": false,
+      "file": "archive/173.txt"
     },
     {
       "puzzle": "32050",
@@ -88223,6 +88223,43 @@
       "id": 2800,
       "active": true,
       "file": "solutions/32050/32050.161-5-29.txt"
+    },
+    {
+      "puzzle": "32050",
+      "score": [
+        160,
+        5,
+        31
+      ],
+      "category": "normal",
+      "sha256": "744413dca7b64b62d96458a5e529df5de74415c82b55a8680c8c5e26a46a4596",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "827650728..827655727"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "wincon (gpt-6-astra) / 12345AIII / easone / Astra 6.3",
+      "based_on": [
+        171,
+        173,
+        177
+      ],
+      "source": {
+        "pr": 304,
+        "head": "5dd7a2d3b049835917d5fb897f16fcc20b46ecb2",
+        "submitter": "gregbartell"
+      },
+      "id": 2801,
+      "active": true,
+      "file": "solutions/32050/32050.160-5-31.txt"
     }
   ],
   "upstream": {
