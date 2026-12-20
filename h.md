@@ -28,4 +28,4 @@
 | [SEQUENCE INDEXER](puzzles/62711.md) | [📄 **603**/6/68 easone / Astra 6.3](solutions/62711/62711.603-6-68-h.txt) | [📄 603/**6**/68 easone / Astra 6.3](solutions/62711/62711.603-6-68-h.txt) | [📄 603/6/**68** easone / Astra 6.3](solutions/62711/62711.603-6-68-h.txt) |
 | [SEQUENCE SORTER](puzzles/63534.md) |  |  |  |
 | [STORED IMAGE DECODER](puzzles/70601.md) |  |  |  |
-| [UNKNOWN](puzzles/UNKNOWN.md) | [📄 **146**/8/102 Astra 6.3](solutions/UNKNOWN/UNKNOWN.146-8-102-h.txt) | [📄 156/**7**/97 Astra 6.3](solutions/UNKNOWN/UNKNOWN.156-7-97-h.txt)<br>[📄 158/**7**/93 Astra 6.3](solutions/UNKNOWN/UNKNOWN.158-7-93-h.txt) | [📄 158/7/**93** Astra 6.3](solutions/UNKNOWN/UNKNOWN.158-7-93-h.txt) |
+| [UNKNOWN](puzzles/UNKNOWN.md) | [📄 **146**/8/102 Astra 6.3](solutions/UNKNOWN/UNKNOWN.146-8-102-h.txt) | [📄 156/**7**/97 Astra 6.3](solutions/UNKNOWN/UNKNOWN.156-7-97-h.txt)<br>[📄 165/**7**/92 Astra 6.3](solutions/UNKNOWN/UNKNOWN.165-7-92-h.txt)<br>[📄 158/**7**/93 Astra 6.3](solutions/UNKNOWN/UNKNOWN.158-7-93-h.txt) | [📄 165/7/**92** Astra 6.3](solutions/UNKNOWN/UNKNOWN.165-7-92-h.txt) |
