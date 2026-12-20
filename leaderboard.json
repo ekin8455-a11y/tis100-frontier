@@ -20556,8 +20556,8 @@
         "upstream_score": "1471/4/27"
       },
       "id": 714,
-      "active": true,
-      "file": "solutions/70601/70601.1471-4-27.txt"
+      "active": false,
+      "file": "archive/714.txt"
     },
     {
       "puzzle": "70601",
@@ -86984,6 +86984,43 @@
       "id": 2762,
       "active": true,
       "file": "solutions/20176/20176.162-6-18.txt"
+    },
+    {
+      "puzzle": "70601",
+      "score": [
+        1467,
+        4,
+        27
+      ],
+      "category": "normal",
+      "sha256": "e41e3c5b36fc8b5d80f53f3d25c8f35eedc6518980815102eedb964c3e80154f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2055074336..2055079335"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "easone / Astra 6.3",
+      "based_on": [
+        708,
+        712,
+        715
+      ],
+      "source": {
+        "pr": 264,
+        "head": "7473898fac9d5fc0782c688189bc5ee5b4232c96",
+        "submitter": "gregbartell"
+      },
+      "id": 2763,
+      "active": true,
+      "file": "solutions/70601/70601.1467-4-27.txt"
     }
   ],
   "upstream": {
