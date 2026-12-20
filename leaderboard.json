@@ -15162,8 +15162,8 @@
         "upstream_score": "1104/9/68"
       },
       "id": 528,
-      "active": true,
-      "file": "solutions/61212/61212.1104-9-68.txt"
+      "active": false,
+      "file": "archive/528.txt"
     },
     {
       "puzzle": "61212",
@@ -15191,8 +15191,8 @@
         "upstream_score": "1106/8/68"
       },
       "id": 529,
-      "active": true,
-      "file": "solutions/61212/61212.1106-8-68.txt"
+      "active": false,
+      "file": "archive/529.txt"
     },
     {
       "puzzle": "61212",
@@ -15220,8 +15220,8 @@
         "upstream_score": "1106/9/66"
       },
       "id": 530,
-      "active": true,
-      "file": "solutions/61212/61212.1106-9-66.txt"
+      "active": false,
+      "file": "archive/530.txt"
     },
     {
       "puzzle": "61212",
@@ -15249,8 +15249,8 @@
         "upstream_score": "1108/8/66"
       },
       "id": 531,
-      "active": true,
-      "file": "solutions/61212/61212.1108-8-66.txt"
+      "active": false,
+      "file": "archive/531.txt"
     },
     {
       "puzzle": "61212",
@@ -15278,8 +15278,8 @@
         "upstream_score": "1113/9/65"
       },
       "id": 532,
-      "active": true,
-      "file": "solutions/61212/61212.1113-9-65.txt"
+      "active": false,
+      "file": "archive/532.txt"
     },
     {
       "puzzle": "61212",
@@ -15307,8 +15307,8 @@
         "upstream_score": "1115/8/65"
       },
       "id": 533,
-      "active": true,
-      "file": "solutions/61212/61212.1115-8-65.txt"
+      "active": false,
+      "file": "archive/533.txt"
     },
     {
       "puzzle": "61212",
@@ -15336,8 +15336,8 @@
         "upstream_score": "1117/9/64"
       },
       "id": 534,
-      "active": true,
-      "file": "solutions/61212/61212.1117-9-64.txt"
+      "active": false,
+      "file": "archive/534.txt"
     },
     {
       "puzzle": "61212",
@@ -15365,8 +15365,8 @@
         "upstream_score": "1118/9/63"
       },
       "id": 535,
-      "active": true,
-      "file": "solutions/61212/61212.1118-9-63.txt"
+      "active": false,
+      "file": "archive/535.txt"
     },
     {
       "puzzle": "61212",
@@ -15394,8 +15394,8 @@
         "upstream_score": "1119/8/64"
       },
       "id": 536,
-      "active": true,
-      "file": "solutions/61212/61212.1119-8-64.txt"
+      "active": false,
+      "file": "archive/536.txt"
     },
     {
       "puzzle": "61212",
@@ -15423,8 +15423,8 @@
         "upstream_score": "1120/8/63"
       },
       "id": 537,
-      "active": true,
-      "file": "solutions/61212/61212.1120-8-63.txt"
+      "active": false,
+      "file": "archive/537.txt"
     },
     {
       "puzzle": "61212",
@@ -84983,6 +84983,41 @@
       "id": 2707,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.333-4-40.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        1083,
+        8,
+        63
+      ],
+      "category": "normal",
+      "sha256": "2eb818c3c9fd86fa71eec7ee779dba31d61ec73bc023263c37a43210f4a645ee",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "748785038..748790037"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "chrjen / LongingForRest / Astra 6.3",
+      "based_on": [
+        539
+      ],
+      "source": {
+        "pr": 208,
+        "head": "af5acbb40aa1bc8a4abc6c241eee2d4bf7fe5a56",
+        "submitter": "gregbartell"
+      },
+      "id": 2708,
+      "active": true,
+      "file": "solutions/61212/61212.1083-8-63.txt"
     }
   ],
   "upstream": {
