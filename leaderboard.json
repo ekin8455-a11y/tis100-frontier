@@ -6958,8 +6958,8 @@
         "upstream_score": "118/4/49"
       },
       "id": 240,
-      "active": true,
-      "file": "solutions/40196/40196.118-4-49.txt"
+      "active": false,
+      "file": "archive/240.txt"
     },
     {
       "puzzle": "40196",
@@ -7016,8 +7016,8 @@
         "upstream_score": "119/4/48"
       },
       "id": 242,
-      "active": true,
-      "file": "solutions/40196/40196.119-4-48.txt"
+      "active": false,
+      "file": "archive/242.txt"
     },
     {
       "puzzle": "40196",
@@ -7045,8 +7045,8 @@
         "upstream_score": "120/4/47"
       },
       "id": 243,
-      "active": true,
-      "file": "solutions/40196/40196.120-4-47.txt"
+      "active": false,
+      "file": "archive/243.txt"
     },
     {
       "puzzle": "40196",
@@ -7074,8 +7074,8 @@
         "upstream_score": "121/4/45"
       },
       "id": 244,
-      "active": true,
-      "file": "solutions/40196/40196.121-4-45.txt"
+      "active": false,
+      "file": "archive/244.txt"
     },
     {
       "puzzle": "40196",
@@ -83734,6 +83734,42 @@
       "id": 2673,
       "active": true,
       "file": "solutions/61212/61212.1153-7-65.txt"
+    },
+    {
+      "puzzle": "40196",
+      "score": [
+        118,
+        4,
+        44
+      ],
+      "category": "normal",
+      "sha256": "1b91b131ab0f1882e88e32ade6c1f6036889d3b389be8690dcc1248862f98f35",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1945015083..1945020082"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Reworked the pair classifier and startup in entry 238. Node 4 adjusts only the first offset. Node 8 takes raw positive values as jumps to its last line.",
+      "credits": "easone / LongingForRest / Astra 6.3",
+      "based_on": [
+        238
+      ],
+      "source": {
+        "pr": 174,
+        "head": "22e2571930daf638014772a0d88f55cdb054d1ac",
+        "submitter": "gregbartell"
+      },
+      "id": 2674,
+      "active": true,
+      "file": "solutions/40196/40196.118-4-44.txt"
     }
   ],
   "upstream": {
