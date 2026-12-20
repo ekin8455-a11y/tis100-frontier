@@ -3594,8 +3594,8 @@
         "upstream_score": "174/4/23"
       },
       "id": 124,
-      "active": true,
-      "file": "solutions/31904/31904.174-4-23.txt"
+      "active": false,
+      "file": "archive/124.txt"
     },
     {
       "puzzle": "31904",
@@ -83287,6 +83287,45 @@
       "id": 2661,
       "active": true,
       "file": "solutions/31904/31904.193-4-17.txt"
+    },
+    {
+      "puzzle": "31904",
+      "score": [
+        174,
+        4,
+        21
+      ],
+      "category": "normal",
+      "sha256": "3870151a588795fc50a5ea8bb2c3a0301f5045d7f71d4bf3ab99ed38e81a701e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1641004209..1641009208"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "After combining #125 with the marker and relay of #128 and #129, I moved the addition into the count loop of #124. Node 1 sends 999 directly on zero.",
+      "credits": "Brian142857 / LongingForRest / Astra 6.3",
+      "based_on": [
+        124,
+        125,
+        128,
+        129
+      ],
+      "source": {
+        "pr": 162,
+        "head": "ebe0f0b6bf397eb3a175df8a4981d2fbfcb89b2f",
+        "submitter": "gregbartell"
+      },
+      "id": 2662,
+      "active": true,
+      "file": "solutions/31904/31904.174-4-21.txt"
     }
   ],
   "upstream": {
