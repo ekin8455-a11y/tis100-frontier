@@ -83621,6 +83621,43 @@
       "id": 2670,
       "active": true,
       "file": "solutions/61212/61212.1154-7-64.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        1276,
+        7,
+        61
+      ],
+      "category": "normal",
+      "sha256": "19cb7f55dc0889df3501c35364e22645e0a076bafa874a9beb43ea77ac0dd3f7",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "172023836..172028835"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I adapted the middle and bottom loops of 549 to entry 859. I changed the coarse step to 8B and the initial quotient to 3.",
+      "credits": "chrjen / LongingForRest / Sol 6.1 / Astra 6.3",
+      "based_on": [
+        859,
+        549
+      ],
+      "source": {
+        "pr": 171,
+        "head": "130980e3aba1b33daf35b13942f6aff74fb2c286",
+        "submitter": "gregbartell"
+      },
+      "id": 2671,
+      "active": true,
+      "file": "solutions/61212/61212.1276-7-61.txt"
     }
   ],
   "upstream": {
