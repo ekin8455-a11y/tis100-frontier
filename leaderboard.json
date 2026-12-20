@@ -10650,8 +10650,8 @@
         "upstream_score": "263/7/74"
       },
       "id": 368,
-      "active": true,
-      "file": "solutions/43786/43786.263-7-74.txt"
+      "active": false,
+      "file": "archive/368.txt"
     },
     {
       "puzzle": "43786",
@@ -10679,8 +10679,8 @@
         "upstream_score": "267/7/59"
       },
       "id": 369,
-      "active": true,
-      "file": "solutions/43786/43786.267-7-59.txt"
+      "active": false,
+      "file": "archive/369.txt"
     },
     {
       "puzzle": "43786",
@@ -86138,6 +86138,43 @@
       "id": 2739,
       "active": true,
       "file": "solutions/22280/22280.218-7-17.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        263,
+        7,
+        58
+      ],
+      "category": "normal",
+      "sha256": "59ec77b36bd1ec2066213c25c3ccee7e605260e900e352f52fd5ee6b93c99c74",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "158459643..158464642"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "PocketLint2012 / Hersmunch / LongingForRest / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
+      "based_on": [
+        368,
+        371,
+        2624
+      ],
+      "source": {
+        "pr": 242,
+        "head": "85e31efeab9076ac1a962bbafd5175ee543aaa71",
+        "submitter": "gregbartell"
+      },
+      "id": 2740,
+      "active": true,
+      "file": "solutions/43786/43786.263-7-58.txt"
     }
   ],
   "upstream": {
