@@ -83845,6 +83845,42 @@
       "id": 2676,
       "active": true,
       "file": "solutions/40196/40196.120-4-40.txt"
+    },
+    {
+      "puzzle": "32050",
+      "score": [
+        133,
+        10,
+        33
+      ],
+      "category": "c",
+      "sha256": "4f7cbc2be42915ffe11379c1aadd36c5295f33301576b7a9adcaf00deb3b1204",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "567584784..567589783"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4317,
+        "ran": 6000,
+        "first_failure": 3
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Shift odd samples at node 2. Use opposite comparisons at nodes 8 and 10. Keep the ANY merge at node 9.",
+      "credits": "easone / Astra 6.3",
+      "based_on": [
+        167
+      ],
+      "source": {
+        "pr": 177,
+        "head": "1f3d53d3cea768b1ab879048a6837ccd885a6d03",
+        "submitter": "gregbartell"
+      },
+      "id": 2677,
+      "active": true,
+      "file": "solutions/32050/32050.133-10-33-c.txt"
     }
   ],
   "upstream": {
