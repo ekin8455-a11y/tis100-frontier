@@ -17,11 +17,21 @@ Fill in **Credits** or **Model**. GitHub records the submitter separately. If yo
 - **Method** accepts `human`, `ai`, `hybrid`, or `other`.
 - **Model** names the model or tool that produced this version in up to 100 characters. The leaderboard adds it to the credits.
 - **Based on** links to predecessors. Enter comma-separated entry IDs from the puzzle page, including archived IDs if needed. The leaderboard carries their credits forward and removes duplicates. For an upstream save from any of these Puzzle Sets, paste its GitHub file URL pinned to a full commit and include its contributors in Credits. Keep the entire puzzle ID, including dots in IDs like `NEXUS.00.526.6`. Use up to 500 characters.
-- **Ancestry** describes other sources or intermediate versions in up to 200 characters.
+- **Ancestry** records external sources or unlisted intermediate versions not covered by Based on, in up to 200 characters. It appears directly in the puzzle page table. Leave it blank when Based on already covers the predecessors, and put technical explanations below `---`.
 
 For example, if a model improved entry 361, enter `361` under Based on and the model name under Model. Leave Credits blank unless there are additional contributors. For an independent solution, leave Based on blank.
 
-Keep each value on one line. Put any explanation below the horizontal rule. The save itself should contain only game content.
+Keep each value on one line. The save itself should contain only game content.
+
+## PR title and explanation
+
+Name the PR after the qualifying puzzle, score, and non-normal category when known (for example, `UNKNOWN: 190/9/123 (/c)` or `61212 SIGNAL DIVIDER: 1354/7/57`).
+
+Write the optional explanation below `---` for a reader who only sees this pull request. Keep it to one short paragraph or a few brief bullets in plain language:
+
+- State what changed from the predecessor (or the core idea for an independent save) in plain puzzle terms, rather than scratch labels or unexplained node jargon.
+- For `/c` and `/h` submissions, explain the shortcut, describe which inputs fail, and cite one or two representative failing seeds. The bot already posts the pass count and first failing seed.
+- Put long seed lists or raw test dumps in a collapsed `<details>` block, or omit them.
 
 ## Local verification
 
