@@ -12282,8 +12282,8 @@
         "upstream_score": "501/10/92/c"
       },
       "id": 428,
-      "active": true,
-      "file": "solutions/52544/52544.501-10-92-c.txt"
+      "active": false,
+      "file": "archive/428.txt"
     },
     {
       "puzzle": "52544",
@@ -12311,8 +12311,8 @@
         "upstream_score": "501/11/91/c"
       },
       "id": 429,
-      "active": true,
-      "file": "solutions/52544/52544.501-11-91-c.txt"
+      "active": false,
+      "file": "archive/429.txt"
     },
     {
       "puzzle": "52544",
@@ -93018,6 +93018,42 @@
       "id": 2932,
       "active": true,
       "file": "solutions/41427/41427.38-6-72-h.txt"
+    },
+    {
+      "puzzle": "52544",
+      "score": [
+        501,
+        10,
+        91
+      ],
+      "category": "c",
+      "sha256": "b19b89201702306bd4cc4947a17e9c15db4e87569bb1fca78372e9afb77701d3",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "3883591..3888590"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 670,
+        "ran": 5938,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "LongingForRest / biggiemac42 / Astra 6.3",
+      "based_on": [
+        428,
+        429
+      ],
+      "source": {
+        "pr": 437,
+        "head": "4b5522b6e309a322e8b29b88e2292b4ef0651c72",
+        "submitter": "gregbartell"
+      },
+      "id": 2933,
+      "active": true,
+      "file": "solutions/52544/52544.501-10-91-c.txt"
     }
   ],
   "upstream": {

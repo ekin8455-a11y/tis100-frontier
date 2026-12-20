@@ -21,7 +21,7 @@
 | [SIGNAL MULTIPLIER](puzzles/43786.md) |  |  |  |
 | [IMAGE TEST PATTERN 1](puzzles/50370.md) |  |  |  |
 | [IMAGE TEST PATTERN 2](puzzles/51781.md) |  |  |  |
-| [EXPOSURE MASK VIEWER](puzzles/52544.md) | [📄 **501**/10/92 LongingForRest/biggiemac42](solutions/52544/52544.501-10-92-c.txt)<br>[📄 **501**/11/91 LongingForRest/biggiemac42](solutions/52544/52544.501-11-91-c.txt) | [📄 553/**4**/44 LongingForRest](solutions/52544/52544.553-4-44-c.txt) | [📄 511/7/**42** biggiemac42/LongingForRest/Hersmunch](solutions/52544/52544.511-7-42-c.txt) |
+| [EXPOSURE MASK VIEWER](puzzles/52544.md) | [📄 **501**/10/91 LongingForRest / biggiemac42 / Astra 6.3](solutions/52544/52544.501-10-91-c.txt) | [📄 553/**4**/44 LongingForRest](solutions/52544/52544.553-4-44-c.txt) | [📄 511/7/**42** biggiemac42/LongingForRest/Hersmunch](solutions/52544/52544.511-7-42-c.txt) |
 | [HISTOGRAM VIEWER](puzzles/53897.md) | [📄 **1291**/11/125 Hersmunch](solutions/53897/53897.1291-11-125-c.txt) | [📄 1416/**7**/78 easone / 12345ieee / Astra 6.3](solutions/53897/53897.1416-7-78-c.txt) | [📄 1416/7/**78** easone / 12345ieee / Astra 6.3](solutions/53897/53897.1416-7-78-c.txt) |
 | [SIGNAL WINDOW FILTER](puzzles/60099.md) |  |  |  |
 | [SIGNAL DIVIDER](puzzles/61212.md) | [📄 **755**/9/133 LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3](solutions/61212/61212.755-9-133-c.txt) | [📄 755/**9**/133 LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3](solutions/61212/61212.755-9-133-c.txt)<br>[📄 766/**9**/129 LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3](solutions/61212/61212.766-9-129-c.txt) | [📄 766/9/**129** LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3](solutions/61212/61212.766-9-129-c.txt) |
