@@ -14408,8 +14408,8 @@
         "upstream_score": "182/7/31"
       },
       "id": 502,
-      "active": true,
-      "file": "solutions/60099/60099.182-7-31.txt"
+      "active": false,
+      "file": "archive/502.txt"
     },
     {
       "puzzle": "60099",
@@ -86872,6 +86872,45 @@
       "id": 2759,
       "active": true,
       "file": "solutions/60099/60099.163-9-32.txt"
+    },
+    {
+      "puzzle": "60099",
+      "score": [
+        172,
+        7,
+        30
+      ],
+      "category": "normal",
+      "sha256": "523ae8a9d6bbeca540bec195b1e7105c444d099bcf2a7a5e83c35a78dd8ab9d0",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2107783019..2107788018"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "easone / Sol-6.1 / Astra 6.3",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Uses the unlisted 163/9/35 pair-sum version and its 163/9/32 simplification.",
+      "based_on": [
+        500,
+        501,
+        502,
+        "https://github.com/zachtronics-leaderboards/tis100-leaderboard/blob/aa3cf66e31049fcb7e9ce155c8391ceeeda37ba3/TIS_100_SEGMENT_MAP/60099/60099.165-9-35.txt"
+      ],
+      "source": {
+        "pr": 261,
+        "head": "6ac7afc1c2c895dd5d99cc458ae2c90e4ea2cf8a",
+        "submitter": "gregbartell"
+      },
+      "id": 2760,
+      "active": true,
+      "file": "solutions/60099/60099.172-7-30.txt"
     }
   ],
   "upstream": {
