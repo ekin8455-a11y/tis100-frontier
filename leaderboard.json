@@ -83326,6 +83326,45 @@
       "id": 2662,
       "active": true,
       "file": "solutions/31904/31904.174-4-21.txt"
+    },
+    {
+      "puzzle": "31904",
+      "score": [
+        175,
+        4,
+        20
+      ],
+      "category": "normal",
+      "sha256": "a45c13ebb0bebe446a9ac365d737f430e013bb5dae738de1eefc5089c1635a1d",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1174531625..1174536624"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "After combining #125 with the marker and relay of #128 and #129, I moved the addition into the count loop of #124. Node 1 uses the shorter marker from #129.",
+      "credits": "Brian142857 / LongingForRest / Astra 6.3",
+      "based_on": [
+        124,
+        125,
+        128,
+        129
+      ],
+      "source": {
+        "pr": 163,
+        "head": "1da730ceeafd3bfb600fcb048b9ef74a9ab3c2e7",
+        "submitter": "gregbartell"
+      },
+      "id": 2663,
+      "active": true,
+      "file": "solutions/31904/31904.175-4-20.txt"
     }
   ],
   "upstream": {
