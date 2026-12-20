@@ -122,4 +122,5 @@
 
 | Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |
 |---|---|---|---|---|---|---|
-| [📄 **146**/**8**/**102** Astra 6.3](../solutions/UNKNOWN/UNKNOWN.146-8-102-h.txt) | ai | gpt-6.3-astra |  |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/425) | 2921 |
+| [📄 **146**/**8**/102 Astra 6.3](../solutions/UNKNOWN/UNKNOWN.146-8-102-h.txt) | ai | gpt-6.3-astra |  |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/425) | 2921 |
+| [📄 155/**8**/**101** Astra 6.3](../solutions/UNKNOWN/UNKNOWN.155-8-101-h.txt) | ai | gpt-6.3-astra |  |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/426) | 2922 |
