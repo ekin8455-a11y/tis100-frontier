@@ -16815,8 +16815,8 @@
         "upstream_score": "735/5/53/c"
       },
       "id": 585,
-      "active": true,
-      "file": "solutions/62711/62711.735-5-53-c.txt"
+      "active": false,
+      "file": "archive/585.txt"
     },
     {
       "puzzle": "62711",
@@ -16844,8 +16844,8 @@
         "upstream_score": "735/5/54"
       },
       "id": 586,
-      "active": true,
-      "file": "solutions/62711/62711.735-5-54.txt"
+      "active": false,
+      "file": "archive/586.txt"
     },
     {
       "puzzle": "62711",
@@ -16873,8 +16873,8 @@
         "upstream_score": "739/5/45"
       },
       "id": 587,
-      "active": true,
-      "file": "solutions/62711/62711.739-5-45.txt"
+      "active": false,
+      "file": "archive/587.txt"
     },
     {
       "puzzle": "62711",
@@ -16989,8 +16989,8 @@
         "upstream_score": "750/5/38"
       },
       "id": 591,
-      "active": true,
-      "file": "solutions/62711/62711.750-5-38.txt"
+      "active": false,
+      "file": "archive/591.txt"
     },
     {
       "puzzle": "62711",
@@ -17018,8 +17018,8 @@
         "upstream_score": "777/5/35"
       },
       "id": 592,
-      "active": true,
-      "file": "solutions/62711/62711.777-5-35.txt"
+      "active": false,
+      "file": "archive/592.txt"
     },
     {
       "puzzle": "62711",
@@ -84024,8 +84024,8 @@
         "submitter": "gregbartell"
       },
       "id": 2681,
-      "active": true,
-      "file": "solutions/62711/62711.744-5-39.txt"
+      "active": false,
+      "file": "archive/2681.txt"
     },
     {
       "puzzle": "62711",
@@ -87021,6 +87021,45 @@
       "id": 2763,
       "active": true,
       "file": "solutions/70601/70601.1467-4-27.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        689,
+        5,
+        35
+      ],
+      "category": "normal",
+      "sha256": "b3c7ff2a99b26f96bb58019e94e6bc247c61fb72345d3120bc8c6977836cfa4c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1926657701..1926662700"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "easone / Hersmunch / LongingForRest / Astra 6.3",
+      "based_on": [
+        584,
+        587,
+        592,
+        2680,
+        2681
+      ],
+      "source": {
+        "pr": 265,
+        "head": "263df96ecc6e8d928366950c2d70e265b3e01625",
+        "submitter": "gregbartell"
+      },
+      "id": 2764,
+      "active": true,
+      "file": "solutions/62711/62711.689-5-35.txt"
     }
   ],
   "upstream": {
