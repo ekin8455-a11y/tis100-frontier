@@ -5044,8 +5044,8 @@
         "upstream_score": "161/5/31/c"
       },
       "id": 174,
-      "active": true,
-      "file": "solutions/32050/32050.161-5-31-c.txt"
+      "active": false,
+      "file": "archive/174.txt"
     },
     {
       "puzzle": "32050",
@@ -5073,8 +5073,8 @@
         "upstream_score": "161/5/32"
       },
       "id": 175,
-      "active": true,
-      "file": "solutions/32050/32050.161-5-32.txt"
+      "active": false,
+      "file": "archive/175.txt"
     },
     {
       "puzzle": "32050",
@@ -5102,8 +5102,8 @@
         "upstream_score": "162/5/30"
       },
       "id": 176,
-      "active": true,
-      "file": "solutions/32050/32050.162-5-30.txt"
+      "active": false,
+      "file": "archive/176.txt"
     },
     {
       "puzzle": "32050",
@@ -5131,8 +5131,8 @@
         "upstream_score": "163/5/29"
       },
       "id": 177,
-      "active": true,
-      "file": "solutions/32050/32050.163-5-29.txt"
+      "active": false,
+      "file": "archive/177.txt"
     },
     {
       "puzzle": "32050",
@@ -88187,6 +88187,42 @@
       "id": 2799,
       "active": true,
       "file": "solutions/33762/33762.166-9-42.txt"
+    },
+    {
+      "puzzle": "32050",
+      "score": [
+        161,
+        5,
+        29
+      ],
+      "category": "normal",
+      "sha256": "7cf6ae2be3dc64f361d096885b247f8fe45fda624290082397c5fdd33225a6d8",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "557534706..557539705"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "wincon (gpt-6-astra) / easone / Astra 6.3",
+      "based_on": [
+        171,
+        177
+      ],
+      "source": {
+        "pr": 303,
+        "head": "a51ee04057664e0ae39f415ceee3e05f59394dec",
+        "submitter": "gregbartell"
+      },
+      "id": 2800,
+      "active": true,
+      "file": "solutions/32050/32050.161-5-29.txt"
     }
   ],
   "upstream": {
