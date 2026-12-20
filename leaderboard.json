@@ -84026,6 +84026,44 @@
       "id": 2681,
       "active": true,
       "file": "solutions/62711/62711.744-5-39.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        901,
+        4,
+        43
+      ],
+      "category": "normal",
+      "sha256": "db7d62fef7fbab45146b8d60cf11d7816406428b73104e9868dc06785941bccc",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "207705736..207710735"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Reuse the startup counter to pad returns, add one cycle on repeated queries and count the terminator as the eleventh word.",
+      "credits": "Hersmunch / easone / LongingForRest / Astra 6.3",
+      "based_on": [
+        597,
+        598,
+        600
+      ],
+      "source": {
+        "pr": 182,
+        "head": "4debf46f79eeeb671e03db86ab1165ca0e3a2f4a",
+        "submitter": "gregbartell"
+      },
+      "id": 2682,
+      "active": true,
+      "file": "solutions/62711/62711.901-4-43.txt"
     }
   ],
   "upstream": {
