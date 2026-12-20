@@ -16902,8 +16902,8 @@
         "upstream_score": "744/5/43"
       },
       "id": 588,
-      "active": true,
-      "file": "solutions/62711/62711.744-5-43.txt"
+      "active": false,
+      "file": "archive/588.txt"
     },
     {
       "puzzle": "62711",
@@ -16931,8 +16931,8 @@
         "upstream_score": "746/5/42"
       },
       "id": 589,
-      "active": true,
-      "file": "solutions/62711/62711.746-5-42.txt"
+      "active": false,
+      "file": "archive/589.txt"
     },
     {
       "puzzle": "62711",
@@ -16960,8 +16960,8 @@
         "upstream_score": "748/5/41"
       },
       "id": 590,
-      "active": true,
-      "file": "solutions/62711/62711.748-5-41.txt"
+      "active": false,
+      "file": "archive/590.txt"
     },
     {
       "puzzle": "62711",
@@ -83990,6 +83990,42 @@
       "id": 2680,
       "active": true,
       "file": "solutions/62711/62711.953-5-25.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        744,
+        5,
+        39
+      ],
+      "category": "normal",
+      "sha256": "a806a407f0db3af7a37239c64ad33db62e6e36ae8bd892d0485ee663b5c7a898",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1903856064..1903861063"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Load six entries into the lower stack and adjust both jump offsets to split the table after index 5.",
+      "credits": "Hersmunch / Astra 6.3",
+      "based_on": [
+        591
+      ],
+      "source": {
+        "pr": 181,
+        "head": "dfb71229785ff8eba17fa40b3d4548ef0876257b",
+        "submitter": "gregbartell"
+      },
+      "id": 2681,
+      "active": true,
+      "file": "solutions/62711/62711.744-5-39.txt"
     }
   ],
   "upstream": {
