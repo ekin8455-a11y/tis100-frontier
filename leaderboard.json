@@ -83770,6 +83770,43 @@
       "id": 2674,
       "active": true,
       "file": "solutions/40196/40196.118-4-44.txt"
+    },
+    {
+      "puzzle": "40196",
+      "score": [
+        119,
+        4,
+        43
+      ],
+      "category": "normal",
+      "sha256": "babe1735c10ec7389ee3d84acc09831b53ab45f63b901129eba8bd7f85328076",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1327434786..1327439785"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Reworked the pair classifier and startup in entry 238. Node 4 adjusts only the first offset. Node 8 takes raw positive values as jumps to its last line.",
+      "credits": "easone / LongingForRest / Astra 6.3",
+      "based_on": [
+        238,
+        242
+      ],
+      "source": {
+        "pr": 175,
+        "head": "a12691127f62b43b7167ab3d0d0cc6da7a1a9a2f",
+        "submitter": "gregbartell"
+      },
+      "id": 2675,
+      "active": true,
+      "file": "solutions/40196/40196.119-4-43.txt"
     }
   ],
   "upstream": {
