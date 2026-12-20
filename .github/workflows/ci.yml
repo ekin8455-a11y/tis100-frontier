@@ -1,0 +1,32 @@
+name: CI
+on:
+  pull_request:
+    branches: [main]
+    paths-ignore:
+      - 'submissions/**'
+permissions: {}
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  CXX: g++-14
+  FRONTIER_SANDBOX: '1'
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/build
+      - run: |
+          git config user.name "Frontier tests"
+          git config user.email "tests@example.invalid"
+          python3 -m unittest discover
+          python3 -m tools.manage render
+          git diff --exit-code
+          python3 tools/verify.py tests/fixtures/10981.84-5-9.txt --json > "$RUNNER_TEMP/preview.json" || test "$?" = 1
+          python3 -c 'import json,sys; assert json.load(open(sys.argv[1]))[0]["result"]["score"] == [84,5,9]' "$RUNNER_TEMP/preview.json"

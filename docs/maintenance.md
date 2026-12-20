@@ -22,4 +22,4 @@ A missing tree triggers a full import for that Puzzle Set, even at the recorded 
 
 Enable Actions and the accepted label. The Frontier workflow serializes changes to main. Its read-only job uses trusted code from main and runs the simulator in a networkless container with the executable, save and any required Lua Spec mounted read-only. The publishing job checks the base commit, PR metadata, file and head again. A failed push or stale base requires a fresh run. Reopen or edit the PR to retry.
 
-Keep force pushes and deletion disabled on main and allow the workflow to push canonical commits. The public repository requires an active Actions event policy for `.github/workflows/frontier.yml` allowing `pull_request_target`, `schedule` and `workflow_dispatch`. Never check out a contributor branch in a privileged job.
+Keep force pushes and deletion disabled on main and allow the workflow to push canonical commits. `.github/workflows/frontier.yml` handles `submissions/**` PRs (plus scheduled and manual runs), while `.github/workflows/ci.yml` runs tests and render checks on all other PRs. Never check out a contributor branch in a privileged job.
