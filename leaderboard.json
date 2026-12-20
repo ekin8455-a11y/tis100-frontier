@@ -17308,8 +17308,8 @@
         "upstream_score": "953/5/26"
       },
       "id": 602,
-      "active": true,
-      "file": "solutions/62711/62711.953-5-26.txt"
+      "active": false,
+      "file": "archive/602.txt"
     },
     {
       "puzzle": "62711",
@@ -17337,8 +17337,8 @@
         "upstream_score": "954/5/25"
       },
       "id": 603,
-      "active": true,
-      "file": "solutions/62711/62711.954-5-25.txt"
+      "active": false,
+      "file": "archive/603.txt"
     },
     {
       "puzzle": "62711",
@@ -83953,6 +83953,43 @@
       "id": 2679,
       "active": true,
       "file": "solutions/32050/32050.132-10-36.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        953,
+        5,
+        25
+      ],
+      "category": "normal",
+      "sha256": "317968287721fa104c8fe9c606ed96f930eccd82ec51a8fbf7a373aeb0b40d99",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "813740789..813745788"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Read the index before the startup countdown and keep the early decrement from entry 602.",
+      "credits": "LongingForRest / Astra 6.3",
+      "based_on": [
+        602,
+        603
+      ],
+      "source": {
+        "pr": 180,
+        "head": "f7996778241043e93176a02dbcdce99fe6e30862",
+        "submitter": "gregbartell"
+      },
+      "id": 2680,
+      "active": true,
+      "file": "solutions/62711/62711.953-5-25.txt"
     }
   ],
   "upstream": {
