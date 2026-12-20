@@ -3710,8 +3710,8 @@
         "upstream_score": "193/4/18"
       },
       "id": 128,
-      "active": true,
-      "file": "solutions/31904/31904.193-4-18.txt"
+      "active": false,
+      "file": "archive/128.txt"
     },
     {
       "puzzle": "31904",
@@ -3739,8 +3739,8 @@
         "upstream_score": "194/4/17"
       },
       "id": 129,
-      "active": true,
-      "file": "solutions/31904/31904.194-4-17.txt"
+      "active": false,
+      "file": "archive/129.txt"
     },
     {
       "puzzle": "31904",
@@ -83249,6 +83249,44 @@
       "id": 2660,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.190-9-123-c.txt"
+    },
+    {
+      "puzzle": "31904",
+      "score": [
+        193,
+        4,
+        17
+      ],
+      "category": "normal",
+      "sha256": "4edd0cac1dfa687baabce6934a2ab1298d77ef232d824a7e3d38980b981acff0",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1345959853..1345964852"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I combined the marker and relay from #128 with the feedback loop from #125. I moved the running sum into node 8 while testing a shorter input loop from #129.",
+      "credits": "Brian142857 / LongingForRest / Astra 6.3",
+      "based_on": [
+        125,
+        128,
+        129
+      ],
+      "source": {
+        "pr": 161,
+        "head": "faef2cdb1482b97cd8d550e6ccb7b6118edd87c8",
+        "submitter": "gregbartell"
+      },
+      "id": 2661,
+      "active": true,
+      "file": "solutions/31904/31904.193-4-17.txt"
     }
   ],
   "upstream": {
