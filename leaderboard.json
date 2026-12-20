@@ -83470,6 +83470,43 @@
       "id": 2666,
       "active": true,
       "file": "solutions/61212/61212.1155-7-63.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        1173,
+        7,
+        62
+      ],
+      "category": "normal",
+      "sha256": "d5cae495dfe3d5347ac191b9464c18487146746d2a25193b5ec37a272402bd79",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1457717254..1457722253"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I adapted the middle loop of 549 to entry 859 and used the shorter bottom loop of 549.",
+      "credits": "chrjen / LongingForRest / Sol 6.1 / Astra 6.3",
+      "based_on": [
+        859,
+        549
+      ],
+      "source": {
+        "pr": 167,
+        "head": "52bbb791b70d8dd8052c4c346bdacf5ee02ff95e",
+        "submitter": "gregbartell"
+      },
+      "id": 2667,
+      "active": true,
+      "file": "solutions/61212/61212.1173-7-62.txt"
     }
   ],
   "upstream": {
