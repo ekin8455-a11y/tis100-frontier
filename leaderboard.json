@@ -10708,8 +10708,8 @@
         "upstream_score": "269/7/54"
       },
       "id": 370,
-      "active": true,
-      "file": "solutions/43786/43786.269-7-54.txt"
+      "active": false,
+      "file": "archive/370.txt"
     },
     {
       "puzzle": "43786",
@@ -10737,8 +10737,8 @@
         "upstream_score": "270/7/50"
       },
       "id": 371,
-      "active": true,
-      "file": "solutions/43786/43786.270-7-50.txt"
+      "active": false,
+      "file": "archive/371.txt"
     },
     {
       "puzzle": "43786",
@@ -86175,6 +86175,42 @@
       "id": 2740,
       "active": true,
       "file": "solutions/43786/43786.263-7-58.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        269,
+        7,
+        50
+      ],
+      "category": "normal",
+      "sha256": "ba4e4f8eee6a82519429c5f39a268828a7a0a6dcb98f8116aee5394fb00881a7",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1683013794..1683018793"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "LongingForRest / ImprobableFish / Astra 6.3",
+      "based_on": [
+        371,
+        372
+      ],
+      "source": {
+        "pr": 243,
+        "head": "a5e886a4a39704898735ccefa517f3c32e346ea3",
+        "submitter": "gregbartell"
+      },
+      "id": 2741,
+      "active": true,
+      "file": "solutions/43786/43786.269-7-50.txt"
     }
   ],
   "upstream": {
