@@ -83696,6 +83696,44 @@
       "id": 2672,
       "active": true,
       "file": "solutions/61212/61212.1139-7-68.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        1153,
+        7,
+        65
+      ],
+      "category": "normal",
+      "sha256": "4210d585f2bb7327a663cb9fdc9d2723bd5146ba13dd8d6fba1c785edf521bef",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1589687995..1589692994"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I combined 859 with the middle loop of 549 and the bottom loop of 546. I unrolled the first middle step and kept zero as a stopping point on later additions.",
+      "credits": "chrjen / LongingForRest / Sol 6.1 / Astra 6.3",
+      "based_on": [
+        859,
+        549,
+        546
+      ],
+      "source": {
+        "pr": 173,
+        "head": "d88c50fd048d475bbf0573ba84ba2ca15583c21c",
+        "submitter": "gregbartell"
+      },
+      "id": 2673,
+      "active": true,
+      "file": "solutions/61212/61212.1153-7-65.txt"
     }
   ],
   "upstream": {
