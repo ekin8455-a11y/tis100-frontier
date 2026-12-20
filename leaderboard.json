@@ -6436,8 +6436,8 @@
         "upstream_score": "232/6/46/c"
       },
       "id": 222,
-      "active": true,
-      "file": "solutions/33762/33762.232-6-46-c.txt"
+      "active": false,
+      "file": "archive/222.txt"
     },
     {
       "puzzle": "33762",
@@ -85665,6 +85665,43 @@
       "id": 2726,
       "active": true,
       "file": "solutions/33762/33762.237-6-32.txt"
+    },
+    {
+      "puzzle": "33762",
+      "score": [
+        202,
+        6,
+        41
+      ],
+      "category": "normal",
+      "sha256": "3a553fd476b25cef2a2210e08064d5f17fbfdfc5abc45bfa457b1286cd72bae3",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1818396933..1818401932"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Derived from the unpublished 206/6/45 and 224/6/39 versions by gpt-6.3-astra.",
+      "credits": "easone / wincon (gemini-4-argon) / Astra 6.3",
+      "based_on": [
+        226,
+        213
+      ],
+      "source": {
+        "pr": 229,
+        "head": "d3b2277605250e937c7d2d81fa86696fee682d49",
+        "submitter": "gregbartell"
+      },
+      "id": 2727,
+      "active": true,
+      "file": "solutions/33762/33762.202-6-41.txt"
     }
   ],
   "upstream": {
