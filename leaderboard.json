@@ -86003,8 +86003,8 @@
         "submitter": "gregbartell"
       },
       "id": 2740,
-      "active": true,
-      "file": "solutions/43786/43786.263-7-58.txt"
+      "active": false,
+      "file": "archive/2740.txt"
     },
     {
       "puzzle": "43786",
@@ -86114,8 +86114,8 @@
         "submitter": "gregbartell"
       },
       "id": 2743,
-      "active": true,
-      "file": "solutions/43786/43786.268-7-57.txt"
+      "active": false,
+      "file": "archive/2743.txt"
     },
     {
       "puzzle": "21340",
@@ -89640,6 +89640,44 @@
       "id": 2838,
       "active": true,
       "file": "solutions/61212/61212.937-8-69.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        263,
+        7,
+        55
+      ],
+      "category": "normal",
+      "sha256": "a2711c5dc36da8445c2ee63314e452e310ad9f8577c1f4bebac75aab5a01774a",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1123443470..1123448469"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "LongingForRest / ImprobableFish / Astra 6.3 / easone / Brian142857",
+      "based_on": [
+        2741,
+        379,
+        380,
+        381
+      ],
+      "source": {
+        "pr": 342,
+        "head": "c9b4788581bf3aa4f697cb302c6700d7e94224c5",
+        "submitter": "gregbartell"
+      },
+      "id": 2839,
+      "active": true,
+      "file": "solutions/43786/43786.263-7-55.txt"
     }
   ],
   "upstream": {
