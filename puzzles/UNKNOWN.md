@@ -36,9 +36,7 @@
 | [📄 325/**4**/45 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.325-4-45.txt) |  |  |  |  |  | 787 |
 | [📄 326/**4**/44 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.326-4-44.txt) |  |  |  |  |  | 788 |
 | [📄 334/**4**/39 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.334-4-39.txt) |  |  |  |  |  | 789 |
-| [📄 345/**4**/38 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.345-4-38.txt) |  |  |  |  |  | 790 |
-| [📄 348/**4**/37 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.348-4-37.txt) |  |  |  |  |  | 791 |
-| [📄 354/**4**/36 Brian142857/LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.354-4-36.txt) |  |  |  |  |  | 792 |
+| [📄 345/**4**/36 Brian142857 / LongingForRest / easone / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.345-4-36.txt) | ai | gpt-6.3-astra | [354/4/36](../archive/792.txt)<br>[326/4/44](../solutions/UNKNOWN/UNKNOWN.326-4-44.txt)<br>[318/4/46](../solutions/UNKNOWN/UNKNOWN.318-4-46.txt)<br>[334/4/39](../solutions/UNKNOWN/UNKNOWN.334-4-39.txt)<br>[348/4/37](../archive/791.txt) | Adapted from the unlisted 353/4/36 and 328/4/41 versions. | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/193) | 2693 |
 | [📄 360/**4**/35 easone](../solutions/UNKNOWN/UNKNOWN.360-4-35.txt) |  |  |  |  |  | 793 |
 | [📄 371/**4**/34 easone](../solutions/UNKNOWN/UNKNOWN.371-4-34.txt) |  |  |  |  |  | 794 |
 | [📄 380/**4**/32 easone](../solutions/UNKNOWN/UNKNOWN.380-4-32.txt) |  |  |  |  |  | 795 |

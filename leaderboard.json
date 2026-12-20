@@ -22760,8 +22760,8 @@
         "upstream_score": "345/4/38"
       },
       "id": 790,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.345-4-38.txt"
+      "active": false,
+      "file": "archive/790.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -22789,8 +22789,8 @@
         "upstream_score": "348/4/37"
       },
       "id": 791,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.348-4-37.txt"
+      "active": false,
+      "file": "archive/791.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -22818,8 +22818,8 @@
         "upstream_score": "354/4/36"
       },
       "id": 792,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.354-4-36.txt"
+      "active": false,
+      "file": "archive/792.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -84431,6 +84431,46 @@
       "id": 2692,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.298-7-44.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        345,
+        4,
+        36
+      ],
+      "category": "normal",
+      "sha256": "04c79334fd443f9cde95d68e58be2883a0a609b2835ff4e5293a0fe3cadba268",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "784868810..784873809"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Adapted from the unlisted 353/4/36 and 328/4/41 versions.",
+      "credits": "Brian142857 / LongingForRest / easone / Astra 6.3",
+      "based_on": [
+        792,
+        788,
+        785,
+        789,
+        791
+      ],
+      "source": {
+        "pr": 193,
+        "head": "96937dae2b42fa6fb102515bc5a5b79e6bff546f",
+        "submitter": "gregbartell"
+      },
+      "id": 2693,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.345-4-36.txt"
     }
   ],
   "upstream": {
