@@ -15452,8 +15452,8 @@
         "upstream_score": "1120/9/62"
       },
       "id": 538,
-      "active": true,
-      "file": "solutions/61212/61212.1120-9-62.txt"
+      "active": false,
+      "file": "archive/538.txt"
     },
     {
       "puzzle": "61212",
@@ -15481,8 +15481,8 @@
         "upstream_score": "1122/8/62"
       },
       "id": 539,
-      "active": true,
-      "file": "solutions/61212/61212.1122-8-62.txt"
+      "active": false,
+      "file": "archive/539.txt"
     },
     {
       "puzzle": "61212",
@@ -85018,6 +85018,41 @@
       "id": 2708,
       "active": true,
       "file": "solutions/61212/61212.1083-8-63.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        1106,
+        8,
+        62
+      ],
+      "category": "normal",
+      "sha256": "234a3e1b15e0c7163252c59781e9b5f59adecf48437585296e7d2fbe724c4ae2",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "268514624..268519623"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "chrjen / LongingForRest / Astra 6.3",
+      "based_on": [
+        539
+      ],
+      "source": {
+        "pr": 209,
+        "head": "65c44e1e2106ad75cfdaaa6a8cc47db788cbf995",
+        "submitter": "gregbartell"
+      },
+      "id": 2709,
+      "active": true,
+      "file": "solutions/61212/61212.1106-8-62.txt"
     }
   ],
   "upstream": {
