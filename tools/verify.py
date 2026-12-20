@@ -6,15 +6,13 @@ from pathlib import Path
 if __name__ == "__main__" and not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from tools.board import accept, dominates
-from tools.catalog import PUZZLES
-from tools.sim import build, measure
-from tools.storage import load
+from tools.sim import build, measure, probe_fixed
+from tools.storage import manifest
 
 
 def probe(file):
     build()
-    matches = [p for p in PUZZLES if measure(file, p, fixed=True)]
-    return [measure(file, p) for p in matches]
+    return [measure(file, p) for p in probe_fixed(file)]
 
 
 def evaluate(board, results):
@@ -78,7 +76,7 @@ def main():
     parser.add_argument("file", type=Path)
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args()
-    board, _ = load()
+    board = manifest()
     decisions = evaluate(board, probe(args.file))
     print(json.dumps(decisions) if args.json else report(decisions))
     return 0 if any(item["accepted"] for item in decisions) else 1
