@@ -124,4 +124,5 @@
 |---|---|---|---|---|---|---|
 | [📄 **146**/8/102 Astra 6.3](../solutions/UNKNOWN/UNKNOWN.146-8-102-h.txt) | ai | gpt-6.3-astra |  |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/425) | 2921 |
 | [📄 155/8/101 Astra 6.3](../solutions/UNKNOWN/UNKNOWN.155-8-101-h.txt) | ai | gpt-6.3-astra |  |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/426) | 2922 |
-| [📄 156/**7**/**97** Astra 6.3](../solutions/UNKNOWN/UNKNOWN.156-7-97-h.txt) | ai | gpt-6.3-astra |  |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/427) | 2923 |
+| [📄 156/**7**/97 Astra 6.3](../solutions/UNKNOWN/UNKNOWN.156-7-97-h.txt) | ai | gpt-6.3-astra |  |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/427) | 2923 |
+| [📄 157/**7**/**95** Astra 6.3](../solutions/UNKNOWN/UNKNOWN.157-7-95-h.txt) | ai | gpt-6.3-astra |  |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/428) | 2924 |
