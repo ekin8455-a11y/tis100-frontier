@@ -5972,8 +5972,8 @@
         "upstream_score": "166/10/44"
       },
       "id": 206,
-      "active": true,
-      "file": "solutions/33762/33762.166-10-44.txt"
+      "active": false,
+      "file": "archive/206.txt"
     },
     {
       "puzzle": "33762",
@@ -6001,8 +6001,8 @@
         "upstream_score": "167/9/42"
       },
       "id": 207,
-      "active": true,
-      "file": "solutions/33762/33762.167-9-42.txt"
+      "active": false,
+      "file": "archive/207.txt"
     },
     {
       "puzzle": "33762",
@@ -88151,6 +88151,42 @@
       "id": 2798,
       "active": true,
       "file": "solutions/52544/52544.517-5-35.txt"
+    },
+    {
+      "puzzle": "33762",
+      "score": [
+        166,
+        9,
+        42
+      ],
+      "category": "normal",
+      "sha256": "0ec846cd145c06dcddda9618e937ea2d01efa639c5adfb57162d059643aa50f4",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1691123004..1691128003"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "LongingForRest / trevdak / wincon (gpt-6-astra) / Astra 6.3",
+      "based_on": [
+        207,
+        211
+      ],
+      "source": {
+        "pr": 302,
+        "head": "13841ec8e56c915d38d58953dc0e2e04e591b05f",
+        "submitter": "gregbartell"
+      },
+      "id": 2799,
+      "active": true,
+      "file": "solutions/33762/33762.166-9-42.txt"
     }
   ],
   "upstream": {
