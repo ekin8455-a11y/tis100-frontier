@@ -11577,8 +11577,8 @@
         "upstream_score": "1558/1/10"
       },
       "id": 401,
-      "active": true,
-      "file": "solutions/50370/50370.1558-1-10.txt"
+      "active": false,
+      "file": "archive/401.txt"
     },
     {
       "puzzle": "50370",
@@ -83365,6 +83365,40 @@
       "id": 2663,
       "active": true,
       "file": "solutions/31904/31904.175-4-20.txt"
+    },
+    {
+      "puzzle": "50370",
+      "score": [
+        1556,
+        1,
+        10
+      ],
+      "category": "normal",
+      "sha256": "c1eda1e061b611c7dc6800765a42010f80cb35bc7628fe5849403d8eafebe690",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 0,
+        "ran": 0,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I applied entry 396's unbound LAST trick to entry 401. The first two white writes are discarded until ANY binds DOWN, trimming two excess paints from the first row.",
+      "credits": "Brian142857 / LongingForRest / Astra 6.3",
+      "based_on": [
+        401,
+        396
+      ],
+      "source": {
+        "pr": 164,
+        "head": "0fe9953aae241ed43c88724f8422805743dc7bcd",
+        "submitter": "gregbartell"
+      },
+      "id": 2664,
+      "active": true,
+      "file": "solutions/50370/50370.1556-1-10.txt"
     }
   ],
   "upstream": {
