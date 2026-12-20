@@ -84,7 +84,7 @@ def main():
                     "--head",
                     owner + ":" + branch,
                     "--title",
-                    "Submit " + file.name,
+                    "Submit: " + file.name,
                     "--body",
                     body,
                 ],

@@ -25,7 +25,7 @@ Keep each value on one line. The save itself should contain only game content.
 
 ## PR title and explanation
 
-Name the PR after the qualifying puzzle, score, and non-normal category when known (for example, `UNKNOWN: 190/9/123 (/c)` or `61212 SIGNAL DIVIDER: 1354/7/57`).
+Start the PR title with `Submit:`, followed by the qualifying puzzle, score, and non-normal category when known (for example, `Submit: UNKNOWN (190/9/123, /c)` or `Submit: 61212 SIGNAL DIVIDER (1354/7/57)`).
 
 Write the optional explanation below `---` for a reader who only sees this pull request. Keep it to one short paragraph or a few brief bullets in plain language:
 
