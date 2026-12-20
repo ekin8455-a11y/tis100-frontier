@@ -32,6 +32,7 @@
 | [📄 305/7/43 LongingForRest / Brian142857 / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.305-7-43.txt) | ai | gpt-6.3-astra | [299/8/40](../solutions/UNKNOWN/UNKNOWN.299-8-40.txt)<br>[310/7/42](../archive/776.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/197) | 2697 |
 | [📄 306/6/42 LongingForRest / Brian142857 / easone / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.306-6-42.txt) | ai | gpt-6.3-astra | [298/8/41](../archive/768.txt)<br>[307/6/51](../archive/774.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/190) | 2690 |
 | [📄 308/6/41 LongingForRest / Brian142857 / easone / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.308-6-41.txt) | ai | gpt-6.3-astra | [299/8/40](../solutions/UNKNOWN/UNKNOWN.299-8-40.txt)<br>[307/6/51](../archive/774.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/191) | 2691 |
+| [📄 311/6/40 LongingForRest / Brian142857 / easone / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.311-6-40.txt) | ai | gpt-6.3-astra | [299/8/40](../solutions/UNKNOWN/UNKNOWN.299-8-40.txt)<br>[307/6/51](../archive/774.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/198) | 2698 |
 | [📄 317/**4**/54 jpgrossman](../solutions/UNKNOWN/UNKNOWN.317-4-54.txt) |  |  |  |  |  | 784 |
 | [📄 318/**4**/46 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.318-4-46.txt) |  |  |  |  |  | 785 |
 | [📄 325/**4**/45 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.325-4-45.txt) |  |  |  |  |  | 787 |
