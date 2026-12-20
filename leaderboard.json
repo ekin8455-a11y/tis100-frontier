@@ -22267,8 +22267,8 @@
         "upstream_score": "306/7/45"
       },
       "id": 773,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.306-7-45.txt"
+      "active": false,
+      "file": "archive/773.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -22296,8 +22296,8 @@
         "upstream_score": "307/6/51"
       },
       "id": 774,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.307-6-51.txt"
+      "active": false,
+      "file": "archive/774.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -22325,8 +22325,8 @@
         "upstream_score": "308/7/43"
       },
       "id": 775,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.308-7-43.txt"
+      "active": false,
+      "file": "archive/775.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -22354,8 +22354,8 @@
         "upstream_score": "310/7/42"
       },
       "id": 776,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.310-7-42.txt"
+      "active": false,
+      "file": "archive/776.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -22557,8 +22557,8 @@
         "upstream_score": "316/6/49"
       },
       "id": 783,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.316-6-49.txt"
+      "active": false,
+      "file": "archive/783.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -84323,6 +84323,42 @@
       "id": 2689,
       "active": true,
       "file": "solutions/20176/20176.183-6-15.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        306,
+        6,
+        42
+      ],
+      "category": "normal",
+      "sha256": "d5be4f875ca8650a557449d98c6e84867b0ff5c54586c5e38af0b27d1ba44d0a",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2120987800..2120992799"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "LongingForRest / Brian142857 / easone / Astra 6.3",
+      "based_on": [
+        768,
+        774
+      ],
+      "source": {
+        "pr": 190,
+        "head": "24dde7fbd10f5215ee1704c1ded22c86634404e9",
+        "submitter": "gregbartell"
+      },
+      "id": 2690,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.306-6-42.txt"
     }
   ],
   "upstream": {
