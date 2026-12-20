@@ -6146,8 +6146,8 @@
         "upstream_score": "173/7/38"
       },
       "id": 212,
-      "active": true,
-      "file": "solutions/33762/33762.173-7-38.txt"
+      "active": false,
+      "file": "archive/212.txt"
     },
     {
       "puzzle": "33762",
@@ -86796,6 +86796,44 @@
       "id": 2757,
       "active": true,
       "file": "solutions/41427/41427.209-7-40.txt"
+    },
+    {
+      "puzzle": "33762",
+      "score": [
+        172,
+        7,
+        38
+      ],
+      "category": "normal",
+      "sha256": "600c765e6d1d17a843b87ceffd483a8defa8c4145000930863e702ebbf3550ce",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "695448628..695453627"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "wincon (gpt-6-astra) / trevdak / wincon (gemini-4-argon) / Astra 6.3",
+      "based_on": [
+        212,
+        204,
+        211,
+        213
+      ],
+      "source": {
+        "pr": 225,
+        "head": "bb63d255e001ab41aa19e390fce540751c0fa729",
+        "submitter": "gregbartell"
+      },
+      "id": 2758,
+      "active": true,
+      "file": "solutions/33762/33762.172-7-38.txt"
     }
   ],
   "upstream": {
