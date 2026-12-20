@@ -25,7 +25,7 @@
 | [HISTOGRAM VIEWER](puzzles/53897.md) |  |  |  |
 | [SIGNAL WINDOW FILTER](puzzles/60099.md) |  |  |  |
 | [SIGNAL DIVIDER](puzzles/61212.md) |  |  |  |
-| [SEQUENCE INDEXER](puzzles/62711.md) |  |  |  |
+| [SEQUENCE INDEXER](puzzles/62711.md) | [📄 **603**/6/68 easone / Astra 6.3](solutions/62711/62711.603-6-68-h.txt) | [📄 603/**6**/68 easone / Astra 6.3](solutions/62711/62711.603-6-68-h.txt) | [📄 603/6/**68** easone / Astra 6.3](solutions/62711/62711.603-6-68-h.txt) |
 | [SEQUENCE SORTER](puzzles/63534.md) |  |  |  |
 | [STORED IMAGE DECODER](puzzles/70601.md) |  |  |  |
 | [UNKNOWN](puzzles/UNKNOWN.md) |  |  |  |
