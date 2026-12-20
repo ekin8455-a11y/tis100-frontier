@@ -17250,8 +17250,8 @@
         "upstream_score": "916/4/42"
       },
       "id": 600,
-      "active": true,
-      "file": "solutions/62711/62711.916-4-42.txt"
+      "active": false,
+      "file": "archive/600.txt"
     },
     {
       "puzzle": "62711",
@@ -84064,6 +84064,44 @@
       "id": 2682,
       "active": true,
       "file": "solutions/62711/62711.901-4-43.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        902,
+        4,
+        40
+      ],
+      "category": "normal",
+      "sha256": "1f35f0086722e4ba737a5867e395ccbd025beeae7bbe2489687f22b5d6f3be06",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1359083447..1359088446"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Use the shorter output timer from 598 with the one-line loader and a longer delay on repeated queries.",
+      "credits": "Hersmunch / easone / LongingForRest / Astra 6.3",
+      "based_on": [
+        597,
+        598,
+        600
+      ],
+      "source": {
+        "pr": 183,
+        "head": "dad4d87ee86222aa02355d1b98845bf0c3d072e2",
+        "submitter": "gregbartell"
+      },
+      "id": 2683,
+      "active": true,
+      "file": "solutions/62711/62711.902-4-40.txt"
     }
   ],
   "upstream": {
