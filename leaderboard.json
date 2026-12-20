@@ -22847,8 +22847,8 @@
         "upstream_score": "360/4/35"
       },
       "id": 793,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.360-4-35.txt"
+      "active": false,
+      "file": "archive/793.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -84761,6 +84761,44 @@
       "id": 2701,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.317-6-39.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        358,
+        4,
+        35
+      ],
+      "category": "normal",
+      "sha256": "a4c98042d127c271995f4333a0622e60c50899df4ef7e292388cc9eb23420ce7",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1273726049..1273731048"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Adapted from the unlisted 359/4/35 version.",
+      "credits": "easone / Brian142857 / LongingForRest / Astra 6.3",
+      "based_on": [
+        793,
+        788,
+        785
+      ],
+      "source": {
+        "pr": 202,
+        "head": "4087b56f60f233e62c93cf31a1a44cab7f1ea93d",
+        "submitter": "gregbartell"
+      },
+      "id": 2702,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.358-4-35.txt"
     }
   ],
   "upstream": {
