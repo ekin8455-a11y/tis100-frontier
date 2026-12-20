@@ -15568,8 +15568,8 @@
         "upstream_score": "1175/7/70"
       },
       "id": 542,
-      "active": true,
-      "file": "solutions/61212/61212.1175-7-70.txt"
+      "active": false,
+      "file": "archive/542.txt"
     },
     {
       "puzzle": "61212",
@@ -15597,8 +15597,8 @@
         "upstream_score": "1177/7/68"
       },
       "id": 543,
-      "active": true,
-      "file": "solutions/61212/61212.1177-7-68.txt"
+      "active": false,
+      "file": "archive/543.txt"
     },
     {
       "puzzle": "61212",
@@ -15655,8 +15655,8 @@
         "upstream_score": "1185/7/67"
       },
       "id": 545,
-      "active": true,
-      "file": "solutions/61212/61212.1185-7-67.txt"
+      "active": false,
+      "file": "archive/545.txt"
     },
     {
       "puzzle": "61212",
@@ -15684,8 +15684,8 @@
         "upstream_score": "1189/7/66"
       },
       "id": 546,
-      "active": true,
-      "file": "solutions/61212/61212.1189-7-66.txt"
+      "active": false,
+      "file": "archive/546.txt"
     },
     {
       "puzzle": "61212",
@@ -25093,8 +25093,8 @@
         "submitter": "gregbartell"
       },
       "id": 859,
-      "active": true,
-      "file": "solutions/61212/61212.1190-7-63.txt"
+      "active": false,
+      "file": "archive/859.txt"
     },
     {
       "puzzle": "62711",
@@ -83433,6 +83433,43 @@
       "id": 2665,
       "active": true,
       "file": "solutions/50370/50370.1252-2-16.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        1155,
+        7,
+        63
+      ],
+      "category": "normal",
+      "sha256": "a3c1b0fc00e7dd3883127e4975fbbcf8a19118286b04bd26be15046746223fb9",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "656682586..656687585"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "I adapted the middle loop of 549 to entry 859. Node 4 now stops when adding 4B first gives zero or more.",
+      "credits": "chrjen / LongingForRest / Sol 6.1 / Astra 6.3",
+      "based_on": [
+        859,
+        549
+      ],
+      "source": {
+        "pr": 166,
+        "head": "e6c78a787c8983f5c1569380dbfa1b012a811db2",
+        "submitter": "gregbartell"
+      },
+      "id": 2666,
+      "active": true,
+      "file": "solutions/61212/61212.1155-7-63.txt"
     }
   ],
   "upstream": {
