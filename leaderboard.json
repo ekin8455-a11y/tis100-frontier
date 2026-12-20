@@ -83543,8 +83543,8 @@
         "submitter": "gregbartell"
       },
       "id": 2668,
-      "active": true,
-      "file": "solutions/61212/61212.1142-7-67.txt"
+      "active": false,
+      "file": "archive/2668.txt"
     },
     {
       "puzzle": "61212",
@@ -83581,8 +83581,8 @@
         "submitter": "gregbartell"
       },
       "id": 2669,
-      "active": true,
-      "file": "solutions/61212/61212.1148-7-66.txt"
+      "active": false,
+      "file": "archive/2669.txt"
     },
     {
       "puzzle": "61212",
@@ -83694,8 +83694,8 @@
         "submitter": "gregbartell"
       },
       "id": 2672,
-      "active": true,
-      "file": "solutions/61212/61212.1139-7-68.txt"
+      "active": false,
+      "file": "archive/2672.txt"
     },
     {
       "puzzle": "61212",
@@ -83732,8 +83732,8 @@
         "submitter": "gregbartell"
       },
       "id": 2673,
-      "active": true,
-      "file": "solutions/61212/61212.1153-7-65.txt"
+      "active": false,
+      "file": "archive/2673.txt"
     },
     {
       "puzzle": "40196",
@@ -85053,6 +85053,42 @@
       "id": 2709,
       "active": true,
       "file": "solutions/61212/61212.1106-8-62.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        1108,
+        7,
+        65
+      ],
+      "category": "normal",
+      "sha256": "0bfc6ea0efe07c825e7590203a5d558cd5fffdaf4c5facdbbbad705690c0c408",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "162042989..162047988"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "chrjen / LongingForRest / Sol 6.1 / Astra 6.3",
+      "based_on": [
+        539,
+        2667
+      ],
+      "source": {
+        "pr": 210,
+        "head": "25f05791e22a19d103c262cc0bd666dad75e23c3",
+        "submitter": "gregbartell"
+      },
+      "id": 2710,
+      "active": true,
+      "file": "solutions/61212/61212.1108-7-65.txt"
     }
   ],
   "upstream": {
