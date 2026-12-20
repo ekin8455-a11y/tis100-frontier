@@ -1,11 +1,14 @@
 CATEGORIES = ("normal", "c", "h")
+_RANK = {c: i for i, c in enumerate(CATEGORIES)}
 
 
 def dominates(a, b):
     return (
         a["puzzle"] == b["puzzle"]
-        and CATEGORIES.index(a["category"]) <= CATEGORIES.index(b["category"])
-        and all(x <= y for x, y in zip(a["score"], b["score"]))
+        and _RANK[a["category"]] <= _RANK[b["category"]]
+        and a["score"][0] <= b["score"][0]
+        and a["score"][1] <= b["score"][1]
+        and a["score"][2] <= b["score"][2]
     )
 
 
@@ -19,16 +22,49 @@ def fills_placeholder(item, old):
 
 
 def frontier(entries):
-    active = []
-    for item in entries:
+    by_puzzle = {}
+    order = {}
+    for idx, item in enumerate(entries):
         if "disqualified" in item:
             continue
-        if any(
-            dominates(old, item) and not fills_placeholder(item, old) for old in active
-        ):
+        p = item["puzzle"]
+        rank = _RANK[item["category"]]
+        s0, s1, s2 = item["score"]
+        sha = item["sha256"]
+        group = by_puzzle.get(p)
+        if not group:
+            by_puzzle[p] = [(rank, s0, s1, s2, sha, item)]
+            order[id(item)] = idx
             continue
-        active = [old for old in active if not dominates(item, old)]
-        active.append(item)
+        dominated = False
+        for r, a0, a1, a2, old_sha, _ in group:
+            if r <= rank and a0 <= s0 and a1 <= s1 and a2 <= s2:
+                if not (
+                    old_sha is None
+                    and sha is not None
+                    and r == rank
+                    and a0 == s0
+                    and a1 == s1
+                    and a2 == s2
+                ):
+                    dominated = True
+                    break
+        if dominated:
+            continue
+        by_puzzle[p] = [
+            entry
+            for entry in group
+            if not (
+                rank <= entry[0]
+                and s0 <= entry[1]
+                and s1 <= entry[2]
+                and s2 <= entry[3]
+            )
+        ]
+        by_puzzle[p].append((rank, s0, s1, s2, sha, item))
+        order[id(item)] = idx
+    active = [entry[5] for group in by_puzzle.values() for entry in group]
+    active.sort(key=lambda e: order[id(e)])
     return active
 
 

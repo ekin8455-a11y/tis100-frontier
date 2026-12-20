@@ -1,5 +1,6 @@
 import html
 import re
+from collections import defaultdict
 from math import prod
 from pathlib import Path
 
@@ -35,10 +36,16 @@ def highlights(rows, axis):
 
 
 def summary(puzzles, entries, prefix):
+    if isinstance(entries, dict):
+        by_puzzle = entries
+    else:
+        by_puzzle = defaultdict(list)
+        for e in entries:
+            by_puzzle[e["puzzle"]].append(e)
     lines = ["| Puzzle | Cycles | Nodes | Instructions |", "|---|---|---|---|"]
     for puzzle in puzzles:
         p, name = puzzle["id"], puzzle["name"]
-        rows = [e for e in entries if e["puzzle"] == p]
+        rows = by_puzzle.get(p, ())
         cells = [f"[{escape(name)}]({prefix}puzzles/{p}.md)"]
         for i in range(3):
             cells.append("<br>".join(link(e, prefix, {i}) for e in highlights(rows, i)))
@@ -78,9 +85,26 @@ def summary_directory(puzzle_set):
     return Path() if puzzle_set == SEGMENT_MAP else Path("sets") / puzzle_set["slug"]
 
 
+def expected_pages():
+    pages = []
+    for puzzle_set in PUZZLE_SETS:
+        directory = summary_directory(puzzle_set)
+        for page in PAGES.values():
+            pages.append(directory / page)
+        for puzzle in puzzle_set["puzzles"]:
+            pages.append(Path("puzzles") / f"{puzzle['id']}.md")
+    return pages
+
+
 def set_link(puzzle_set, prefix):
     readme = summary_directory(puzzle_set) / PAGES["normal"]
     return f"[{puzzle_set['name']}]({prefix}{readme})"
+
+
+def write_if_changed(path, content):
+    if path.is_file() and path.read_text() == content:
+        return
+    path.write_text(content)
 
 
 def render_summaries(puzzle_set, by_category):
@@ -92,13 +116,13 @@ def render_summaries(puzzle_set, by_category):
         set_link(other, prefix) if other != puzzle_set else f"**{other['name']}**"
         for other in PUZZLE_SETS
     )
-    for category, rows in by_category.items():
+    for category, by_puzzle in by_category.items():
         categories = " · ".join(
             f"[{TITLES[cat]} records]({page})"
             for cat, page in PAGES.items()
             if cat != category
         )
-        table = summary(puzzle_set["puzzles"], rows, prefix)
+        table = summary(puzzle_set["puzzles"], by_puzzle, prefix)
         if directory == ROOT and category == "normal":
             template = (ROOT / "docs/overview.md").read_text()
             content = (
@@ -111,7 +135,7 @@ def render_summaries(puzzle_set, by_category):
                 f"# {puzzle_set['name']} · {TITLES[category]} records\n\n"
                 f"{navigation}\n\n{categories}\n\n{table}\n"
             )
-        (directory / PAGES[category]).write_text(content)
+        write_if_changed(directory / PAGES[category], content)
 
 
 def render_puzzle(puzzle_set, puzzle, by_category, by_id):
@@ -125,10 +149,8 @@ def render_puzzle(puzzle_set, puzzle, by_category, by_id):
         "",
         " · ".join(links),
     ]
-    for cat, entries in by_category.items():
-        rows = sorted(
-            (e for e in entries if e["puzzle"] == p), key=lambda e: e["score"]
-        )
+    for cat, by_puzzle in by_category.items():
+        rows = sorted(by_puzzle.get(p, ()), key=lambda e: e["score"])
         if not rows:
             continue
         lines.extend(
@@ -153,15 +175,27 @@ def render_puzzle(puzzle_set, puzzle, by_category, by_id):
                 str(e["id"]),
             ]
             lines.append("| " + " | ".join(cells) + " |")
-    (ROOT / f"puzzles/{p}.md").write_text("\n".join(lines) + "\n")
+    write_if_changed(ROOT / f"puzzles/{p}.md", "\n".join(lines) + "\n")
 
 
-def render(board):
+def render(board, puzzles=None):
+    selected = None if puzzles is None else set(puzzles)
+    if selected is not None and not selected:
+        return
     by_id = {e["id"]: e for e in board["entries"]}
-    active = [e for e in board["entries"] if e["active"]]
-    by_category = {k: [e for e in active if e["category"] == k] for k in CATEGORIES}
+    by_category = {k: defaultdict(list) for k in CATEGORIES}
+    for e in board["entries"]:
+        if e["active"]:
+            by_category[e["category"]][e["puzzle"]].append(e)
     (ROOT / "puzzles").mkdir(exist_ok=True)
     for puzzle_set in PUZZLE_SETS:
+        targets = (
+            puzzle_set["puzzles"]
+            if selected is None
+            else [p for p in puzzle_set["puzzles"] if p["id"] in selected]
+        )
+        if not targets:
+            continue
         render_summaries(puzzle_set, by_category)
-        for puzzle in puzzle_set["puzzles"]:
+        for puzzle in targets:
             render_puzzle(puzzle_set, puzzle, by_category, by_id)

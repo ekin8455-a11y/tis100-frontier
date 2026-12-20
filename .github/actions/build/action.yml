@@ -1,5 +1,5 @@
 name: Build pinned simulator
-description: Cache the static executable by revision and compiler
+description: Cache the static executables by revision and compiler
 runs:
   using: composite
   steps:
@@ -16,8 +16,12 @@ runs:
         path: |
           .cache/*/build/TIS-100-CXX
           .cache/*/build/checksums
-        key: simulator-${{ runner.arch }}-${{ steps.compiler.outputs.version }}-${{ hashFiles('simulator.sha','tools/build.sh') }}
+          .cache/probe-runner
+          .cache/probe-runner.sha256
+        key: simulator-${{ runner.arch }}-${{ steps.compiler.outputs.version }}-${{ hashFiles('simulator.sha','tools/build.sh','tools/probe_runner.c') }}
     - shell: bash
       run: |
         sh tools/build.sh
-        docker pull ubuntu:24.04
+        if ! docker image inspect tis100-frontier-sandbox:scratch >/dev/null 2>&1; then
+          tar -cf - -T /dev/null | docker import - tis100-frontier-sandbox:scratch
+        fi

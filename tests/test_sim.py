@@ -2,8 +2,9 @@ import os
 import unittest
 from unittest.mock import patch
 
-from tools.catalog import ROOT
-from tools.sim import measure, parse_score
+from tools.catalog import PUZZLES, ROOT
+from tools.sim import SANDBOX_IMAGE, measure, parse_score, probe_fixed
+import tools.sim as sim_mod
 
 
 class Score(unittest.TestCase):
@@ -35,6 +36,7 @@ class Score(unittest.TestCase):
         spec = ROOT / "specs/tournament-2018/26159035.lua"
         with (
             patch.dict(os.environ, FRONTIER_SANDBOX="1"),
+            patch.object(sim_mod, "_sandbox_image_ready", True),
             patch("subprocess.run") as run,
         ):
             run.return_value.returncode = 1
@@ -42,8 +44,53 @@ class Score(unittest.TestCase):
         command = run.call_args.args[0]
         self.assertEqual(command[:2], ["docker", "run"])
         self.assertIn(f"{spec}:/specs/26159035.lua:ro", command)
+        self.assertIn(SANDBOX_IMAGE, command)
         self.assertEqual(command[command.index("-L") + 1], "/specs/26159035.lua")
         self.assertNotIn("-l", command)
+
+    def test_sandbox_probe_fixed_uses_single_scratch_container(self):
+        file = ROOT / "tests/fixtures/SPEC26159035.177-6-43.txt"
+        stdout = "\n".join(
+            f"{'OK' if p == 'SPEC26159035' else 'NO'}\t{p}" for p in PUZZLES
+        ).encode()
+        with (
+            patch.dict(os.environ, FRONTIER_SANDBOX="1"),
+            patch.object(sim_mod, "_sandbox_image_ready", True),
+            patch("subprocess.run") as run,
+        ):
+            run.return_value.returncode = 0
+            run.return_value.stdout = stdout
+            run.return_value.stderr = b""
+            matches = probe_fixed(file)
+        self.assertEqual(matches, ["SPEC26159035"])
+        self.assertEqual(run.call_count, 1)
+        command = run.call_args.args[0]
+        self.assertEqual(command[:2], ["docker", "run"])
+        self.assertIn("-i", command)
+        self.assertIn(f"{(ROOT / 'specs').resolve()}:/specs:ro", command)
+        self.assertIn(SANDBOX_IMAGE, command)
+        self.assertIn("/runner", command)
+        payload = run.call_args.kwargs["input"].decode()
+        self.assertIn("L\tSPEC26159035\t/specs/tournament-2018/26159035.lua", payload)
+        self.assertIn("B\t10981", payload)
+
+    def test_probe_fixed_rejects_duplicate_and_malformed_output(self):
+        file = ROOT / "tests/fixtures/10981.84-5-9.txt"
+        bad_outputs = [
+            ("\n".join(f"NO\t{p}" for p in PUZZLES) + "\nOK\t10981\n").encode(),
+            ("\n".join(f"NO\t{p}\textra" for p in PUZZLES)).encode(),
+        ]
+        for stdout in bad_outputs:
+            with (
+                patch.dict(os.environ, FRONTIER_SANDBOX="1"),
+                patch.object(sim_mod, "_sandbox_image_ready", True),
+                patch("subprocess.run") as run,
+            ):
+                run.return_value.returncode = 0
+                run.return_value.stdout = stdout
+                run.return_value.stderr = b""
+                with self.assertRaises(RuntimeError):
+                    probe_fixed(file)
 
     def test_exposure_mask_viewer_skips_invalid_seeds(self):
         file = next((ROOT / "solutions/52544").glob("*.txt"))
