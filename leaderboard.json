@@ -14350,8 +14350,8 @@
         "upstream_score": "164/9/38"
       },
       "id": 500,
-      "active": true,
-      "file": "solutions/60099/60099.164-9-38.txt"
+      "active": false,
+      "file": "archive/500.txt"
     },
     {
       "puzzle": "60099",
@@ -14379,8 +14379,8 @@
         "upstream_score": "165/9/34"
       },
       "id": 501,
-      "active": true,
-      "file": "solutions/60099/60099.165-9-34.txt"
+      "active": false,
+      "file": "archive/501.txt"
     },
     {
       "puzzle": "60099",
@@ -86834,6 +86834,44 @@
       "id": 2758,
       "active": true,
       "file": "solutions/33762/33762.172-7-38.txt"
+    },
+    {
+      "puzzle": "60099",
+      "score": [
+        163,
+        9,
+        32
+      ],
+      "category": "normal",
+      "sha256": "fb10646b446ffc88dacfbc462390f545c32139e0b01567294724fd7e34a0dee1",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "332708027..332713026"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "easone / Sol-6.1 / Astra 6.3",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Uses an unlisted 163/9/35 version of the pair-sum program.",
+      "based_on": [
+        500,
+        501,
+        "https://github.com/zachtronics-leaderboards/tis100-leaderboard/blob/aa3cf66e31049fcb7e9ce155c8391ceeeda37ba3/TIS_100_SEGMENT_MAP/60099/60099.165-9-35.txt"
+      ],
+      "source": {
+        "pr": 260,
+        "head": "963b9cfc44faf903585becddc7c769805c26d1ab",
+        "submitter": "gregbartell"
+      },
+      "id": 2759,
+      "active": true,
+      "file": "solutions/60099/60099.163-9-32.txt"
     }
   ],
   "upstream": {
