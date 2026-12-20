@@ -4812,8 +4812,8 @@
         "upstream_score": "134/10/37"
       },
       "id": 166,
-      "active": true,
-      "file": "solutions/32050/32050.134-10-37.txt"
+      "active": false,
+      "file": "archive/166.txt"
     },
     {
       "puzzle": "32050",
@@ -4841,8 +4841,8 @@
         "upstream_score": "136/10/36"
       },
       "id": 167,
-      "active": true,
-      "file": "solutions/32050/32050.136-10-36.txt"
+      "active": false,
+      "file": "archive/167.txt"
     },
     {
       "puzzle": "32050",
@@ -83881,6 +83881,42 @@
       "id": 2677,
       "active": true,
       "file": "solutions/32050/32050.133-10-33-c.txt"
+    },
+    {
+      "puzzle": "32050",
+      "score": [
+        133,
+        10,
+        34
+      ],
+      "category": "normal",
+      "sha256": "f7284f66da66d43ba98db4b4188df72795ba1149f9dfc643087edc928a45771f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1576184972..1576189971"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Shift odd samples at node 2. Use opposite comparisons at nodes 8 and 10, and alternate the reads at node 9.",
+      "credits": "easone / Astra 6.3",
+      "based_on": [
+        167
+      ],
+      "source": {
+        "pr": 178,
+        "head": "347a5cf847f15b8b9aed5a82def85d90a03721c1",
+        "submitter": "gregbartell"
+      },
+      "id": 2678,
+      "active": true,
+      "file": "solutions/32050/32050.133-10-34.txt"
     }
   ],
   "upstream": {
