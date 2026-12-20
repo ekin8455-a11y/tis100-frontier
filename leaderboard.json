@@ -12823,8 +12823,8 @@
         "upstream_score": "554/4/37"
       },
       "id": 447,
-      "active": true,
-      "file": "solutions/52544/52544.554-4-37.txt"
+      "active": false,
+      "file": "archive/447.txt"
     },
     {
       "puzzle": "52544",
@@ -12852,8 +12852,8 @@
         "upstream_score": "557/4/36"
       },
       "id": 448,
-      "active": true,
-      "file": "solutions/52544/52544.557-4-36.txt"
+      "active": false,
+      "file": "archive/448.txt"
     },
     {
       "puzzle": "52544",
@@ -87965,6 +87965,42 @@
       "id": 2793,
       "active": true,
       "file": "solutions/42656/42656.245-3-27-c.txt"
+    },
+    {
+      "puzzle": "52544",
+      "score": [
+        554,
+        4,
+        36
+      ],
+      "category": "normal",
+      "sha256": "cece1182f327da4972d7dba8353a42f18d1c0cdda69111d992b080efca33c0d2",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "828329010..828334009"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 5951,
+        "ran": 5951,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "Hersmunch / easone / Astra 6.3",
+      "based_on": [
+        447,
+        449
+      ],
+      "source": {
+        "pr": 296,
+        "head": "cbc35320c4544087961c1793168cdd5aada07285",
+        "submitter": "gregbartell"
+      },
+      "id": 2794,
+      "active": true,
+      "file": "solutions/52544/52544.554-4-36.txt"
     }
   ],
   "upstream": {
