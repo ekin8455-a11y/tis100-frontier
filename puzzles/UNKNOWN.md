@@ -117,3 +117,9 @@
 | [📄 544/**4**/25 LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.544-4-25-c.txt) |  |  |  |  |  | 804 |
 | [📄 789/5/**23** LongingForRest](../solutions/UNKNOWN/UNKNOWN.789-5-23-c.txt) |  |  |  |  |  | 808 |
 | [📄 794/**4**/24 LongingForRest/easone](../solutions/UNKNOWN/UNKNOWN.794-4-24-c.txt) |  |  |  |  |  | 809 |
+
+## Hardcoded (/h)
+
+| Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |
+|---|---|---|---|---|---|---|
+| [📄 **146**/**8**/**102** Astra 6.3](../solutions/UNKNOWN/UNKNOWN.146-8-102-h.txt) | ai | gpt-6.3-astra |  |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/425) | 2921 |
