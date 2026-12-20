@@ -23365,7 +23365,6 @@
       },
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2",
       "method": "ai",
-      "ancestry": "Based on 43786.196-8-78 by PocketLint2012, Hersmunch and easone.",
       "source": {
         "pr": 2,
         "head": "f9303fff69ae342cf68a49df518168f2b7f0bf60",
@@ -23402,7 +23401,6 @@
       "credits": "LowLevel- / Astra 6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Based on 33762.122-11-33 by LowLevel-.",
       "source": {
         "pr": 3,
         "head": "e1f3c39165eb7770478eb3e6b48673e6378bf27b",
@@ -23438,7 +23436,6 @@
       "credits": "Hersmunch / Sol-6.1 / Astra 6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Based on 63534.458-7-100 by Hersmunch, Sol-6.1.",
       "source": {
         "pr": 4,
         "head": "c20419ce663282f6ed673724b41f56099ee3d75b",
@@ -23474,7 +23471,6 @@
       "credits": "Hersmunch / LongingForRest / Astra 6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Based on 42656.183-8-62-a by Hersmunch, LongingForRest.",
       "source": {
         "pr": 5,
         "head": "ebaf694bbcf2f0c4dc80b98e10da7e4e56baf77c",
@@ -23510,7 +23506,6 @@
       "credits": "Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Based on UNKNOWN.215-9-84 by LongingForRest, Brian142857, Hersmunch, Sol-6.1.",
       "source": {
         "pr": 6,
         "head": "419c9571183fc730b514c30950b847b3e401c31f",
@@ -23546,7 +23541,6 @@
       "credits": "LongingForRest / Hersmunch / Astra 6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Based on 63534.1672-4-24 and 63534.1503-4-26 by LongingForRest, Hersmunch.",
       "source": {
         "pr": 7,
         "head": "f83af5d78e06121d5be8dd34a91281ea26a91b09",
@@ -23583,7 +23577,6 @@
       "credits": "LongingForRest / Sol-6.1 / Astra 6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Based on 22280.144-9-46 by LongingForRest, Sol-6.1.",
       "source": {
         "pr": 8,
         "head": "5fcf5e84d25892184aaecb26d5459d46c9233ff2",
@@ -23619,7 +23612,6 @@
       "credits": "Brian142857 / Astra 6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Based on 31904.112-8-41 by Brian142857.",
       "source": {
         "pr": 9,
         "head": "05d33f912a4de43c2272f79ff8321b761fe109cf",
@@ -23655,7 +23647,6 @@
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Based on 41427.185-9-48 by LowLevel-, LongingForRest, Hersmunch.",
       "source": {
         "pr": 10,
         "head": "f2379bef1ac5aa2517f4ce0a69fd090bef98e6b9",
@@ -23691,7 +23682,6 @@
       "credits": "LongingForRest / easone / Astra-6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Based on 70601.1165-9-87 by LongingForRest, easone, Astra-6.2.",
       "source": {
         "pr": 11,
         "head": "a99c75c5643e9438706633fc0688b07c6d75910b",
@@ -23727,7 +23717,6 @@
       "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Based on 61212.775-9-125 by LongingForRest, Hersmunch, bramh.",
       "source": {
         "pr": 12,
         "head": "9cc24d3e8538bba33c536762197d1861bf064f85",
@@ -23763,7 +23752,6 @@
       "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 61212.775-9-125 by LongingForRest, Hersmunch, bramh. Local predecessor 61212.761-9-134.",
       "source": {
         "pr": 13,
         "head": "b5d722842468d8115e9e92ce6e2f9afe94b01f99",
@@ -23799,7 +23787,6 @@
       "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 63534.458-7-100 by Hersmunch, Sol-6.1. Local predecessor 63534.433-9-128.",
       "source": {
         "pr": 14,
         "head": "f626cb552c49684a9b43d62bf7b8b597c559d81f",
@@ -23835,7 +23822,6 @@
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 41427.185-9-48 by LowLevel-, LongingForRest, Hersmunch. Derived through 169/9/78 and 168/9/79.",
       "source": {
         "pr": 15,
         "head": "8924a3171ce428094d5f10cabf6a213e1f299a7d",
@@ -23871,7 +23857,6 @@
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 41427.185-9-48 by LowLevel-, LongingForRest, Hersmunch. Local predecessor 41427.167-9-79.",
       "source": {
         "pr": 16,
         "head": "3f22e47633c40c2b0b005c385c82caeaffd5afcb",
@@ -23907,7 +23892,6 @@
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 42656.183-8-62-a by Hersmunch, LongingForRest. Local predecessor 42656.177-9-91.",
       "source": {
         "pr": 17,
         "head": "d1309926ca6b4ee939530a3d78691f2afe98cadc",
@@ -23943,7 +23927,6 @@
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 41427.185-9-48 by LowLevel-, LongingForRest, Hersmunch. Local predecessor 41427.165-9-86.",
       "source": {
         "pr": 18,
         "head": "245ea6a1673c4eedf04814f3860a3e2abb57093b",
@@ -23979,7 +23962,6 @@
       "credits": "LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 52544.515-6-33 by LongingForRest, Hersmunch. Local predecessor 52544.510-11-148.",
       "source": {
         "pr": 19,
         "head": "55efd4fc60d2d50837a95164fb0627e10cde38db",
@@ -24015,7 +23997,6 @@
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 42656.183-8-62-a by Hersmunch, LongingForRest. Local predecessor 42656.176-9-91.",
       "source": {
         "pr": 20,
         "head": "8552f5ba962dec7d70017a9cc356f9ea0df62a7e",
@@ -24051,7 +24032,6 @@
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 41427.185-9-48 by LowLevel-, LongingForRest, Hersmunch. Local predecessor 41427.163-9-101.",
       "source": {
         "pr": 21,
         "head": "8c7246fd8b1d44dc055b4893281e1a7ccbd150e4",
@@ -24087,7 +24067,6 @@
       "credits": "Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on UNKNOWN.215-9-84 by Brian142857, LongingForRest, Hersmunch, Sol-6.1. Local predecessor UNKNOWN.194-9-122.",
       "source": {
         "pr": 22,
         "head": "269d775c82d5a0da63e5d5a94f21d019d9e36e48",
@@ -24123,7 +24102,6 @@
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 41427.185-9-48 by LowLevel-, LongingForRest, Hersmunch. Local predecessor 41427.162-9-110.",
       "source": {
         "pr": 23,
         "head": "e8bddde45621c50a5758643552534d8ccc6de505",
@@ -24159,7 +24137,6 @@
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 41427.185-9-48 by LowLevel-, LongingForRest, Hersmunch. Local predecessor 41427.161-11-129.",
       "source": {
         "pr": 24,
         "head": "cce37b77630f115eeac890c376fdae6ad9ca4cda",
@@ -24195,7 +24172,6 @@
       "credits": "Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on UNKNOWN.215-9-84 by Brian142857, LongingForRest, Hersmunch, Sol-6.1. Local predecessor UNKNOWN.192-9-122.",
       "source": {
         "pr": 25,
         "head": "3255d3a242a553195eaedf4e59090eb4e3027022",
@@ -24231,7 +24207,6 @@
       "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 63534.458-7-100 by Hersmunch, Sol-6.1. Local predecessor 63534.430-9-132.",
       "source": {
         "pr": 26,
         "head": "048ebb9a762757f743da310b470bfb9f1d396643",
@@ -24267,7 +24242,6 @@
       "credits": "LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 63534.1672-4-24 and 63534.1503-4-26 by LongingForRest, Hersmunch. Local predecessor 63534.1232-4-23.",
       "source": {
         "pr": 27,
         "head": "4f87907261cf277ff3b41d3faa39d7863879e253",
@@ -24303,7 +24277,6 @@
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 42656.183-8-62-a by Hersmunch, LongingForRest. Local predecessor 42656.174-9-100.",
       "source": {
         "pr": 28,
         "head": "e25e1f2beb2f05c151de9bcdff51f56c36749016",
@@ -24339,7 +24312,6 @@
       "credits": "easone / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 21340.188-6-85 by easone. Local predecessor 21340.181-7-98.",
       "source": {
         "pr": 29,
         "head": "eb435a9be18368bad397964d4ebee18558fcd5be",
@@ -24375,7 +24347,6 @@
       "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 53897.1201-11-130 by PocketLint2012, Hersmunch. Local predecessor 53897.1149-11-139.",
       "based_on": [
         461
       ],
@@ -24411,7 +24382,6 @@
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 42656.183-8-62-a by Hersmunch, LongingForRest. Local predecessor 42656.172-9-111.",
       "based_on": [
         837
       ],
@@ -24447,7 +24417,7 @@
       "credits": "jpgrossman / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 21340.296-6-15 by jpgrossman. Also studied 303/6/14/c by LowLevel-.",
+      "ancestry": "Also studied 303/6/14/c by LowLevel-.",
       "based_on": [
         46
       ],
@@ -24483,7 +24453,6 @@
       "credits": "easone / LongingForRest / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 60099.389-4-15 by easone, LongingForRest. Local base split-15.",
       "based_on": [
         507
       ],
@@ -24519,7 +24488,6 @@
       "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 53897.1201-11-130 by PocketLint2012, Hersmunch. Local predecessor 53897.1127-11-143.",
       "based_on": [
         461
       ],
@@ -24555,7 +24523,6 @@
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 41427.185-9-48 by LowLevel-, LongingForRest, Hersmunch. Local predecessor 41427.157-11-155.",
       "based_on": [
         833
       ],
@@ -24591,7 +24558,6 @@
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 41427.185-9-48 by LowLevel-, LongingForRest, Hersmunch. Local predecessor 41427.156-11-150.",
       "based_on": [
         833
       ],
@@ -24627,7 +24593,6 @@
       "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 62711.291-9-102 by trevdak, Hersmunch. Local predecessor 62711.255-9-123.",
       "based_on": [
         577
       ],
@@ -24663,7 +24628,6 @@
       "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 53897.1201-11-130 by PocketLint2012, Hersmunch. Local predecessor 53897.1126-11-140. Local base third-height-first.",
       "based_on": [
         461
       ],
@@ -24699,7 +24663,6 @@
       "credits": "easone / LongingForRest / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Based on 31904.201-5-13 and 31904.223-4-13 by easone, LongingForRest.",
       "based_on": [
         130,
         134
@@ -24736,7 +24699,6 @@
       "credits": "LongingForRest / Sol 6.1",
       "method": "ai",
       "model": "gpt-6.1-sol",
-      "ancestry": "Positive-height renderer using relay feedback to advance X at column boundaries.",
       "based_on": [
         498
       ],
@@ -24772,7 +24734,7 @@
       "credits": "Sol 6.1",
       "method": "ai",
       "model": "gpt-6.1-sol",
-      "ancestry": "Separate ports distinguish padding from zero. Architectural references include 239/7/14 by LongingForRest and Hersmunch, and 287/6/14 by LongingForRest.",
+      "ancestry": "Architectural references: 239/7/14 by LongingForRest and Hersmunch, and 287/6/14 by LongingForRest.",
       "source": {
         "pr": 41,
         "head": "f126289313c09412cd9ce3e0977d82df8de194b4",
@@ -24805,7 +24767,6 @@
       "credits": "easone / LongingForRest / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Uses easone's count feedback and LongingForRest's reset through node 8, with an external supply.",
       "based_on": [
         130,
         134
@@ -24842,7 +24803,6 @@
       "credits": "LowLevel- / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Saves one instruction at node 9 by changing the startup sequence of 120/11/139.",
       "based_on": [
         812
       ],
@@ -24878,7 +24838,6 @@
       "credits": "Hersmunch / LongingForRest / Astra 6.2",
       "method": "ai",
       "model": "gpt-6.2-astra",
-      "ancestry": "Cold-start sink variant of the local 180-cycle counted relay, from the 183/8/62 family.",
       "based_on": [
         309
       ],
@@ -24914,7 +24873,7 @@
       "credits": "Astra 6",
       "method": "ai",
       "model": "gpt-6-astra",
-      "ancestry": "Reversed arithmetic tables on both lanes. Architectural reference 198/8/73 by PocketLint2012, Hersmunch and easone.",
+      "ancestry": "Architectural reference: 198/8/73 by PocketLint2012, Hersmunch, and easone.",
       "source": {
         "pr": 45,
         "head": "dbd2ca59a71b95e36118a91f4bacea2e38978af5",
@@ -24947,7 +24906,7 @@
       "credits": "Astra 6",
       "method": "ai",
       "model": "gpt-6-astra",
-      "ancestry": "Reversed arithmetic table on the right lane. Architectural reference 198/8/73 by PocketLint2012, Hersmunch and easone.",
+      "ancestry": "Architectural reference: 198/8/73 by PocketLint2012, Hersmunch, and easone.",
       "source": {
         "pr": 46,
         "head": "fe94ad3abeaabb4886204c55098c288e449dd677",
@@ -24980,7 +24939,6 @@
       "credits": "LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Row reset variant in the local 510-cycle family, which builds on 515/6/33.",
       "based_on": [
         440
       ],
@@ -25016,7 +24974,7 @@
       "credits": "Astra 6",
       "method": "ai",
       "model": "gpt-6-astra",
-      "ancestry": "Named-port difference recurrence. Architectural references by easone, Sol-6.1, LongingForRest, GuiltyBystander and _Fluff_.",
+      "ancestry": "Architectural references by easone, Sol-6.1, LongingForRest, GuiltyBystander, and _Fluff_.",
       "source": {
         "pr": 48,
         "head": "bf32f502e86e1c33bfa7e4078e29c58f23fac168",
@@ -25049,7 +25007,7 @@
       "credits": "Astra 6",
       "method": "ai",
       "model": "gpt-6-astra",
-      "ancestry": "Rolling sums with stack feedback. Architectural references by easone, Sol-6.1, LongingForRest, GuiltyBystander and _Fluff_.",
+      "ancestry": "Architectural references by easone, Sol-6.1, LongingForRest, GuiltyBystander, and _Fluff_.",
       "source": {
         "pr": 49,
         "head": "4fe05f22ae4e65fc1437a445e2605d7083af1ce4",
@@ -25082,7 +25040,6 @@
       "credits": "chrjen / LongingForRest / Sol 6.1",
       "method": "ai",
       "model": "gpt-6.1-sol",
-      "ancestry": "Compact 16/4/1 quotient loop with revised divisor forwarding. References 1175/7/70 and 1206/7/63.",
       "based_on": [
         542,
         551
@@ -25119,7 +25076,6 @@
       "credits": "trevdak / Hersmunch / Astra 6",
       "method": "ai",
       "model": "gpt-6-astra",
-      "ancestry": "Paired register banks with collector instructions reused during loading.",
       "based_on": [
         577
       ],
@@ -25155,7 +25111,6 @@
       "credits": "trevdak / Hersmunch / Astra 6",
       "method": "ai",
       "model": "gpt-6-astra",
-      "ancestry": "Startup counter variant of the paired register bank. Known to fail generated seed 102500009. Submitted for /c.",
       "based_on": [
         577
       ],
@@ -25191,7 +25146,6 @@
       "credits": "trevdak / Hersmunch / Astra 6",
       "method": "ai",
       "model": "gpt-6-astra",
-      "ancestry": "Paired register banks with explicit output ownership and overlapping query preparation.",
       "based_on": [
         577
       ],
@@ -25227,7 +25181,6 @@
       "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Derived through the local 419/9/122 constant-padding program. Reclaims two instructions.",
       "based_on": [
         835
       ],
@@ -25263,7 +25216,6 @@
       "credits": "Brian142857 / LongingForRest / Hersmunch / easone / Astra 6",
       "method": "ai",
       "model": "gpt-6-astra",
-      "ancestry": "Alternating branching quantizers. Uses the generator's minimum initial run length of two.",
       "based_on": [
         748,
         795,
@@ -25301,7 +25253,6 @@
       "credits": "Brian142857 / LongingForRest / Hersmunch / easone / Astra 6",
       "method": "ai",
       "model": "gpt-6-astra",
-      "ancestry": "Saturating quantizers. Uses the generator's minimum initial run length of two.",
       "based_on": [
         748,
         795,
@@ -79973,7 +79924,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Changed the reset after a black fifth pixel. An intermediate version sent the second command from node 3. The final version sends it from node 6.",
       "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         873
@@ -80009,7 +79959,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I adapted the startup transfer from #106 to supply the first reset for #103. Node 6 sends alternating resets after node 4 wins the first read at node 5.",
       "credits": "jpgrossman / LongingForRest / Astra 6.3",
       "based_on": [
         106,
@@ -80046,7 +79995,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I routed #106's initial jump through node 8 as in #100. I unrolled the output relay from #104 twice so its jump follows even runs.",
       "credits": "jpgrossman / LongingForRest / Brian142857 / Astra 6.3",
       "based_on": [
         106,
@@ -80084,7 +80032,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I routed the startup transfer of #106 through node 8 as in #100, doubled the output relay from #104, then removed the clock delay in a 112/8/36 draft.",
       "credits": "jpgrossman / LongingForRest / Brian142857 / Astra 6.3",
       "based_on": [
         106,
@@ -80122,7 +80069,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Uses the local gate and drain openings from 4d429e1a and gpt-6.3-astra's direct relay drafts. Node 5 now passes the first four-sample sum through the lower stack.",
       "credits": "easone / Astra-6.2 / Astra 6.3",
       "based_on": [
         499
@@ -80155,7 +80101,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Combined 423's alternating X with 424's accumulator output, as in the local alternating-x study. Retuned the row counter to 15 white writes.",
       "credits": "GuiltyBystander / MAKESPEARE / Astra 6.3",
       "based_on": [
         423,
@@ -80189,7 +80134,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Applied the 15-white row counter from my 1724/2/10 to 420's paired loop. LAST suppresses the first white so the next zero becomes Y.",
       "credits": "easone / Hersmunch / GuiltyBystander / MAKESPEARE / Astra 6.3",
       "based_on": [
         420,
@@ -80224,7 +80168,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Applied the row ending from my 1724/2/10 to 416's three-white loop. The last accumulator output ends each row.",
       "credits": "LongingForRest / GuiltyBystander / MAKESPEARE / Astra 6.3",
       "based_on": [
         416,
@@ -80262,7 +80205,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 0 marks delimiters from word 7 so node 3 can share one return jump.",
       "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         863
@@ -80298,7 +80240,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 0 marks delimiters from word 7 so node 3 can share one return jump. The delimiter uses the ordinary second write.",
       "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         863
@@ -80334,7 +80275,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 0 marks every delimiter from word 7 and shares the recovery write. Node 3 shares a return jump. Node 2 repeats a single padding instruction.",
       "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         863
@@ -80370,7 +80310,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 0 duplicates every word from word 7. Node 3 keeps its longer zero path.",
       "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         863
@@ -80406,7 +80345,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 0 duplicates every word from word 7. Node 3 keeps its longer zero path. Node 2 repeats a single padding instruction.",
       "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         863
@@ -80442,7 +80380,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "After testing all delimiters from word 7, I restored the ordinary seventh pair while keeping the shorter return jump at node 3.",
       "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         863
@@ -80478,7 +80415,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I shortened the fifth restart, routed a sixth comparison through nodes 4 and 5 and used LAST to recover the minimum when a final run lacks a successor.",
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         868
@@ -80514,7 +80450,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "After a faster fifth-word restart, I routed a jump through nodes 4 and 5 for a real sixth payload. I also added a fallback from node 0 to cover the final four.",
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         868
@@ -80550,7 +80485,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 6 tests 4B with a literal and reads the left stack before taking its first credit. Node 4 changes the dividend offset and drops one wait.",
       "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
       "based_on": [
         822
@@ -80586,7 +80520,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I combined a radix-five middle lane with a JRO ANY counter at node 5. On unit divisors node 5 reuses zero to accept the first credit before an exact release.",
       "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
       "based_on": [
         822
@@ -80622,7 +80555,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 4 uses a subtract-three loop to time its push. Node 0 shares a repeat and skips the first adjustment.",
       "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
       "based_on": [
         822
@@ -80658,7 +80590,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Replaced node 0 delays with a sign test after NEG. Positive words take two negations, and signed words after a singleton take a third. This keeps the original packet 35 test.",
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         867
@@ -80694,7 +80625,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Replaced node 0 delays with a sign test after NEG. Node 5 repeats one direct relay after the packet 35 test.",
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         867
@@ -80730,7 +80660,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 0 uses NEG and a sign test for delay. Node 5 repeats one direct relay and probes after six equal groups and one relay. Node 2 supplies the corresponding offsets.",
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         867
@@ -80766,7 +80695,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Removed the upper stack controller and all direct deliveries. Node 6 opens with -1 and two filler words to put node 8 on its first regular read.",
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3",
       "based_on": [
         826
@@ -80802,7 +80730,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Combined the reader of entry 826 with the output pair of 814. Node 5 sends the whole stream through nodes 6 and 8. No upper stack controller is needed.",
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3",
       "based_on": [
         826,
@@ -80839,7 +80766,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Removed the direct route and its controller, then shortened the opening path for an empty run at node 1.",
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3",
       "based_on": [
         853
@@ -80875,7 +80801,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Moved entry 7 into node 3, moved the swap before forwarding it and removed unreachable relay instructions in nodes 7 and 8.",
       "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         869
@@ -80911,7 +80836,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 7 sends zero to node 4 at cycle 6. Node 4 discards the query node's zero at 7, loads entry 2, and returns one spare copy. Node 8 takes its startup command before entries 3 and 4.",
       "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         869
@@ -80947,7 +80871,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Moved the first column to node 9, checked crossing geometry before reading the flag, shifted the second color copy to paint five and replaced six clock exchanges with a counted wait.",
       "credits": "LongingForRest / easone / Astra-6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6.3",
       "based_on": [
         874
@@ -80983,7 +80906,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 0 shares its repeat on positive and negative residuals. Node 4 subtracts 7 to time the stack exchange. The middle lane uses radix four.",
       "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
       "based_on": [
         822,
@@ -81020,7 +80942,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 0 shares its repeat on positive and negative residuals. Node 4 subtracts 7 to time the stack exchange. The middle lane uses radix three.",
       "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
       "based_on": [
         822,
@@ -81058,7 +80979,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 0 shares its repeat on positive and negative residuals. Node 4 subtracts 7 to time the stack exchange. The middle lane uses radix three. Node 5 takes the first credit early.",
       "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
       "based_on": [
         822,
@@ -81096,7 +81016,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I shortened node 0 of the 171/9/97 save, now entry 2590. Its two input sites share the sign test and the return to the first negation.",
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2590
@@ -81132,7 +81051,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I shortened node 0 of entry 2591. After trying faster payload paths, I enumerated jump targets and shared the repeated-zero test with the first sign test.",
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2591
@@ -81168,7 +81086,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I shortened node 0 of entry 2592. After trying faster payload paths, I enumerated jump targets and shared the repeated-zero test with the first sign test.",
       "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2592
@@ -81204,7 +81121,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I reused node 10's countdown to space the pulses. I then removed both clock reads from the pair recovery at node 9.",
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2585
@@ -81240,7 +81156,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Adapted the stack correction table from entry 871 to the direct lane. For digit 3 the direct lane computes 4x minus x, as in the correction timing study of entry 811.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6.3",
       "based_on": [
         871
@@ -81276,7 +81191,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Kept the direct lane from 871 and used the reversed stack table of 855. The stack still handles even pairs.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
       "based_on": [
         871,
@@ -81313,7 +81227,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Combined entry 871 with the reversed stack table of 855. The direct lane uses small corrections and computes digit 3 as 4x minus x.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
       "based_on": [
         871,
@@ -81350,7 +81263,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Combined the merger of 871 and stack lane of 855 with a synthesized reversed direct lane. Node 6 adds a signed correction from node 4.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
       "based_on": [
         871,
@@ -81387,7 +81299,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Replaced both tables in 871 with the reversed stack arithmetic from 855. Node 6 uses ANY and LAST to route direct products through the merger.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
       "based_on": [
         871,
@@ -81424,7 +81335,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Via the 253-cycle high-index layout from 869. Node 6 removes the first wait and serves all words after entry 0 in one loop.",
       "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         869
@@ -81460,7 +81370,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Via the earlier cycle 8 opening from 869. Node 4 starts node 7 directly and takes back a zero on cycle 5. The first query arrives on cycle 7.",
       "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         869,
@@ -81498,7 +81407,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "From the high-index layouts derived from 869. Start at cycle 5 and replace the delayed opening 9 in the second published case.",
       "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         869,
@@ -81536,7 +81444,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "From the 253-cycle direct 1 and cycle 9 startup experiments derived from 869. Node 6 sends entry 0 at cycle 6. Negating it twice delays the push of entry 3 until cycle 15.",
       "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         869
@@ -81572,7 +81479,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Adapted 871 with a -3-d stack table derived from 855 and the compact direct lane of the local Multiplier study. Node 5 adds one after reading the digit to delay the relay.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
       "based_on": [
         871,
@@ -81609,7 +81515,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Combined the 871 merger and 855 stack lane with a new -3-d direct table. Digit zero jumps straight to the correction write at node 4 and subtraction at node 6.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
       "based_on": [
         871,
@@ -81646,7 +81551,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Via the four-color study at bf3079cf and the 1120/11/148 count program. Placed a command read after each color send on node 4 and echoed a startup 6 from node 5.",
       "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2571
@@ -81682,7 +81586,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Via the four-color study at bf3079cf and the 1120/11/149 count program. Node 5 generates the bottom command locally after echoing the sixth height.",
       "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2571
@@ -81718,7 +81621,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "From the eleven-node seventeen-pixel skip (f6b9ece0f0), with six opening paints at node 2 and a uniform count bias of 18 at node 0.",
       "credits": "LongingForRest / easone / Astra-6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6.3",
       "based_on": [
         874,
@@ -81755,7 +81657,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I adapted our second-payload echo experiment. I discarded fifth payloads, removed node 3 and simplified the pulse loop by making node 9 take each new seed only from the left.",
       "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2605
@@ -81791,7 +81692,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "The stack lane uses a sign test with the -3-d table to shorten node 8. The direct lane retains the fourfold and eightfold corrections of 871.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
       "based_on": [
         2615,
@@ -81828,7 +81728,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "The stack lane uses a sign test with the -3-d table to shorten node 8. The compact direct lane forwards the selector one cycle earlier.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
       "based_on": [
         2615,
@@ -81865,7 +81764,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "The stack lane uses a sign test with the -3-d table to shorten node 8. The direct lane uses the -4-d addition table of 2609.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
       "based_on": [
         2615,
@@ -81902,7 +81800,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "The two -3-d tables use a sign test to share the corrections for digits 4 and 5, keeping ten lines in each consumer. Both lanes keep the direct jump to the write for digit 0.",
       "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6 / Astra 6.3",
       "based_on": [
         2615,
@@ -81939,7 +81836,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I subtract nine from even samples instead of adding nine to odd ones. Node 2 sends a startup zero with LAST before binding the left port.",
       "credits": "Hersmunch / Astra-6 / Astra 6.3",
       "based_on": [
         140
@@ -81975,7 +81871,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I routed the last three flags through node 6. Node 10 uses negative absolute differences to keep its next block behind node 6.",
       "credits": "Hersmunch / Astra-6 / Astra 6.3",
       "based_on": [
         140,
@@ -82012,7 +81907,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I routed the last three flags through node 6. I bias even samples by minus nine, skip the opening boundary at node 2 and unroll one following flag at node 5.",
       "credits": "Hersmunch / Astra-6 / Astra 6.3",
       "based_on": [
         140,
@@ -82049,7 +81943,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "From entry 2614 via a five-cycle relay at node 6. The four-cycle loop pushes entry 3 on the same cycle as entry 4.",
       "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2614
@@ -82085,7 +81978,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "From entry 2614 via five- and four-cycle relay loops. Removing the last wait at node 6 reverses entries 3 and 4. Node 5 exchanges their commands.",
       "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2614
@@ -82121,7 +82013,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Used the even tests from the local 140/9/47 predecessor of 817 (ca98d7a4). Node 6 discards the unused operand and shares MOV ANY DOWN on both single-operand branches.",
       "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         51,
@@ -82158,7 +82049,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Used the even tests from the local 140/9/47 predecessor of 817 (ca98d7a4). Node 6 takes a second selector directly after a sum, as in the study’s sum-dispatch variant.",
       "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         51,
@@ -82195,7 +82085,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Used the even tests from the local 140/9/47 predecessor of 817 (ca98d7a4). One odd dispatch now wraps on B and jumps back after a sum.",
       "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         51,
@@ -82232,7 +82121,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 6 preloads B from node 7 and shares its output on sums and B-only rows. Node 8 keeps the two tests from the local 140/9/47 predecessor of 817 (ca98d7a4).",
       "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         51,
@@ -82269,7 +82157,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 6 preloads B from node 7 and shares its output on sums and B-only rows. Node 8 uses one selector loop and takes A before discarding B.",
       "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         51,
@@ -82306,7 +82193,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 6 preloads B from node 7 and shares its output on sums and B-only rows. Node 8 discards B before taking A on A-only rows.",
       "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         51,
@@ -82343,7 +82229,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Node 6 preloads B from node 7 and shares its output on sums and B-only rows. Node 8 shares MOV ANY RIGHT after discarding the unwanted operand.",
       "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         51,
@@ -82380,7 +82265,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Via a local 1117/11/150 relay. Sent the sixth height through 4 to 0, moved one bottom white to 6 and shifted a wait from 8 to the second copy of the fourth height on 1.",
       "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2617
@@ -82416,7 +82300,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "After two startup handoffs, nodes 6 and 7 also exchange zero. Node 3 puts its high loop immediately after the initial jump.",
       "credits": "LowLevel- / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         866
@@ -82452,7 +82335,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Via the local -9 bottom delimiter variant of 2637 and its 149-instruction LAST relay. Removed the wait on 1 after sending both copies of the fourth height.",
       "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2637
@@ -82488,7 +82370,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I dropped the extra copy from node 1. Node 10 recognizes published boundaries from the first sample in each group.",
       "credits": "Hersmunch / LongingForRest / Astra-6 / Astra 6.3",
       "based_on": [
         139,
@@ -82525,7 +82406,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I dropped the extra copy from node 1. Node 10 recognizes published boundaries from the first sample in each group.",
       "credits": "Hersmunch / LongingForRest / Astra-6 / Astra 6.3",
       "based_on": [
         139,
@@ -82563,7 +82443,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I dropped the extra copy from node 1. Node 10 recognizes published boundaries from the first sample in each group.",
       "credits": "Hersmunch / LongingForRest / Astra-6 / Astra 6.3",
       "based_on": [
         138,
@@ -82601,7 +82480,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I dropped the extra copy from node 1. Node 10 recognizes published boundaries from the first sample in each group.",
       "credits": "Hersmunch / LongingForRest / Astra-6 / Astra 6.3",
       "based_on": [
         139,
@@ -82639,7 +82517,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I folded the two selector pairs of entry 817 into a single loop by using MOV UP ANY for every even selector.",
       "credits": "LongingForRest / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         817
@@ -82675,7 +82552,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I adapted the early correction, stack timing and middle divisor arithmetic using the local credit6 experiment. Node 8 starts nonunit inputs at A minus 2B and takes steps of 5B.",
       "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
       "based_on": [
         822,
@@ -82713,7 +82589,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I adapted the early correction, stack timing and middle divisor arithmetic using the local credit6 experiment. Node 8 starts nonunit inputs at A minus 1B and takes steps of 5B.",
       "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
       "based_on": [
         822,
@@ -82751,7 +82626,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I moved the zero row into node 0, then reused the two writes for offset -12 at reset because the opening zero now sends command 3.",
       "credits": "easone / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         870
@@ -82787,7 +82661,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I reused the opening path after each zero and gave command 2 direct paths at nodes 5 and 7.",
       "credits": "easone / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         870
@@ -82823,7 +82696,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I combined two different routes for alternate pairs and merged compatible port operations by testing receiver readiness.",
       "credits": "Entity_ / easone / LongingForRest / wincon (gpt-6-astra) / Astra 6.3",
       "based_on": [
         10,
@@ -82862,7 +82734,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I combined two different routes for alternate pairs and merged compatible port operations by testing receiver readiness.",
       "credits": "Entity_ / easone / LongingForRest / Community / Astra 6.3",
       "based_on": [
         10,
@@ -82901,7 +82772,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I combined two different routes for alternate pairs and merged compatible port operations by testing receiver readiness.",
       "credits": "Entity_ / easone / LongingForRest / Astra 6.3",
       "based_on": [
         10,
@@ -82939,7 +82809,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I used one subtraction in each row for every three pairs and shared transfers according to which node was ready.",
       "credits": "Entity_ / easone / LongingForRest / Astra 6.3",
       "based_on": [
         10,
@@ -82978,7 +82847,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I replaced the four transfers on node 2 of my 159/6/29 route with a pair of transfers separated by NOP.",
       "credits": "Entity_ / easone / LongingForRest / Astra 6.3",
       "based_on": [
         10,
@@ -83017,7 +82885,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Applied the shorter echo from the local three-white opening experiment to entry 2639, keeping the four bottom whites from node 6.",
       "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2639
@@ -83053,7 +82920,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "From 2639 via a local shorter startup echo and a three-copy h4 experiment. Sending the delimiter from 5 keeps it busy while 7 takes the command from 6.",
       "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2639
@@ -83089,7 +82955,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I moved commands 5 and 8 to 4 and 7 in the early handoff control. Node 1 treats a second zero as positive.",
       "credits": "easone / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         870
@@ -83125,7 +82990,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Via the shared output version of 2613. Node 6 checks several words in a loop. Node 7 saves entry 5 before sending, as in the cycle 8 variant of 2614.",
       "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
       "based_on": [
         2613,
@@ -83162,7 +83026,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Enumerated the three input states and their output counts. Node 9 decodes a run of up to three zeros from one jump offset.",
       "credits": "Brian142857 / Astra 6.3",
       "based_on": [
         259,
@@ -83199,7 +83062,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Enumerated the three input states and their output counts. Node 9 decodes a single zero, two zeros or one match from each offset.",
       "credits": "Brian142857 / jpgrossman / Astra 6.3",
       "based_on": [
         260,
@@ -83236,7 +83098,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "The earlier Astra search moved the short command before the increment, then changed helper word 37 and the final addition. This is its unchanged pen control.",
       "credits": "Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
       "based_on": [
         834
@@ -83272,7 +83133,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I combined the marker and relay from #128 with the feedback loop from #125. I moved the running sum into node 8 while testing a shorter input loop from #129.",
       "credits": "Brian142857 / LongingForRest / Astra 6.3",
       "based_on": [
         125,
@@ -83310,7 +83170,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "After combining #125 with the marker and relay of #128 and #129, I moved the addition into the count loop of #124. Node 1 sends 999 directly on zero.",
       "credits": "Brian142857 / LongingForRest / Astra 6.3",
       "based_on": [
         124,
@@ -83349,7 +83208,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "After combining #125 with the marker and relay of #128 and #129, I moved the addition into the count loop of #124. Node 1 uses the shorter marker from #129.",
       "credits": "Brian142857 / LongingForRest / Astra 6.3",
       "based_on": [
         124,
@@ -83385,7 +83243,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I applied entry 396's unbound LAST trick to entry 401. The first two white writes are discarded until ANY binds DOWN, trimming two excess paints from the first row.",
       "credits": "Brian142857 / LongingForRest / Astra 6.3",
       "based_on": [
         401,
@@ -83419,7 +83276,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I changed #396 to relay four words in five and used #397's cold X. The helper skips a white on startup, moving the first X and Y one position later in the relay loop.",
       "credits": "LongingForRest / Brian142857 / Astra 6.3",
       "based_on": [
         396,
@@ -83456,7 +83312,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I adapted the middle loop of 549 to entry 859. Node 4 now stops when adding 4B first gives zero or more.",
       "credits": "chrjen / LongingForRest / Sol 6.1 / Astra 6.3",
       "based_on": [
         859,
@@ -83493,7 +83348,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I adapted the middle loop of 549 to entry 859 and used the shorter bottom loop of 549.",
       "credits": "chrjen / LongingForRest / Sol 6.1 / Astra 6.3",
       "based_on": [
         859,
@@ -83530,7 +83384,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I adapted the middle loop of 549 to entry 859, then used the unrolled bottom loop from 543.",
       "credits": "chrjen / LongingForRest / Sol 6.1 / bramh / Astra 6.3",
       "based_on": [
         859,
@@ -83568,7 +83421,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I adapted the middle loop of 549 to entry 859, then used the unrolled bottom loop from 545.",
       "credits": "chrjen / LongingForRest / Sol 6.1 / bramh / Astra 6.3",
       "based_on": [
         859,
@@ -83606,7 +83458,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I adapted the middle loop of 549 to entry 859, then used the bottom loop from 546.",
       "credits": "chrjen / LongingForRest / Sol 6.1 / Astra 6.3",
       "based_on": [
         859,
@@ -83644,7 +83495,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I adapted the middle and bottom loops of 549 to entry 859. I changed the coarse step to 8B and the initial quotient to 3.",
       "credits": "chrjen / LongingForRest / Sol 6.1 / Astra 6.3",
       "based_on": [
         859,
@@ -83681,7 +83531,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I combined 859 with the middle loop of 549 and the bottom loop of 543. I unrolled the first middle step and kept zero as a stopping point on later additions.",
       "credits": "chrjen / LongingForRest / Sol 6.1 / bramh / Astra 6.3",
       "based_on": [
         859,
@@ -83719,7 +83568,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "I combined 859 with the middle loop of 549 and the bottom loop of 546. I unrolled the first middle step and kept zero as a stopping point on later additions.",
       "credits": "chrjen / LongingForRest / Sol 6.1 / Astra 6.3",
       "based_on": [
         859,
@@ -83757,7 +83605,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Reworked the pair classifier and startup in entry 238. Node 4 adjusts only the first offset. Node 8 takes raw positive values as jumps to its last line.",
       "credits": "easone / LongingForRest / Astra 6.3",
       "based_on": [
         238
@@ -83793,7 +83640,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Reworked the pair classifier and startup in entry 238. Node 4 adjusts only the first offset. Node 8 takes raw positive values as jumps to its last line.",
       "credits": "easone / LongingForRest / Astra 6.3",
       "based_on": [
         238,
@@ -83830,7 +83676,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Reworked the pair classifier and startup in entries 238 and 243. Node 4 adjusts only the first offset. Node 8 takes raw positive values as jumps to its last line. Swapped the branches on node 1.",
       "credits": "easone / LongingForRest / Astra 6.3",
       "based_on": [
         238,
@@ -83868,7 +83713,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Shift odd samples at node 2. Use opposite comparisons at nodes 8 and 10. Keep the ANY merge at node 9.",
       "credits": "easone / Astra 6.3",
       "based_on": [
         167
@@ -83904,7 +83748,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Shift odd samples at node 2. Use opposite comparisons at nodes 8 and 10, and alternate the reads at node 9.",
       "credits": "easone / Astra 6.3",
       "based_on": [
         167
@@ -83940,7 +83783,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Shift odd samples at node 2. Use opposite comparisons at nodes 8 and 10, and alternate the reads at node 9. Unroll the read after a one at node 10.",
       "credits": "easone / Astra 6.3",
       "based_on": [
         167
@@ -83976,7 +83818,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Read the index before the startup countdown and keep the early decrement from entry 602.",
       "credits": "LongingForRest / Astra 6.3",
       "based_on": [
         602,
@@ -84013,7 +83854,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Load six entries into the lower stack and adjust both jump offsets to split the table after index 5.",
       "credits": "Hersmunch / Astra 6.3",
       "based_on": [
         591
@@ -84049,7 +83889,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Reuse the startup counter to pad returns, add one cycle on repeated queries and count the terminator as the eleventh word.",
       "credits": "Hersmunch / easone / LongingForRest / Astra 6.3",
       "based_on": [
         597,
@@ -84087,7 +83926,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Use the shorter output timer from 598 with the one-line loader and a longer delay on repeated queries.",
       "credits": "Hersmunch / easone / LongingForRest / Astra 6.3",
       "based_on": [
         597,
@@ -84454,7 +84292,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Adapted from the unlisted 353/4/36 and 328/4/41 versions.",
       "credits": "Brian142857 / LongingForRest / easone / Astra 6.3",
       "based_on": [
         792,
@@ -84784,7 +84621,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Adapted from the unlisted 359/4/35 version.",
       "credits": "easone / Brian142857 / LongingForRest / Astra 6.3",
       "based_on": [
         793,
@@ -84822,7 +84658,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Adapted from the unlisted 328/4/41 version.",
       "credits": "Brian142857 / LongingForRest / easone / Astra 6.3",
       "based_on": [
         789,
@@ -84969,7 +84804,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Adapted from the unlisted 328/4/41 version.",
       "credits": "Brian142857 / LongingForRest / easone / Astra 6.3",
       "based_on": [
         789,
@@ -85184,7 +85018,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Built from an unlisted 1271/5/39 version by gpt-6.3-astra based on entries 689 and 699.",
       "credits": "LongingForRest / jpgrossman / Astra 6.3",
       "based_on": [
         689,
@@ -85221,7 +85054,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Built from an unlisted 1256/5/43 version by gpt-6.3-astra based on entries 689 and 699.",
       "credits": "LongingForRest / jpgrossman / Astra 6.3",
       "based_on": [
         689,
@@ -85688,7 +85520,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Derived from the unpublished 206/6/45 and 224/6/39 versions by gpt-6.3-astra.",
       "credits": "easone / wincon (gemini-4-argon) / Astra 6.3",
       "based_on": [
         226,
@@ -85725,7 +85556,6 @@
       },
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Derived from the unpublished 224/6/39 version by gpt-6.3-astra.",
       "credits": "easone / Astra 6.3",
       "based_on": [
         226
@@ -86858,7 +86688,6 @@
       "credits": "easone / Sol-6.1 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Uses an unlisted 163/9/35 version of the pair-sum program.",
       "based_on": [
         500,
         501,
@@ -86896,7 +86725,6 @@
       "credits": "easone / Sol-6.1 / Astra 6.3",
       "method": "ai",
       "model": "gpt-6.3-astra",
-      "ancestry": "Uses the unlisted 163/9/35 pair-sum version and its 163/9/32 simplification.",
       "based_on": [
         500,
         501,
