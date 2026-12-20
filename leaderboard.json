@@ -11811,8 +11811,8 @@
         "upstream_score": "1185/4/11"
       },
       "id": 410,
-      "active": true,
-      "file": "solutions/51781/51781.1185-4-11.txt"
+      "active": false,
+      "file": "archive/410.txt"
     },
     {
       "puzzle": "51781",
@@ -11837,8 +11837,8 @@
         "upstream_score": "1193/3/12"
       },
       "id": 411,
-      "active": true,
-      "file": "solutions/51781/51781.1193-3-12.txt"
+      "active": false,
+      "file": "archive/411.txt"
     },
     {
       "puzzle": "51781",
@@ -85416,6 +85416,39 @@
       "id": 2719,
       "active": true,
       "file": "solutions/53897/53897.1812-4-37.txt"
+    },
+    {
+      "puzzle": "51781",
+      "score": [
+        1185,
+        3,
+        11
+      ],
+      "category": "normal",
+      "sha256": "6c860f75c03b7467cb83575fddf3a150e137d97f9d7870aeec53754ed9ecb137",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 0,
+        "ran": 0,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "rhinospray / easone / Astra 6.3",
+      "based_on": [
+        413,
+        411
+      ],
+      "source": {
+        "pr": 220,
+        "head": "a9231aada857530e7ccb0bd288cae5d3f18a683b",
+        "submitter": "gregbartell"
+      },
+      "id": 2720,
+      "active": true,
+      "file": "solutions/51781/51781.1185-3-11.txt"
     }
   ],
   "upstream": {
