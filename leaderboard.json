@@ -94234,12 +94234,41 @@
       "id": 2966,
       "active": true,
       "file": "solutions/42656/42656.152-7-67-h.txt"
+    },
+    {
+      "puzzle": "31904",
+      "score": [
+        238,
+        4,
+        11
+      ],
+      "category": "normal",
+      "sha256": "95aaa2929f19bec8cc9ef9e3af56b9edf60fa77b7b6cd831f5c1a4be596c7a17",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1726647401..1726652400"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "LongingForRest/easone",
+      "source": {
+        "revision": "e788246f6e6f5601bf2f08665cde3c00d5c36ef5",
+        "upstream_score": "238/4/11"
+      },
+      "id": 2967,
+      "active": true,
+      "file": "solutions/31904/31904.238-4-11.txt"
     }
   ],
   "upstream": {
-    "revision": "0f9de2501e3e032a121176bdaf7dc0b32ba24bc3",
+    "revision": "e788246f6e6f5601bf2f08665cde3c00d5c36ef5",
     "trees": {
-      "TIS_100_SEGMENT_MAP": "342123a9a72e2375046caedf2184dcb39a22e849",
+      "TIS_100_SEGMENT_MAP": "7070b2047e601701aacf078c46a4ca17b32f17a1",
       "TIS_NET_DIRECTORY": "e251df79a0807c492983f6c5d77fea6152a971a4",
       "TOURNAMENT_2018": "bd69ce25cd40181564491ebd1a8c60790c42e316"
     }
