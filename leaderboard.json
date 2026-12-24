@@ -26399,8 +26399,8 @@
         "upstream_score": "264/7/92"
       },
       "id": 902,
-      "active": true,
-      "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.264-7-92.txt"
+      "active": false,
+      "file": "archive/902.txt"
     },
     {
       "puzzle": "NEXUS.01.874.8",
@@ -94298,13 +94298,42 @@
       "id": 2968,
       "active": true,
       "file": "solutions/43786/43786.927-4-15-c.txt"
+    },
+    {
+      "puzzle": "NEXUS.01.874.8",
+      "score": [
+        263,
+        7,
+        92
+      ],
+      "category": "normal",
+      "sha256": "588e13d5a2980f718d7631fdc22a77bbac461dfbd0bba360d0d5502486bb28ed",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "642754621..642759620"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "263/7/92"
+      },
+      "id": 2969,
+      "active": true,
+      "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.263-7-92.txt"
     }
   ],
   "upstream": {
-    "revision": "cedae1b1cb1f9aafde2b5bfe678c1d1e05e4f618",
+    "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
     "trees": {
       "TIS_100_SEGMENT_MAP": "0bc84018789d2260e45230b366619705cdf98de7",
-      "TIS_NET_DIRECTORY": "e251df79a0807c492983f6c5d77fea6152a971a4",
+      "TIS_NET_DIRECTORY": "1e72e0afae08e17367aadb2979c4cef8303cb0a1",
       "TOURNAMENT_2018": "bd69ce25cd40181564491ebd1a8c60790c42e316"
     }
   }
