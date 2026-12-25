@@ -94990,8 +94990,8 @@
         "submitter": "gregbartell"
       },
       "id": 2988,
-      "active": true,
-      "file": "solutions/63534/63534.462-6-68-c.txt"
+      "active": false,
+      "file": "archive/2988.txt"
     },
     {
       "puzzle": "63534",
@@ -95060,8 +95060,8 @@
         "submitter": "gregbartell"
       },
       "id": 2990,
-      "active": true,
-      "file": "solutions/63534/63534.463-6-67-c.txt"
+      "active": false,
+      "file": "archive/2990.txt"
     },
     {
       "puzzle": "62711",
@@ -95097,6 +95097,41 @@
       "id": 2991,
       "active": true,
       "file": "solutions/62711/62711.273-9-111.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        462,
+        6,
+        67
+      ],
+      "category": "c",
+      "sha256": "58ef9b718135aef5a7a154344d1b1a67adca9b3efa799aea5234c2db6cbb20e0",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "305041627..305046626"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 1914,
+        "ran": 6000,
+        "first_failure": 1
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3 / Claude Opus 5.6",
+      "based_on": [
+        2990
+      ],
+      "source": {
+        "pr": 494,
+        "head": "b0fb20be85d1f45823846fa15e2f14beb5a72f07",
+        "submitter": "gregbartell"
+      },
+      "id": 2992,
+      "active": true,
+      "file": "solutions/63534/63534.462-6-67-c.txt"
     }
   ],
   "upstream": {
