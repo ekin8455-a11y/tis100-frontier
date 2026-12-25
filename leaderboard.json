@@ -94500,8 +94500,8 @@
         "submitter": "gregbartell"
       },
       "id": 2974,
-      "active": true,
-      "file": "solutions/62711/62711.259-9-113.txt"
+      "active": false,
+      "file": "archive/2974.txt"
     },
     {
       "puzzle": "63534",
@@ -94747,6 +94747,41 @@
       "id": 2981,
       "active": true,
       "file": "solutions/63534/63534.457-9-107.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        256,
+        9,
+        112
+      ],
+      "category": "normal",
+      "sha256": "0392c08593af39f9409c291e1b8e8457920df557023e1b96d586dccc6b699ac5",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "253998435..254003434"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6) / Claude Opus 5.6",
+      "based_on": [
+        2974
+      ],
+      "source": {
+        "pr": 484,
+        "head": "5cf0188560a5ae38d141e70aa6414c8c9a73039c",
+        "submitter": "gregbartell"
+      },
+      "id": 2982,
+      "active": true,
+      "file": "solutions/62711/62711.256-9-112.txt"
     }
   ],
   "upstream": {
