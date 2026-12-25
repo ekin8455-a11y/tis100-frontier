@@ -95132,6 +95132,55 @@
       "id": 2992,
       "active": true,
       "file": "solutions/63534/63534.462-6-67-c.txt"
+    },
+    {
+      "puzzle": "SPEC35049542",
+      "score": [
+        1812,
+        8,
+        108
+      ],
+      "category": "normal",
+      "sha256": "b1ec2fc2551315dc69c7f9cb95b585bcb76ca54afe72c7be105ad7bddf420e0d",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1949686948..1949691947",
+          "202696",
+          "205338",
+          "211921",
+          "324665",
+          "367958",
+          "370809",
+          "434589",
+          "573621",
+          "1268925",
+          "1665875",
+          "7432642",
+          "200751359",
+          "230974319"
+        ],
+        "regression": "86e82fbe5a1f9c32416a0536ebb5f27fc8681260b0ab70c62b1dfbaf7b3897eb",
+        "passed": 6013,
+        "ran": 6013,
+        "first_failure": null,
+        "spec": "38df0c909bf6f11ea3e7b1457574bee0a0f74755df8893b6a371cebb4893f7e2"
+      },
+      "method": "ai",
+      "model": "Gemini 4 Neon",
+      "credits": "Hersmunch / Gemini 4 Neon",
+      "based_on": [
+        2414
+      ],
+      "source": {
+        "pr": 495,
+        "head": "573c073f8ffa55dbbd992062bd1c76d37c711987",
+        "submitter": "ekin8455-a11y"
+      },
+      "id": 2993,
+      "active": true,
+      "file": "solutions/SPEC35049542/SPEC35049542.1812-8-108.txt"
     }
   ],
   "upstream": {
