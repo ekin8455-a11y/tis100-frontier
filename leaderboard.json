@@ -19396,8 +19396,8 @@
         "upstream_score": "6931/3/27"
       },
       "id": 674,
-      "active": true,
-      "file": "solutions/63534/63534.6931-3-27.txt"
+      "active": false,
+      "file": "archive/674.txt"
     },
     {
       "puzzle": "63534",
@@ -94642,6 +94642,41 @@
       "id": 2978,
       "active": true,
       "file": "solutions/63534/63534.462-6-70-c.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        6895,
+        3,
+        27
+      ],
+      "category": "normal",
+      "sha256": "4b9e54174ff84f13a37af98e880fde0ab08f9eec681b8e2ebd9e826f7a46f680",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "267246325..267251324"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "LongingForRest / Claude Opus 5.6",
+      "based_on": [
+        674
+      ],
+      "source": {
+        "pr": 481,
+        "head": "f9824cd9e6aa5bb49eeb3cb6f492ae00fb5c867c",
+        "submitter": "gregbartell"
+      },
+      "id": 2979,
+      "active": true,
+      "file": "solutions/63534/63534.6895-3-27.txt"
     }
   ],
   "upstream": {
