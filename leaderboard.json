@@ -94327,6 +94327,41 @@
       "id": 2969,
       "active": true,
       "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.263-7-92.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        196,
+        6,
+        53
+      ],
+      "category": "c",
+      "sha256": "1c483ffea8f686251c0130393a705a5db1c9246be2642f7c3207b59473de8023",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1054994756..1054999755"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 5691,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "andy75381 / Hersmunch / bramh / brahm / Astra 6.3 / Claude Opus 5.6",
+      "based_on": [
+        2745
+      ],
+      "source": {
+        "pr": 472,
+        "head": "646c097c4d4aafc84f8d89b07d8550c5e7576347",
+        "submitter": "gregbartell"
+      },
+      "id": 2970,
+      "active": true,
+      "file": "solutions/21340/21340.196-6-53-c.txt"
     }
   ],
   "upstream": {
